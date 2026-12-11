@@ -1,0 +1,100 @@
+== run01 N=20000
+random          320442   1.12  
+sorted          237963   0.83  
+reverse         402256   1.41  
+equal           236870   0.83  
+organ           815357   2.85  
+musser          512755   1.79  
+adversary       911930   3.19  
+RESULT worst=3.19 within4 sorted
+== run02 N=20000
+random          320442   1.12  
+sorted          237963   0.83  
+reverse         402256   1.41  
+equal           236870   0.83  
+organ           792744   2.77  
+musser          506259   1.77  
+adversary       908581   3.18  
+RESULT worst=3.18 within4 sorted
+== run03 N=20000
+random          316479   1.11  
+sorted          242057   0.85  
+reverse         242057   0.85  
+equal           240964   0.84  
+organ           752123   2.63  
+musser          604978   2.12  
+adversary       859616   3.01  
+RESULT worst=3.01 within4 sorted
+== run04 N=20000
+random          320442   1.12  
+sorted          237963   0.83  
+reverse         402256   1.41  
+equal           236870   0.83  
+organ           753241   2.64  
+musser          492197   1.72  
+adversary       873671   3.06  
+RESULT worst=3.06 within4 sorted
+== run05 N=20000
+random          320442   1.12  
+sorted          237963   0.83  
+reverse         402256   1.41  
+equal           236870   0.83  
+organ           749602   2.62  
+musser          490492   1.72  
+adversary       859560   3.01  
+RESULT worst=3.01 within4 sorted
+== run06 N=20000
+random          320442   1.12  
+sorted          237963   0.83  
+reverse         402256   1.41  
+equal           236870   0.83  
+organ           749602   2.62  
+musser          490492   1.72  
+adversary       859263   3.01  
+RESULT worst=3.01 within4 sorted
+== run07 N=20000
+random          316213   1.11  
+sorted          270863   0.95  
+reverse         427641   1.50  
+equal           265674   0.93  
+organ           749752   2.62  
+musser          506762   1.77  
+adversary       859263   3.01  
+RESULT worst=3.01 within4 sorted
+== run08 N=20000
+random          312347   1.09  
+sorted          818765   2.87  
+reverse         784071   2.74  
+equal            20002   0.07  
+organ           661204   2.31  
+musser          640142   2.24  
+adversary       859560   3.01  
+RESULT worst=3.01 within4 sorted
+== run09 N=20000
+random          313268   1.10  
+sorted          262672   0.92  
+reverse         427630   1.50  
+equal           257483   0.90  
+organ           749334   2.62  
+musser          502435   1.76  
+adversary       859235   3.01  
+RESULT worst=3.01 within4 sorted
+== run10 N=20000
+random          320442   1.12  
+sorted          237963   0.83  
+reverse         402256   1.41  
+equal           236870   0.83  
+organ           749602   2.62  
+musser          490492   1.72  
+adversary       859263   3.01  
+RESULT worst=3.01 within4 sorted
+run01 N=100000 RESULT worst=3.21 within4 sorted
+run02 N=100000 RESULT worst=3.13 within4 sorted
+run03 N=100000 RESULT worst=2.98 within4 sorted
+run04 N=100000 RESULT worst=3.02 within4 sorted
+run05 N=100000 RESULT worst=2.98 within4 sorted
+run06 N=100000 RESULT worst=2.98 within4 sorted
+run07 N=100000 RESULT worst=2.98 within4 sorted
+run08 N=100000 RESULT worst=2.98 within4 sorted
+run09 N=100000 RESULT worst=2.98 within4 sorted
+run10 N=100000 RESULT worst=2.98 within4 sorted
