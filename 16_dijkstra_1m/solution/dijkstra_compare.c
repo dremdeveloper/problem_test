@@ -6,10 +6,12 @@
  * - 배열 방식: 매번 아직 확정 안 된 정점 중 거리가 가장 작은 것을 배열 전체에서 찾음 O(V²)
  * - 힙 방식: 08장처럼 거리 순 최소 힙. 우선순위를 낮추는 연산이 없으므로 거리가 줄면 또 넣고,
  *            꺼낸 정점이 이미 확정됐으면 건너뜀. 건너뛰지 않는 판도 함께 잼 O(E log V)
- * - A*: 힙에 (지금까지 거리 + 남은 칸 수 × 1)을 넣음. 도로 하나의 최소 시간이 1이므로
- *       남은 칸 수 × 1은 실제 남은 시간보다 크지 않아 최단 경로를 보장합니다.
+ * - A*: 힙에 (지금까지 거리 + 남은 칸 수 × 도로최소시간)을 넣음. 남은 칸마다 적어도
+ *       도로최소시간이 걸리므로 이 값은 실제 남은 시간보다 크지 않아 최단 경로를 보장합니다.
  *
- * 사용법: ./dijkstra_compare 한변길이 배열방식도돌릴지(0/1)
+ * 사용법: ./dijkstra_compare 한변길이 배열방식도돌릴지(0/1) [도로최소시간(기본 1)]
+ *   도로 시간은 도로최소시간~100 사이에서 무작위로 정하고, A*의 기본 추정값은
+ *   남은 칸 수 × 도로최소시간입니다(가장 빠른 도로로만 간다고 가정한 시간).
  */
 #include <stdio.h>
 #include <stdlib.h>
@@ -18,6 +20,7 @@
 #define INF 0x3fffffff
 
 static int side, V, E;
+static int min_w = 1;                                     /* 도로 하나의 최소 이동 시간 */
 static int *first_edge, *next_edge, *edge_to, *edge_w;   /* 인접 리스트 */
 static int *dist, *prev;
 static char *done;
@@ -49,8 +52,8 @@ static void build_city(void)
     for (int r = 0; r < side; r++)
         for (int c = 0; c < side; c++) {
             int v = r * side + c;
-            if (c + 1 < side) { int w = 1 + next_random() % 100; add_edge(v, v + 1, w); add_edge(v + 1, v, w); }
-            if (r + 1 < side) { int w = 1 + next_random() % 100; add_edge(v, v + side, w); add_edge(v + side, v, w); }
+            if (c + 1 < side) { int w = min_w + next_random() % (101 - min_w); add_edge(v, v + 1, w); add_edge(v + 1, v, w); }
+            if (r + 1 < side) { int w = min_w + next_random() % (101 - min_w); add_edge(v, v + side, w); add_edge(v + side, v, w); }
         }
     dist = malloc(sizeof(int) * V);
     prev = malloc(sizeof(int) * V);
@@ -116,12 +119,12 @@ static HeapItem heap_pop(void)
 
 typedef struct { long long pops, stale, edge_checks, settled; } Stats;
 
-static int heuristic_scale = 1;   /* A*에서 남은 칸 수에 곱할 값 */
+static int heuristic_tenths = 10; /* A* 추정값에 곱할 값의 10배(10이면 1배, 15면 1.5배) */
 
 static int manhattan(int a, int b)
 {
     int ar = a / side, ac = a % side, br = b / side, bc = b % side;
-    return (abs(ar - br) + abs(ac - bc)) * heuristic_scale;
+    return (int)((long long)(abs(ar - br) + abs(ac - bc)) * min_w * heuristic_tenths / 10);
 }
 
 /* skip_stale: 확정된 정점을 다시 꺼내면 건너뛸지. target >= 0이고 use_astar면 A* */
@@ -183,11 +186,13 @@ int main(int argc, char **argv)
 {
     side = argc > 1 ? atoi(argv[1]) : 1000;
     int run_array = argc > 2 ? atoi(argv[2]) : 0;
+    min_w = argc > 3 ? atoi(argv[3]) : 1;
+    if (min_w < 1 || min_w > 100) min_w = 1;
     build_city();
     heap = malloc(sizeof(HeapItem) * (4 * (size_t)V + 2));
     int source = 0, target = V - 1;                 /* 왼쪽 위 → 오른쪽 아래 */
 
-    printf("정점 %d개, 간선(한 방향씩) %d개\n", V, E);
+    printf("정점 %d개, 간선(한 방향씩) %d개, 도로 시간 %d~100\n", V, E, min_w);
     printf("  인접 행렬이라면 칸 %.0f개, int 4바이트로 %.1fGB\n",
            (double)V * V, (double)V * V * 4 / 1e9);
     printf("  인접 리스트 메모리: %.1fMB\n", (V * 4.0 + E * 12.0) / 1e6);
@@ -212,28 +217,28 @@ int main(int argc, char **argv)
     t = now();
     Stats sa = dijkstra_heap(source, target, 1, 1);
     double t_a = now() - t;
-    printf("  A*(남은 칸 수 x 1)          %.3f초, 확정한 정점 %lld개(다익스트라의 %.1f%%), 최단 시간 %d, 경로 검사: %s\n",
-           t_a, sa.settled, 100.0 * sa.settled / sd.settled, dist[target],
+    printf("  A*(남은 칸 수 x %d)         %.3f초, 확정한 정점 %lld개(다익스트라의 %.1f%%), 최단 시간 %d, 경로 검사: %s\n",
+           min_w, t_a, sa.settled, 100.0 * sa.settled / sd.settled, dist[target],
            check_path(source, target, 0) ? "통과" : "실패");
 
     /* 남은 칸 수에 곱하는 값을 키우면 탐색은 줄지만 최단 경로를 놓칠 수 있습니다. */
-    printf("  A*에서 남은 칸 수에 곱하는 값을 바꿔 보기(출발 → 도착 두 쌍)\n");
+    printf("  A* 추정값(남은 칸 수 x %d)에 곱하는 값을 바꿔 보기(출발 → 도착 두 쌍)\n", min_w);
     int pairs[2][2] = { { 0, V - 1 }, { (side / 4) * side + side / 4, (side * 3 / 4) * side + side * 3 / 4 } };
-    int scales[5] = { 1, 10, 25, 50, 100 };
+    int scales[9] = { 10, 15, 20, 30, 50, 100, 250, 500, 1000 };
     for (int p = 0; p < 2; p++) {
-        heuristic_scale = 1;
+        heuristic_tenths = 10;
         Stats base = dijkstra_heap(pairs[p][0], pairs[p][1], 1, 0);
         int best = dist[pairs[p][1]];
         printf("    쌍 %d: 다익스트라 확정 %lld개, 최단 시간 %d\n", p + 1, base.settled, best);
-        for (int k = 0; k < 5; k++) {
-            heuristic_scale = scales[k];
+        for (int k = 0; k < 9; k++) {
+            heuristic_tenths = scales[k];
             Stats a = dijkstra_heap(pairs[p][0], pairs[p][1], 1, 1);
-            printf("      x%-3d 확정 %8lld개(%5.1f%%), 찾은 시간 %d %s\n", scales[k], a.settled,
+            printf("      x%-5.1f 확정 %8lld개(%5.1f%%), 찾은 시간 %d %s\n", scales[k] / 10.0, a.settled,
                    100.0 * a.settled / base.settled, dist[pairs[p][1]],
                    dist[pairs[p][1]] == best ? "(최단)" : "(최단보다 김)");
         }
     }
-    heuristic_scale = 1;
+    heuristic_tenths = 10;
 
     if (run_array) {
         t = now();
