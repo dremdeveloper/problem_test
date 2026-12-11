@@ -39,3 +39,4 @@ gcc -O2 -o stack_sortable solution/stack_sortable.c && ./stack_sortable
 
 | 단계 | 수정 내용 | 수정 뒤 다시 확인한 것 |
 |---|---|---|
+| 1 | AI가 답을 바로 알려 줄 수 있음을 밝히고, 목표를 답을 믿을 근거(N = 1~8 대조, 2-3-1 증명, 점화식)를 만드는 것으로 바꿈 | 근거로 쓰는 세 가지(직접 센 값, 2-3-1 모양 대조, 점화식 값)가 stack_sortable.c에서 모두 일치 |
