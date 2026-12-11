@@ -30,3 +30,4 @@ gcc -O2 -o josephus solution/josephus.c && ./josephus
 
 | 단계 | 수정 내용 | 수정 뒤 다시 확인한 것 |
 |---|---|---|
+| 1 | 조건 끝에 long long을 쓰라는 안내 추가 | long long으로 짠 josephus.c가 정답을 내고, 같은 값을 int에 넣으면 -1,486,618,624가 되는 것을 확인 |
