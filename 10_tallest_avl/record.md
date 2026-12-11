@@ -40,3 +40,4 @@ cd solution && gcc -O2 -o tallest_avl tallest_avl.c && ./tallest_avl
 
 | 단계 | 수정 내용 | 수정 뒤 다시 확인한 것 |
 |---|---|---|
+| 1 | 조건의 높이 정의 옆에 07장 getHeight( )는 1 작은 값을 돌려준다는 안내 추가 | 정답 순서를 07장 코드에 넣어 getHeight( ) 5, 안내대로 1을 더하면 6임을 확인 |
