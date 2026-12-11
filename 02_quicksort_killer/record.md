@@ -44,3 +44,4 @@ gcc -O2 -o med3_attack solution/med3_attack.c && ./med3_attack
 
 | 단계 | 수정 내용 | 수정 뒤 다시 확인한 것 |
 |---|---|---|
+| 1 | 조건의 무작위 입력 기준을 33만 회에서 32만 회로 | med3_attack.c 무작위 20번 평균 323,517회 |
