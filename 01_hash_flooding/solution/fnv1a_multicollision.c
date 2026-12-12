@@ -66,7 +66,10 @@ static unsigned char table_used[TABLE_SIZE];
 
 static char blocks[PAIRS][2][BLOCK + 1];
 
-int main(void) {
+int main(int argc, char** argv) {
+    /* --print를 주면 문자열 32,768개를 표준 출력에, 확인 결과는 표준 오류에 씁니다. */
+    int print = argc > 1 && strcmp(argv[1], "--print") == 0;
+    FILE* info = print ? stderr : stdout;
     clock_t start = clock();
     unsigned int h = FNV_INIT;
     long long tries = 0;
@@ -129,12 +132,15 @@ int main(void) {
         if (strcmp(all[m - 1], all[m]) == 0) distinct = 0;
     }
 
-    printf("충돌 쌍 15개를 찾는 데 시도 %lld번, %.3f초\n", tries, pair_time);
-    printf("문자열 32768개 생성까지 %.3f초\n", total_time);
-    printf("해시값 모두 같음: %s (값 %u)\n", same ? "예" : "아니요", target);
-    printf("모두 서로 다름: %s, 모두 소문자: %s, 길이: %d자\n",
+    fprintf(info, "충돌 쌍 15개를 찾는 데 시도 %lld번, %.3f초\n", tries, pair_time);
+    fprintf(info, "문자열 32768개 생성까지 %.3f초\n", total_time);
+    fprintf(info, "해시값 모두 같음: %s (값 %u)\n", same ? "예" : "아니요", target);
+    fprintf(info, "모두 서로 다름: %s, 모두 소문자: %s, 길이: %d자\n",
            distinct ? "예" : "아니요", lower ? "예" : "아니요", PAIRS * BLOCK);
-    printf("FNV-1a(\"Aa\") = %u, FNV-1a(\"BB\") = %u (몸풀기 요령이 통하지 않음)\n",
+    fprintf(info, "FNV-1a(\"Aa\") = %u, FNV-1a(\"BB\") = %u (몸풀기 요령이 통하지 않음)\n",
            fnv1a("Aa"), fnv1a("BB"));
+    if (print) {
+        for (int m = 0; m < 32768; m++) puts(all[m]);
+    }
     return 0;
 }

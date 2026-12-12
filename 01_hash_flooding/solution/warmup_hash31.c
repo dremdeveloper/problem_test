@@ -36,10 +36,13 @@ void make_string(int m, char* out) {
     out[30] = '\0';
 }
 
-int main(void) {
+int main(int argc, char** argv) {
+    /* --print를 주면 문자열 32,768개를 표준 출력에, 확인 결과는 표준 오류에 씁니다. */
+    int print = argc > 1 && strcmp(argv[1], "--print") == 0;
+    FILE* info = print ? stderr : stdout;
     char s[31];
 
-    printf("hash31(\"Aa\") = %u, hash31(\"BB\") = %u\n", hash31("Aa"), hash31("BB"));
+    fprintf(info, "hash31(\"Aa\") = %u, hash31(\"BB\") = %u\n", hash31("Aa"), hash31("BB"));
 
     /* 32,768개 모두 해시값이 같은지 확인 */
     make_string(0, s);
@@ -49,7 +52,7 @@ int main(void) {
         make_string(m, s);
         if (hash31(s) != first) same = 0;
     }
-    printf("31 해시: 문자열 32768개의 해시값이 모두 %s (값 %u)\n", same ? "같음" : "다름", first);
+    fprintf(info, "31 해시: 문자열 32768개의 해시값이 모두 %s (값 %u)\n", same ? "같음" : "다름", first);
 
     /* 시드 방어 확인 1: 공격용 문자열(모두 30자)에 시드를 넣어도 여전히 같은가 */
     unsigned int seeds[] = {777u, 123456789u, 4000000000u};
@@ -61,7 +64,7 @@ int main(void) {
             make_string(m, s);
             if (hash31_seed(s, seeds[k]) != f) ok = 0;
         }
-        printf("시드 %u: 30자 공격 문자열 32768개가 %s\n", seeds[k], ok ? "여전히 모두 같음" : "흩어짐");
+        fprintf(info, "시드 %u: 30자 공격 문자열 32768개가 %s\n", seeds[k], ok ? "여전히 모두 같음" : "흩어짐");
     }
 
     /* 시드 방어 확인 2: 해시값이 같지만 길이가 다른 두 문자열은 어떤가
@@ -70,8 +73,11 @@ int main(void) {
      */
     const char* a = "yqthkat";
     const char* b = "rdejrm";
-    printf("길이가 다른 충돌 쌍 %s, %s: 시드 없음 %u, %u\n", a, b, hash31(a), hash31(b));
-    printf("  시드 777: %u, %u (%s)\n", hash31_seed(a, 777), hash31_seed(b, 777),
+    fprintf(info, "길이가 다른 충돌 쌍 %s, %s: 시드 없음 %u, %u\n", a, b, hash31(a), hash31(b));
+    fprintf(info, "  시드 777: %u, %u (%s)\n", hash31_seed(a, 777), hash31_seed(b, 777),
            hash31_seed(a, 777) == hash31_seed(b, 777) ? "같음" : "다름");
+    if (print) {
+        for (int m = 0; m < 32768; m++) { make_string(m, s); puts(s); }
+    }
     return 0;
 }
