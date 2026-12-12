@@ -31,7 +31,8 @@ static void sift_down(int A[],int i,int n,cmp_t cmp){
     for(;;){int l=2*i+1,r=l+1,g=i;
         if(l<n&&cmp(A[l],A[g])>0) g=l;
         if(r<n&&cmp(A[r],A[g])>0) g=r;
-        if(g==i) return; swap(&A[i],&A[g]); i=g;}}
+        if(g==i) return;
+        swap(&A[i],&A[g]); i=g;}}
 static void heapSort(int A[],int n,cmp_t cmp){
     for(int i=n/2-1;i>=0;i--) sift_down(A,i,n,cmp);
     for(int e=n-1;e>0;e--){swap(&A[0],&A[e]);sift_down(A,0,e,cmp);}}
