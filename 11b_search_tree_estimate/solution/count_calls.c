@@ -10,6 +10,6 @@ static void place(int row, unsigned cols, unsigned d1, unsigned d2){
     unsigned avail=full&~(cols|d1|d2);
     while(avail){unsigned b=avail&-avail; avail-=b; place(row+1,cols|b,(d1|b)<<1,(d2|b)>>1);}
 }
-int main(int argc,char**argv){int lo=atoi(argv[1]),hi=atoi(argv[2]);
+int main(int argc,char**argv){(void)argc;int lo=atoi(argv[1]),hi=atoi(argv[2]);
  for(n=lo;n<=hi;n++){full=(1u<<n)-1;calls=sols=0;clock_t s=clock();place(0,0,0,0);
  printf("%d %lld %lld %.2f\n",n,calls,sols,(double)(clock()-s)/CLOCKS_PER_SEC);fflush(stdout);}}
