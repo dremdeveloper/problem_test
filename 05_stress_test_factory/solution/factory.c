@@ -282,7 +282,7 @@ static int bounds_ok(const Node* t, long long lo, long long hi) {
     if (t->key <= lo || t->key >= hi) return 0;
     return bounds_ok(t->left, lo, t->key) && bounds_ok(t->right, t->key, hi);
 }
-static int bst_fast(const Node* t) { return bounds_ok(t, -1LL << 40, 1LL << 40); }
+static int bst_fast(const Node* t) { return bounds_ok(t, -(1LL << 40), 1LL << 40); }
 static int bst_fast_wrong(const Node* t) {   /* 틀린 함수: 부모와 바로 아래 자식만 비교 */
     if (!t) return 1;
     if (t->left && t->left->key >= t->key) return 0;
