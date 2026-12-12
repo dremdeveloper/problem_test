@@ -54,3 +54,4 @@ gcc -O2 -o josephus solution/josephus.c && ./josephus
 |---|---|---|
 | 1 | 조건 끝에 long long을 쓰라는 안내 추가 | long long으로 짠 josephus.c가 정답을 내고, 같은 값을 int에 넣으면 -1,486,618,624가 되는 것을 확인 |
 | 2 | O(N) 점화식을 AI가 알려 준다는 표현을 고치고, AI가 빠른 방법을 주면 O(N) 점화식과 대조하라는 과제를 넣음 | AI 실제 반응 실험(같은 질문 10번)의 결과와 문장이 맞는지 기록의 "AI 실제 반응 실험" 항목과 대조 |
+| 3 | 조건에 확인 도구(in07.txt N, K 쌍 12개, ans07.txt)로 판정한다는 문장 추가. 참고 답안 solution/josephus_answer.c 추가 | josephus_answer 출력이 ans07.txt와 같음. N = 10<sup>18</sup>, K = 3 생존자 774,011,304,974,515,843(0.000001초) |
