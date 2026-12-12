@@ -2,6 +2,52 @@
 
 『바로바로 자료구조 알고리즘 C언어 편』 부록에 실린 문제 17개를 직접 풀고, 문제가 의도한 대로 동작하는지 확인한 기록입니다.
 
+## 최종본
+
+검증과 실험을 마친 뒤 부록 원고를 최종본으로 고쳤습니다. 최종 원고 전체는 [appendix_final.md](appendix_final.md)에 있고, 문제마다 쓰는 폴더의 `problem.md`도 같은 최종 문장으로 바꿨습니다. 무엇을 왜 바꿨는지는 각 폴더 `record.md`의 "수정 내역" 표 마지막 줄과 아래 문서에 있습니다.
+
+| 문서 | 내용 |
+| :-- | :-- |
+| [appendix_final.md](appendix_final.md) | 최종 원고(부록 머리말, A.1~A.3, 정답 확인, 코칭 상자, 핵심 요약) |
+| [criteria_and_verdicts.md](criteria_and_verdicts.md) | 문제마다 AI를 활용하게 하는 것이 적절한지 본 기준 다섯 가지와 판단 |
+| [changes_for_editor.md](changes_for_editor.md) | 원고 초안과 비교해 바꾼 곳, 편집 단계에서 정해야 할 것 |
+| [verification_log.md](verification_log.md) | 최종본의 숫자를 낸 실행 결과 |
+
+최종본의 문제 번호와 폴더는 다음과 같습니다. 02, 11, 12는 b 폴더가 최종본이고, 원래 폴더(02_quicksort_killer, 11_nqueen_no_formula, 12_linear_probing)와 06b_stack_capacity는 검증 기록으로 남겨 두었습니다. 11b 폴더는 처음에 N-Queen 호출 수를 짐작하는 안이었지만, AI가 10번 모두 맞혀 약점이 고쳐지지 않아 12장 부분집합 합의 호출 수를 세는 문제로 바꿨습니다.
+
+| 번호 | 폴더 | 판단 | 방식 | 확인 도구 |
+| :-: | :-- | :-- | :-- | :-- |
+| 01 | [01_hash_flooding](01_hash_flooding/) | 유지, 문구와 정답 보강 | 검증형 | check01 |
+| 02 | [02b_introsort_defense](02b_introsort_defense/) | 교체(킬러 입력 찾기는 AI가 막음) | 검증형 | harness02 |
+| 03 | [03_coin_greedy_check](03_coin_greedy_check/) | 유지, 활동을 검증 중심으로 | 검증형 | in03, ans03 |
+| 04 | [04_meeting_min_overlap](04_meeting_min_overlap/) | 유지, 구간 규칙 명시 | 검증형 | check04 |
+| 05 | [05_stress_test_factory](05_stress_test_factory/) | 유지, 본문에 없는 함수 참조 고침 | 검증형 | harness05 |
+| 06 | [06_stack_sortable](06_stack_sortable/) | 재구성, 먼저 증명하고 AI가 검토 | 검토형 | ans06 |
+| 07 | [07_josephus](07_josephus/) | 유지 | 검증형 | in07, ans07 |
+| 08 | [08_quicksort_exact_average](08_quicksort_exact_average/) | 유지, 예측 단계 | 예측형 | ans08 |
+| 09 | [09_heap_insert_vs_build](09_heap_insert_vs_build/) | 유지, 예측 단계 | 예측형 | 없음(측정값) |
+| 10 | [10_tallest_avl](10_tallest_avl/) | 유지, 높이 정의 보충 | 검증형 | check10 |
+| 11 | [11b_search_tree_estimate](11b_search_tree_estimate/) | 교체(N-Queen 공식은 정답이 없음) | 예측형 | in11, ans11 |
+| 12 | [12b_probing_key_patterns](12b_probing_key_patterns/) | 재구성 | 예측형 | 없음(측정값) |
+| 13 | [13_8puzzle_all_states](13_8puzzle_all_states/) | 유지, 메모리 조건 명확히 | 검증형 | ans13 |
+| 14 | [14_2x2_cube](14_2x2_cube/) | 유지, 돌연변이 시험 | 검증형 | ans14_htm, ans14_qtm |
+| 15 | [15_nqueen_speed](15_nqueen_speed/) | 유지, 합격 기준 바꿈 | 검증형 | ans15 |
+| 16 | [16_dijkstra_1m](16_dijkstra_1m/) | 유지, 표준 도시 | 검증형 | gen16, check16 |
+| 17 | [17_text_diff](17_text_diff/) | 유지, 14장 연결 문장 고침 | 검증형 | check17 |
+
+검증형은 AI가 준 코드나 반례를 직접 실행해 확인하는 방식, 예측형은 실행 전에 결과를 짐작해 적고 측정값과 비교하는 방식, 검토형은 증명을 먼저 직접 쓰고 AI에게 빈틈을 찾게 하는 방식입니다. 독자나 수강생에게는 문제마다 `check/` 폴더만 주면 됩니다. 확인 도구 쓰는 법은 폴더마다 있는 `README.md`에 있습니다.
+
+### 빌드와 검증
+
+```sh
+make                # 최종본의 풀이와 확인 도구 51개를 bin/에 빌드
+make verify         # 빠른 확인 67개 항목(약 22초)
+make verify-long    # 오래 걸리는 확인까지 81개 항목(약 5분)
+make clean
+```
+
+gcc 13(리눅스)에서 경고 없이 빌드되고, 두 검증 모두 실패 0으로 통과했습니다. 시간을 재는 항목은 실행 환경마다 값이 달라 비교하지 않고, 계산 결과만 기록된 값과 비교합니다.
+
 ## 폴더 구성
 
 문제마다 폴더가 하나씩 있습니다. `02b_`처럼 번호 뒤에 b가 붙은 폴더는 원래 문제를 대신하려고 새로 만들어 시험한 안입니다.
@@ -9,6 +55,8 @@
 | 파일 | 내용 |
 |---|---|
 | `problem.md` | 최종 문제 본문과 정답 확인. 첫 커밋은 원고 그대로이고, 이후 수정 커밋마다 바뀝니다. |
+| `README.md` | 최종본에서의 판단, 폴더 파일 설명, 실행 방법, 확인한 값(최종본에서 쓰는 폴더에만 있습니다) |
+| `check/` | 독자에게 주는 확인 도구와 정답 파일(최종본에서 쓰는 폴더에만 있습니다) |
 | `solution/` | 직접 푼 풀이 코드와 검증 코드 |
 | `record.md` | 풀이 기록. 무엇을 실행했고 어떤 결과가 나왔는지, 문제 의도와 맞았는지, AI의 실제 반응과 문제 품질 평가, 무엇을 고쳤는지 적습니다. |
 | `ai_experiment/` | AI에게 같은 질문을 10번 물은 실험의 질문, 받은 답 10개, 채점 요약(`summary.md`) |
@@ -69,3 +117,6 @@ Intel Xeon 2.3GHz 4코어, Linux, gcc 13.3, glibc 2.39. 시간 측정값은 이 
 
 - 다른 회사의 AI는 실험하지 않았습니다. 같은 질문이라도 다른 AI는 다르게 답할 수 있습니다.
 - macOS 표준 라이브러리 qsort의 동작은 확인하지 못했습니다(검증 환경이 Linux입니다).
+- 최종본의 11번(부분집합 합 탐색 크기)으로는 AI에게 10번 묻는 실험을 아직 하지 않았습니다.
+- macOS와 Windows에서는 최종본의 빌드와 실행을 확인하지 못했습니다.
+- 최종 원고에는 확인 도구 위치를 "예제 저장소의 부록 폴더"로만 적었습니다. 실제 경로는 편집 단계에서 정해야 합니다.
