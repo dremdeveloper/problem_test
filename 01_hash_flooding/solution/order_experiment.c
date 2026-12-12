@@ -19,6 +19,7 @@
 #define TABLE_SIZE (1u << TABLE_BITS)
 
 static unsigned int key_of[TABLE_SIZE];
+static unsigned long long block_of[TABLE_SIZE];   /* 같은 블록을 두 번 뽑은 경우를 가려내려고 블록 번호도 기억 */
 static unsigned char used[TABLE_SIZE];
 
 static void index_to_block(unsigned long long r, char *out)
@@ -54,11 +55,14 @@ static unsigned run(int mode)
         unsigned int v = fnv_block(2166136261u, b);
         unsigned int slot = (v * 2654435761u) >> (32 - TABLE_BITS);
         while (used[slot]) {
-            if (key_of[slot] == v) return i + 1;
+            if (key_of[slot] == v && block_of[slot] != r) return i + 1;   /* 서로 다른 블록이어야 충돌 */
+            if (key_of[slot] == v) break;                                 /* 같은 블록을 또 뽑음: 무시 */
             slot = (slot + 1) & (TABLE_SIZE - 1);
         }
+        if (used[slot]) continue;
         used[slot] = 1;
         key_of[slot] = v;
+        block_of[slot] = r;
     }
     return 0;
 }

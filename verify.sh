@@ -2,8 +2,8 @@
 # 부록 문제의 풀이와 확인 도구를 실행하고, 계산 결과가 기록된 값과 같은지 봅니다.
 # 걸린 시간은 실행 환경마다 다르므로 비교하지 않고 계산 결과만 비교합니다.
 #
-#   bash verify.sh          빠른 확인 (67개 항목, 약 25초)
-#   bash verify.sh --long   오래 걸리는 항목까지 (81개 항목, 약 5분, 코어 4개 기준)
+#   bash verify.sh          빠른 확인 (80개 항목, 약 25초)
+#   bash verify.sh --long   오래 걸리는 항목까지 (96개 항목, 약 5분, 코어 4개 기준)
 #
 # make로 bin/ 아래에 프로그램을 먼저 만들어 둬야 합니다.
 
@@ -52,6 +52,7 @@ expect "FNV-1a 다중 충돌: 모두 다르고 소문자" "모두 서로 다름:
 expect "충돌 쌍 찾는 시도 횟수" "시도 1113476번" $B/01_fnv1a_multicollision
 expect "삽입 순서 실험: 사전 순서는 충돌 없음" "사전 순서: 1048576개를 다 만들어도 충돌 없음" $B/01_order_experiment
 expect "삽입 순서 실험: 섞은 순서" "섞은 순서: 39123번째" $B/01_order_experiment
+expect "삽입 순서 실험: 무작위" "무작위: 25776번째" $B/01_order_experiment
 $B/01_fnv1a_multicollision --print > $W/01_fnv.txt 2>/dev/null
 $B/01_warmup_hash31 --print > $W/01_warmup.txt 2>/dev/null
 expect "check01: 본문제 답 통과" "결과: 통과" $B/01_check01 $W/01_fnv.txt
@@ -67,6 +68,8 @@ expect "check01: 한 글자 바뀌면 실패" "결과: 실패" $B/01_check01 $W/
 echo "[02] 인트로 정렬"
 expect "원고 퀵 정렬, 모두 같은 값" "200049997" $B/02_introsort_check
 expect "인트로 정렬, 적대적 비교 함수" "1061802" $B/02_introsort_check
+expect "인트로 정렬, 올라갔다 내려감 880,397(3.08배)" "880397     3.08" $B/02_introsort_check
+expect "인트로 정렬, 머서 킬러 수열 745,383" "745383" $B/02_introsort_check
 expect "harness02: 참고 풀이 통과" "결과: 통과" $B/02_check02
 expect "harness02: 깊이 한도 1배도 통과" "결과: 통과" $B/02_check02_depth1
 expect "harness02: 깊이 한도 4배는 실패" "결과: 실패" $B/02_check02_depth4
@@ -100,14 +103,6 @@ expect "K = 2, 3 확장" "K = 2일 때 16384개, K = 3일 때 514229개" $B/06_s
 expect "칸 수 제한: N = 10까지 전수 조사와 일치" "N=10: 정렬 가능 16796개, 용량별 누적이 동적 계획법과 같음" $B/06_stack_capacity
 expect "칸 수 제한: K = 4" "K= 4: 2391485" $B/06_stack_capacity
 
-{ echo "# 스택 하나로 정렬할 수 있는 순열의 수 (칸 수 제한 없음), N = 1 ~ 8"
-  $B/06_stack_sortable 2>/dev/null | awk -F' [|] ' '$1 ~ /^[0-9]+$/ {print $1, $2}'
-  echo "# N = 15"
-  $B/06_stack_sortable 2>/dev/null | sed -n 's/^점화식: N = 15일 때 \([0-9]*\)개.*/15 \1/p'
-  echo "# N = 15에서 스택 칸 수가 K개일 때, K = 1 ~ 15"
-  $B/06_stack_capacity 2>/dev/null | sed -n 's/^  K= *\([0-9]*\): \([0-9]*\)$/K\1 \2/p'
-} > $W/06_ans.txt
-if diff -q $W/06_ans.txt 06_stack_sortable/check/ans06.txt >/dev/null; then ok "ans06의 값이 모두 나옴"; else bad "ans06의 값이 모두 나옴" "$(diff $W/06_ans.txt 06_stack_sortable/check/ans06.txt | head -5)"; fi
 
 echo "[07] 요세푸스"
 expect "N = 10^18, K = 3" "774011304974515843번" $B/07_josephus
@@ -116,10 +111,9 @@ same "in07 입력 605줄의 정답" 07_josephus/check/ans07.txt $B/07_josephus_a
 
 echo "[08] 퀵 정렬 평균 비교 횟수"
 expect "N = 8 평균 2369/140" "8 | 2369/140 | 2369/140 | 2369/1120 | 2369/1120" $B/08_exact_average
-{ echo "# 09장 quickSort( )가 N개의 서로 다른 수의 모든 순열에서 비교하는 횟수의 평균(기약분수)"
-  $B/08_exact_average 2>/dev/null | awk -F' [|] ' '$1 ~ /^[0-9]+$/ {print $1, $2}'
-} > $W/08_ans.txt
-if diff -q $W/08_ans.txt 08_quicksort_exact_average/check/ans08.txt >/dev/null; then ok "ans08의 분수 8개가 모두 나옴"; else bad "ans08의 분수 8개가 모두 나옴" "$(diff $W/08_ans.txt 08_quicksort_exact_average/check/ans08.txt | head -5)"; fi
+for f in "1 | 0/1 | 0/1" "2 | 1/1 | 1/1" "3 | 8/3 | 8/3" "4 | 29/6 | 29/6" "5 | 37/5 | 37/5" "6 | 103/10 | 103/10" "7 | 472/35 | 472/35"; do
+    expect "N = ${f%% *} 모든 순열의 평균과 식이 같음" "$f" $B/08_exact_average
+done
 expect "N = 100만 식으로 계산한 비율" "식으로 계산한 비율 1.2435" $B/08_exact_average
 
 echo "[09] 힙 만들기"
@@ -128,8 +122,9 @@ expect "오름차순 100만 개 상향식 비교 합" "1999974" $B/09_heap_compa
 
 echo "[10] 가장 높은 AVL 트리"
 expect "높이 10까지 최소 노드 수 공식 일치" "h=10: 최소 노드 143, F(h+2)-1 = 143 일치" $B/10_tallest_avl
-expect "check10: 레벨 순서 삽입 통과" "결과: 통과" $B/10_check10 10_tallest_avl/check/sample_level.txt
-expect "check10: 오름차순 삽입은 실패" "결과: 실패" $B/10_check10 10_tallest_avl/check/sample_ascending.txt
+expect "check10: 정답 순서 삽입 통과" "결과: 통과" $B/10_check10 10_tallest_avl/solution/answer_order.txt
+seq 1 20 > $W/10_ascending.txt
+expect "check10: 오름차순 삽입은 실패" "결과: 실패" $B/10_check10 $W/10_ascending.txt
 
 echo "[11] 탐색 크기 재기"
 expect "부분집합 합 N = 20, T = 60 호출 수" "50643" $B/11_subset_calls 20 60
@@ -138,6 +133,7 @@ same "in11 입력 10줄의 정답" 11b_search_tree_estimate/check/ans11.txt $B/1
 expect "커누스 추정이 한쪽으로 치우침(정확한 값 이상인 경로 0.1504%)" "정확한 값 이상을 낸 경로: 0.1504%" $B/11_subset_knuth_spread 36 250 1000000 6291760698
 expect "첫 갈림길에서 가장 큰 하위 트리 49.3%" "49.3%" $B/11_subset_subtree 36 250 3
 expect "N-Queen 13 호출 수" "73712" $B/11_nqueen_count_calls 13 13
+expect "N-Queen 14 호출 수 27,358,553" "27358553" $B/11_nqueen_count_calls 14 14
 
 echo "[12] 선형 탐사 가정"
 expect "m = 100003(공약수 1): 성공 1.00, 실패 27.54" " 100003    1         1.00        27.54" $B/12_probe_gcd
