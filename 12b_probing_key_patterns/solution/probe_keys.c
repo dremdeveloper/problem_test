@@ -17,7 +17,8 @@ static int run(int m,double alpha,int kind,unsigned long long seed,double*succ,d
   long long q=0; int T=1000000, done=0;
   while(done<T){unsigned key=rnd(); int h=key%m,c=1,found=0;
     while(used[h]){ if(keyat[h]==key){found=1;break;} h=h+1==m?0:h+1;c++;}
-    if(found) continue; q+=c; done++;}
+    if(found) continue;
+    q+=c; done++;}
   *fail=(double)q/T; return 0;}
 int main(void){
   used=malloc(200000);keyat=malloc(200000*4);
