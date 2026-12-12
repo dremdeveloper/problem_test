@@ -111,7 +111,7 @@ $(B)/16_%: 16_dijkstra_1m/check/%.c 16_dijkstra_1m/check/city16.h | $(B)
 
 $(B)/17_check17: 17_text_diff/check/check17.c | $(B)
 	$(CC) $(CFLAGS) -o $@ $< $(LDLIBS)
-$(B)/17_make_test_files: 17_text_diff/solution/make_test_files.c | $(B)
+$(B)/17_make_test_files: 17_text_diff/check/make_test_files.c | $(B)
 	$(CC) $(CFLAGS) -o $@ $< $(LDLIBS)
 $(B)/17_%: 17_text_diff/solution/%.c | $(B)
 	$(CC) $(CFLAGS) -o $@ $< $(LDLIBS)

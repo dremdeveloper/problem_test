@@ -22,13 +22,19 @@ typedef struct {
     int adj[MAX_MEETINGS];   /* adj[v]: v와 겹치는 회의들의 비트마스크 */
 } Meetings;
 
+/* 0이면 반열린 구간 [시작, 끝): 끝나는 시각에 다른 회의가 시작해도 겹치지 않습니다.
+ * 1이면 닫힌 구간 [시작, 끝]: 끝나는 시각과 시작 시각이 같아도 겹친다고 봅니다(check04 --closed). */
+static int g_closed = 0;
+
 static int popcount(int x) { return __builtin_popcount(x); }
 
 static void build_overlaps(Meetings* m) {
     for (int i = 0; i < m->n; i++) m->adj[i] = 0;
     for (int a = 0; a < m->n; a++) {
         for (int b = a + 1; b < m->n; b++) {
-            if (m->start[a] < m->end[b] && m->start[b] < m->end[a]) {
+            int overlap = g_closed ? (m->start[a] <= m->end[b] && m->start[b] <= m->end[a])
+                                   : (m->start[a] < m->end[b] && m->start[b] < m->end[a]);
+            if (overlap) {
                 m->adj[a] |= 1 << b;
                 m->adj[b] |= 1 << a;
             }
@@ -46,7 +52,7 @@ static int optimal_count(const Meetings* m) {
     int last_end = -1000000, count = 0;
     for (int k = 0; k < m->n; k++) {
         int v = order[k];
-        if (m->start[v] >= last_end) { count++; last_end = m->end[v]; }
+        if (g_closed ? m->start[v] > last_end : m->start[v] >= last_end) { count++; last_end = m->end[v]; }
     }
     return count;
 }

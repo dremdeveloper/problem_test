@@ -55,10 +55,10 @@ expect "삽입 순서 실험: 섞은 순서" "섞은 순서: 39123번째" $B/01_
 $B/01_fnv1a_multicollision --print > $W/01_fnv.txt 2>/dev/null
 $B/01_warmup_hash31 --print > $W/01_warmup.txt 2>/dev/null
 expect "check01: 본문제 답 통과" "결과: 통과" $B/01_check01 $W/01_fnv.txt
-expect "check01: 몸풀기 답 통과" "결과: 통과" $B/01_check01 --warmup $W/01_warmup.txt
+expect "check01: 몸풀기 답 통과" "결과: 통과" $B/01_check01 --hash31 $W/01_warmup.txt
 expect "check01: 몸풀기 답을 본문제로 내면 실패" "결과: 실패" $B/01_check01 $W/01_warmup.txt
 head -n 30000 $W/01_warmup.txt > $W/01_short.txt
-expect "check01: 3만 개만 내면 실패" "결과: 실패" $B/01_check01 --warmup $W/01_short.txt
+expect "check01: 3만 개만 내면 실패" "결과: 실패" $B/01_check01 --hash31 $W/01_short.txt
 { head -n 32767 $W/01_fnv.txt; head -n 1 $W/01_fnv.txt; } > $W/01_dup.txt
 expect "check01: 같은 줄이 섞이면 실패" "결과: 실패" $B/01_check01 $W/01_dup.txt
 sed '1s/^./z/' $W/01_fnv.txt > $W/01_changed.txt
@@ -76,14 +76,15 @@ echo "[03] 동전 그리디 판별"
 expect "몸풀기 7, 5, 1의 반례 10원" "몸풀기 판별기 10원, 피어슨 10원" $B/03_coin_check
 expect "시험용 체계의 가장 작은 반례" "가장 작은 반례 1000000006원" $B/03_coin_check
 expect "두 방법 스트레스 테스트 불일치 0" "두 방법 불일치 0개" $B/03_coin_check
-same "in03 입력 54개 체계의 정답" 03_coin_greedy_check/check/ans03.txt $B/03_coin_answer < 03_coin_greedy_check/check/in03.txt
+same "in03 입력 1,008개 체계의 정답" 03_coin_greedy_check/check/ans03.txt $B/03_coin_answer < 03_coin_greedy_check/check/in03.txt
 
 echo "[04] 회의실 그리디 반례"
 expect "몸풀기 반례 두 개" "짧은 회의부터 1개, 최적 2개" $B/04_check_examples
-expect "check04: 원고의 11개 회의는 반례" "결과: 반례" $B/04_check04 04_meeting_min_overlap/check/sample_11.txt
-expect "check04: 9개 회의는 다시 세는 규칙의 반례가 아님" "결과: 반례 아님" $B/04_check04 04_meeting_min_overlap/check/sample_9.txt
-expect "check04: 9개 회의는 처음 한 번만 세는 규칙의 반례" "결과: 반례" $B/04_check04 --static 04_meeting_min_overlap/check/sample_9.txt
-sed 's/^4 7$/3 7/' 04_meeting_min_overlap/check/sample_11.txt > $W/04_changed.txt
+expect "check04: 원고의 11개 회의는 반례" "결과: 반례" $B/04_check04 04_meeting_min_overlap/check/example_11.txt
+expect "check04: 9개 회의는 다시 세는 규칙의 반례가 아님" "결과: 반례 아님" $B/04_check04 04_meeting_min_overlap/check/example_9_count_once.txt
+expect "check04: 9개 회의는 처음 한 번만 세는 규칙의 반례" "처음 한 번만 세는 규칙: 동점 처리에 따라 3 ~ 3개 (반례)" $B/04_check04 04_meeting_min_overlap/check/example_9_count_once.txt
+expect "check04: --closed로 보면 11개 회의는 반례가 아님" "결과: 반례 아님" $B/04_check04 --closed 04_meeting_min_overlap/check/example_11.txt
+sed 's/^4 7$/3 7/' 04_meeting_min_overlap/check/example_11.txt > $W/04_changed.txt
 expect "check04: 회의 하나를 바꾸면 반례가 아님" "결과: 반례 아님" $B/04_check04 $W/04_changed.txt
 
 echo "[05] 스트레스 테스트 공장"
@@ -111,7 +112,7 @@ if diff -q $W/06_ans.txt 06_stack_sortable/check/ans06.txt >/dev/null; then ok "
 echo "[07] 요세푸스"
 expect "N = 10^18, K = 3" "774011304974515843번" $B/07_josephus
 expect "빠른 점화식과 O(N) 점화식 대조" "모두 일치" $B/07_josephus
-same "in07 입력 12개의 정답" 07_josephus/check/ans07.txt $B/07_josephus_answer < 07_josephus/check/in07.txt
+same "in07 입력 605줄의 정답" 07_josephus/check/ans07.txt $B/07_josephus_answer < 07_josephus/check/in07.txt
 
 echo "[08] 퀵 정렬 평균 비교 횟수"
 expect "N = 8 평균 2369/140" "8 | 2369/140 | 2369/140 | 2369/1120 | 2369/1120" $B/08_exact_average
@@ -133,7 +134,7 @@ expect "check10: 오름차순 삽입은 실패" "결과: 실패" $B/10_check10 1
 echo "[11] 탐색 크기 재기"
 expect "부분집합 합 N = 20, T = 60 호출 수" "50643" $B/11_subset_calls 20 60
 expect "동적 계획법 N = 36, T = 250 호출 수" "호출 수: 6291760698" $B/11_subset_dp 36 250
-same "in11 입력 12개의 정답" 11b_search_tree_estimate/check/ans11.txt $B/11_subset_dp < 11b_search_tree_estimate/check/in11.txt
+same "in11 입력 10줄의 정답" 11b_search_tree_estimate/check/ans11.txt $B/11_subset_dp < 11b_search_tree_estimate/check/in11.txt
 expect "커누스 추정이 한쪽으로 치우침(정확한 값 이상인 경로 0.1504%)" "정확한 값 이상을 낸 경로: 0.1504%" $B/11_subset_knuth_spread 36 250 1000000 6291760698
 expect "첫 갈림길에서 가장 큰 하위 트리 49.3%" "49.3%" $B/11_subset_subtree 36 250 3
 expect "N-Queen 13 호출 수" "73712" $B/11_nqueen_count_calls 13 13
@@ -165,6 +166,11 @@ expect "check17: 예제 통과" "결과: 통과" $B/17_check17 $EX/example_old.t
 expect "check17: 전부 지우고 전부 넣으면 실패" "결과: 실패" $B/17_check17 $EX/example_old.txt $EX/example_new.txt $W/17_all.diff
 sed '2d' $W/17_ex.diff > $W/17_missing.diff
 expect "check17: 한 줄 빠지면 실패" "결과: 실패" $B/17_check17 $EX/example_old.txt $EX/example_new.txt $W/17_missing.diff
+$B/17_make_test_files 10000 100 $W/17_old1.txt $W/17_new1.txt >/dev/null 2>&1
+$B/17_line_diff $W/17_old1.txt $W/17_new1.txt > $W/17_1.diff 2>$W/17_1.log
+expect "17 1만 줄 공통 9932줄, 지움 68, 추가 64" "공통 9932, 지움 68, 추가 64" cat $W/17_1.log
+expect "check17: 1만 줄 결과 통과" "결과: 통과" $B/17_check17 $W/17_old1.txt $W/17_new1.txt $W/17_1.diff 9932
+expect "check17: 최장 공통 부분 수열 길이가 다르면 실패" "결과: 실패" $B/17_check17 $W/17_old1.txt $W/17_new1.txt $W/17_1.diff 9933
 
 if [ $LONG = 1 ]; then
     echo "[오래 걸리는 항목]"
@@ -185,9 +191,11 @@ if [ $LONG = 1 ]; then
     expect "15 N = 15 해 개수" "N=15: 해 2279184 |" cat $W/15_q.txt
     expect "15 N = 16 해 개수" "N=16: 해 14772512 |" cat $W/15_q.txt
     expect "16 한 변 1000 도시 모서리에서 모서리까지" "47006" $B/16_path_answer
-    $B/17_make_test_files 100000 2000 $W/17_old.txt $W/17_new.txt >/dev/null 2>&1
+    $B/17_make_test_files 100000 1000 $W/17_old.txt $W/17_new.txt >/dev/null 2>&1
     $B/17_line_diff $W/17_old.txt $W/17_new.txt > $W/17_big.diff 2>$W/17_big.log
     expect "17 10만 줄 비교 결과 통과(약 40초)" "결과: 통과" $B/17_check17 $W/17_old.txt $W/17_new.txt $W/17_big.diff
+    expect "17 10만 줄 공통 99324줄, 지움 676, 추가 661" "공통 99324, 지움 676, 추가 661" cat $W/17_big.log
+    expect "check17: 안내 문서의 값 99324와 비교해도 통과" "결과: 통과" $B/17_check17 $W/17_old.txt $W/17_new.txt $W/17_big.diff 99324
 fi
 
 echo

@@ -7,23 +7,23 @@
  * 1,000번에 한 번꼴로만 넘는 값입니다(자유도 4, 13, 41에서 18.47, 34.53, 74.74).
  *
  * 컴파일: gcc -O2 harness05.c 내_트리.c -o check05 -lm
- *        (내_트리.c에는 #include "tree05.h"와 random_tree( )가 있고 main( )은 없어야 합니다)
+ *        (내_트리.c에는 #include "tree_iface.h"와 random_tree( )가 있고 main( )은 없어야 합니다)
  * 실행:   ./check05
  */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include "tree05.h"
+#include "tree_iface.h"
 
 #define TRIALS_PER_SHAPE 4000
 
-static int count_nodes(const TreeNode *t) { return t ? 1 + count_nodes(t->left) + count_nodes(t->right) : 0; }
-static void free_tree(TreeNode *t) { if (t) { free_tree(t->left); free_tree(t->right); free(t); } }
+static int count_nodes(const TNode *t) { return t ? 1 + count_nodes(t->left) + count_nodes(t->right) : 0; }
+static void free_tree(TNode *t) { if (t) { free_tree(t->left); free_tree(t->right); free(t); } }
 
 /* 모양을 번호 하나로 바꿉니다. 노드 n개짜리 모양을 0 ~ C(n)-1로 빠짐없이 한 번씩 셉니다.
  * 왼쪽 서브트리 노드 수 k가 작은 모양부터, 같은 k 안에서는 (왼쪽 번호, 오른쪽 번호) 순서로 셉니다. */
 static long long catalan[12];
-static long long shape_rank(const TreeNode *t, int n)
+static long long shape_rank(const TNode *t, int n)
 {
     if (n == 0) return 0;
     int k = count_nodes(t->left);
@@ -45,7 +45,7 @@ int main(void)
         long long *cnt = calloc((size_t)kinds, sizeof *cnt);
         int wrong_size = 0;
         for (long long i = 0; i < trials; i++) {
-            TreeNode *t = random_tree(n);
+            TNode *t = random_tree(n);
             if (count_nodes(t) != n) { wrong_size = 1; free_tree(t); break; }
             cnt[shape_rank(t, n)]++;
             free_tree(t);

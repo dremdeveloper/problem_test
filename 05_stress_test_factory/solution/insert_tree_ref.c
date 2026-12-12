@@ -4,24 +4,34 @@
  * 확인 도구가 이 코드를 실패로 판정하는지 보려고 둔 파일입니다.
  */
 #include <stdlib.h>
-#include "../check/tree05.h"
+#include "../check/tree_iface.h"
 
 static unsigned long long rng = 0x9E3779B97F4A7C15ULL;
 static unsigned long long next_u64(void) { rng ^= rng << 13; rng ^= rng >> 7; rng ^= rng << 17; return rng; }
 
-static TreeNode *insert(TreeNode *t, int key)
+/* 키를 붙이려고 TNode를 첫 멤버로 둔 노드입니다. 확인 도구에는 &node->link를 넘깁니다. */
+typedef struct KeyNode {
+    TNode link;
+    int key;
+} KeyNode;
+
+static TNode *insert(TNode *t, int key)
 {
-    if (!t) { t = malloc(sizeof *t); t->key = key; t->left = t->right = NULL; return t; }
-    if (key < t->key) t->left = insert(t->left, key); else t->right = insert(t->right, key);
+    if (!t) {
+        KeyNode *k = malloc(sizeof *k);
+        k->key = key; k->link.left = k->link.right = NULL;
+        return &k->link;
+    }
+    if (key < ((KeyNode *)t)->key) t->left = insert(t->left, key); else t->right = insert(t->right, key);
     return t;
 }
 
-TreeNode *random_tree(int n)
+TNode *random_tree(int n)
 {
     int keys[64];
     for (int i = 0; i < n; i++) keys[i] = i + 1;
     for (int i = n - 1; i > 0; i--) { int j = (int)(next_u64() % (unsigned long long)(i + 1)); int t = keys[i]; keys[i] = keys[j]; keys[j] = t; }
-    TreeNode *t = NULL;
+    TNode *t = NULL;
     for (int i = 0; i < n; i++) t = insert(t, keys[i]);
     return t;
 }

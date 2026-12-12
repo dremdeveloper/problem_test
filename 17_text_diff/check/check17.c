@@ -1,7 +1,8 @@
 /*
  * 문제 17 확인 도구: 변경 내역이 빠짐없고, 가장 적은 변경인지 확인합니다.
  *
- * 실행: ./check17 옛파일 새파일 변경내역파일
+ * 실행: ./check17 옛파일 새파일 변경내역파일 [최장공통부분수열길이]
+ *       네 번째 값을 주면 직접 계산하지 않고 그 값과 비교합니다(10만 줄 파일은 안내 문서의 99324).
  * 변경 내역 형식: 한 줄에 하나씩, 같은 줄은 " 내용", 지운 줄은 "-내용", 추가한 줄은 "+내용"
  * 통과 조건
  *   1. " "과 "-" 줄을 차례로 이으면 옛 파일과 똑같고, " "과 "+" 줄을 이으면 새 파일과 똑같다
@@ -79,7 +80,7 @@ static long min_edits(const int *A, int n, const int *B, int m)
 
 int main(int argc, char **argv)
 {
-    if (argc != 4) { fprintf(stderr, "사용법: %s 옛파일 새파일 변경내역파일\n", argv[0]); return 2; }
+    if (argc != 4 && argc != 5) { fprintf(stderr, "사용법: %s 옛파일 새파일 변경내역파일 [최장공통부분수열길이]\n", argv[0]); return 2; }
     long sa, sb, sd;
     char *ba = read_file(argv[1], &sa), *bb = read_file(argv[2], &sb), *bd = read_file(argv[3], &sd);
     Lines La, Lb, Ld;
@@ -107,7 +108,11 @@ int main(int argc, char **argv)
         printf("변경 내역이 빠졌습니다: 옛 파일 %d줄 중 %d줄, 새 파일 %d줄 중 %d줄만 나옵니다\n", La.count, ia, Lb.count, ib); ok = 0;
     }
     printf("옛 파일 %d줄, 새 파일 %d줄, 변경 내역: 같음 %ld, 지움 %ld, 추가 %ld\n", La.count, Lb.count, kept, del, add);
-    if (ok) {
+    if (ok && argc == 5) {
+        long lcs = atol(argv[4]);
+        printf("주어진 최장 공통 부분 수열 길이 %ld, 이 변경 내역에서 그대로 남긴 줄 %ld\n", lcs, kept);
+        if (kept != lcs) { printf("그대로 남긴 줄 수가 최장 공통 부분 수열 길이와 다릅니다\n"); ok = 0; }
+    } else if (ok) {
         int *A = malloc(sizeof(int) * (La.count + 1)), *B = malloc(sizeof(int) * (Lb.count + 1));
         for (int i = 0; i < La.count; i++) A[i] = line_id(La.text[i]);
         for (int j = 0; j < Lb.count; j++) B[j] = line_id(Lb.text[j]);

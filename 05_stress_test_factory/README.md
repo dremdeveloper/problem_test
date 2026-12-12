@@ -7,7 +7,7 @@
 | 파일 | 하는 일 |
 | :-- | :-- |
 | check/harness05.c | 확인 도구. 독자의 `random_tree(n)`로 노드 3, 4, 5개 트리를 여러 번 만들어 모양별 빈도가 고른지 카이제곱으로 판정합니다. |
-| check/tree05.h | 확인 도구와 독자 코드가 함께 쓰는 선언 |
+| check/tree_iface.h | 독자의 생성기가 지킬 약속. `TNode` 구조체와 `TNode *random_tree(int n);` |
 | solution/uniform_tree_ref.c | 참고 답안(카탈란 수 비율로 왼쪽 서브트리 크기를 고름) |
 | solution/insert_tree_ref.c | 흔히 받는 틀린 답(무작위 순서 삽입). 확인 도구가 실패로 판정해야 합니다. |
 | solution/shape_frequency.c | 두 방법의 모양별 빈도를 세어 보여 줍니다. |

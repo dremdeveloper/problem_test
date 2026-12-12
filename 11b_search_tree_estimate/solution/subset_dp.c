@@ -10,7 +10,8 @@
  * 입니다. 표의 칸은 (N + 2) × (목푯값 + 1)개뿐이라 순식간에 끝납니다.
  *
  * 실행: ./subset_dp N 목푯값        한 경우만 계산
- *       ./subset_dp < in11.txt      첫 줄 T, 다음 T줄에 "N 목푯값"을 읽어 줄마다 호출 수 출력
+ *       ./subset_dp < in11.txt      줄마다 "N 목푯값"을 읽어 "N 목푯값 호출수 해의수"를 출력
+ *                                   (해의 수는 합이 목푯값이 되는 부분집합의 수, 백트래킹이 해를 찾는 횟수)
  */
 #include <stdio.h>
 #include <stdlib.h>
@@ -22,6 +23,7 @@ typedef unsigned __int128 u128;
 #define MAXT 5050
 
 static u128 C[MAXN + 2][MAXT + 1];
+static u128 S[MAXN + 2][MAXT + 1];   /* 같은 호출 아래에서 찾는 해의 수 */
 
 static int maxRemainingSum(int start, int N)
 {
@@ -35,12 +37,16 @@ static u128 count_calls(int N, int target)
         for (int sum = target; sum >= 0; sum--) {
             if (sum == target || start > N || sum + maxRemainingSum(start, N) < target) {
                 C[start][sum] = 1;
+                S[start][sum] = sum == target;
                 continue;
             }
-            u128 c = 1;
-            for (int num = start; num <= N && sum + num <= target; num++)
+            u128 c = 1, sol = 0;
+            for (int num = start; num <= N && sum + num <= target; num++) {
                 c += C[num + 1][sum + num];
+                sol += S[num + 1][sum + num];
+            }
             C[start][sum] = c;
+            S[start][sum] = sol;
         }
     }
     return C[1][0];
@@ -72,13 +78,13 @@ int main(int argc, char **argv)
         printf("\n걸린 시간: %.3f밀리초\n", ms);
         return 0;
     }
-    int T;
-    if (scanf("%d", &T) != 1) return 1;
-    while (T--) {
-        int N, target;
-        if (scanf("%d %d", &N, &target) != 2) return 1;
+    int N, target;
+    while (scanf("%d %d", &N, &target) == 2) {
         if (!valid(N, target)) { fprintf(stderr, "범위를 벗어난 입력: %d %d\n", N, target); return 1; }
+        printf("%d %d ", N, target);
         print_u128(count_calls(N, target));
+        putchar(' ');
+        print_u128(S[1][0]);
         putchar('\n');
     }
     return 0;

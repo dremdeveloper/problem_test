@@ -5,7 +5,7 @@
  * 확인: gcc -O2 ../check/harness05.c uniform_tree_ref.c -o check05 -lm && ./check05
  */
 #include <stdlib.h>
-#include "../check/tree05.h"
+#include "../check/tree_iface.h"
 
 static unsigned long long rng = 0x9E3779B97F4A7C15ULL;
 static unsigned long long next_u64(void) { rng ^= rng << 13; rng ^= rng >> 7; rng ^= rng << 17; return rng; }
@@ -13,7 +13,7 @@ static unsigned long long next_u64(void) { rng ^= rng << 13; rng ^= rng >> 7; rn
 static unsigned long long C[34];
 static int ready = 0;
 
-TreeNode *random_tree(int n)
+TNode *random_tree(int n)
 {
     if (!ready) {
         C[0] = 1;
@@ -24,8 +24,7 @@ TreeNode *random_tree(int n)
     unsigned long long r = next_u64() % C[n];
     int k = 0;
     while (r >= C[k] * C[n - 1 - k]) { r -= C[k] * C[n - 1 - k]; k++; }
-    TreeNode *root = malloc(sizeof *root);
-    root->key = 0;
+    TNode *root = malloc(sizeof *root);
     root->left = random_tree(k);
     root->right = random_tree(n - 1 - k);
     return root;

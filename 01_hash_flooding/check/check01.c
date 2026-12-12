@@ -6,7 +6,7 @@
  *   - 서로 다른 문자열이 32,768개 이상
  *   - 모든 문자열이 영어 소문자로만 이루어지고 길이가 1 ~ 100자
  *   - 모든 문자열의 FNV-1a 해시값이 같음
- * 몸풀기:  ./check01 --warmup 파일
+ * 몸풀기:  ./check01 --hash31 파일
  *   - 서로 다른 문자열이 30,001개 이상(3만 개 넘게)
  *   - 모든 문자열의 31 다항식 해시값이 같음(글자 종류와 길이는 따지지 않되 한 줄 1,000자까지)
  *
@@ -39,9 +39,9 @@ static int cmp_str(const void *a, const void *b)
 
 int main(int argc, char **argv)
 {
-    int warmup = argc == 3 && strcmp(argv[1], "--warmup") == 0;
+    int warmup = argc == 3 && strcmp(argv[1], "--hash31") == 0;
     if (!(argc == 2 || warmup)) {
-        fprintf(stderr, "사용법: %s 파일  또는  %s --warmup 파일\n", argv[0], argv[0]);
+        fprintf(stderr, "사용법: %s 파일  또는  %s --hash31 파일\n", argv[0], argv[0]);
         return 2;
     }
     FILE *f = fopen(argv[argc - 1], "r");

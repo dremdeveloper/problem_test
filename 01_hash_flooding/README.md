@@ -8,7 +8,7 @@ AI는 충돌 쌍을 이어 붙이는 방향은 대개 맞게 알려 주지만, �
 
 | 파일 | 하는 일 |
 | :-- | :-- |
-| check/check01.c | 확인 도구. 문자열 파일이 조건(서로 다른 32,768개, 소문자, 100자 이하, FNV-1a 값이 모두 같음)을 만족하는지 판정합니다. `--warmup`을 주면 31 해시 몸풀기를 판정합니다. |
+| check/check01.c | 확인 도구. 문자열 파일이 조건(서로 다른 32,768개, 소문자, 100자 이하, FNV-1a 값이 모두 같음)을 만족하는지 판정합니다. `--hash31`을 주면 31 해시 몸풀기를 판정합니다. |
 | solution/warmup_hash31.c | 몸풀기 답. 'Aa'와 'BB'를 15번 골라 30자 문자열 32,768개를 만들고, 초깃값에 시드를 넣어도 공격이 통하는지 확인합니다. |
 | solution/fnv1a_multicollision.c | 본 문제 답. 6글자 블록 충돌 쌍 15개를 연달아 찾아 90자 문자열 32,768개를 만듭니다(주(Joux)의 다중 충돌). |
 | solution/order_experiment.c | 블록을 사전 순서로 만들면 충돌 쌍이 나오지 않는 이유를 보여 주는 실험입니다. |
@@ -20,7 +20,7 @@ make
 bin/01_fnv1a_multicollision --print > work/01_fnv.txt
 bin/01_check01 work/01_fnv.txt
 bin/01_warmup_hash31 --print > work/01_w.txt
-bin/01_check01 --warmup work/01_w.txt
+bin/01_check01 --hash31 work/01_w.txt
 ```
 
 1초 조건은 확인 도구가 잴 수 없으므로 문자열을 만드는 프로그램의 실행 시간을 따로 잽니다.
