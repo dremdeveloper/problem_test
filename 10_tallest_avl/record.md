@@ -66,3 +66,4 @@ cd solution && gcc -O2 -o tallest_avl tallest_avl.c && ./tallest_avl
 | 2 | AI 활용 부분을 새 문단으로 떼고 "프롬프트 설계 과제:" 표시 추가 | 전위 순서(3번째 삽입에서 첫 회전, 회전 18번)를 넣어 "회전이 일어난 삽입을 근거로 되돌려 주기"가 실제로 가능함을 확인 |
 | 3 | 정답 확인에 키 1~20의 구체적인 삽입 순서 추가 | 이 순서를 07장 코드에 넣어 회전 0번, 높이 6(getHeight( ) 5) 확인 |
 | 4 | 조건 괄호를 문장으로 풀고, 찾은 삽입 순서를 파일로 저장해 확인 도구 check10으로 판정한다는 문장 추가. 확인 도구 check/check10.c(07장 코드로 넣어 높이와 회전 수를 셈)와 예시 파일 두 개 추가 | check10: 레벨 순서 삽입 예시 통과(회전 0번, 높이 6), 오름차순 삽입 실패. 최소 노드 수 h = 1~10이 F(h + 2) - 1과 일치 |
+| 5 | 정답 삽입 순서를 check/sample_level.txt에서 solution/answer_order.txt로 옮기고 sample_ascending.txt를 지움. problem.md 본문과 정답 확인을 대화창 최종 원고 문장으로 다시 바꿈(appendix_final.md와 같은 문장). | check10: answer_order.txt 통과, 1~20 오름차순 삽입 실패 |

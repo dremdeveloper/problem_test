@@ -1,27 +1,25 @@
 # 문제 07 요세푸스 문제의 생존자 (04장)
 
-판단: 유지했습니다. AI가 O(K log N) 방법을 바로 알려 주는 경우가 많아(ai_experiment 폴더의 실험 10번 모두, 403개 대조 불일치 0) 활동을 O(N) 점화식과의 대조로 정했고, 정답이 하나로 정해지도록 입력 파일과 정답 파일을 두었습니다. AI 활용 방식은 검증형입니다.
+AI 활용 방식: 검증형. 원고는 [appendix_final.md](../appendix_final.md)의 A.2 문제 07입니다.
 
-## 폴더 내용
+## 확인 도구(check/)
 
-| 파일 | 하는 일 |
-| :-- | :-- |
-| check/in07.txt | N, K 쌍 12개(N ≤ 10<sup>18</sup>, K ≤ 100) |
-| check/ans07.txt | 생존자 번호 |
-| solution/josephus.c | O(N) 점화식과 빠른 점화식을 대조하고 N = 10<sup>18</sup>을 계산합니다. |
-| solution/josephus_answer.c | 답안 프로그램 |
+| 파일 | 내용 |
+| :---- | :---- |
+| in07.txt | 'N K' 605줄. N = 1~100과 K = 2~5의 모든 조합(400줄), 무작위 200줄, 10<sup>18</sup> 규모 5줄 |
+| ans07.txt | 줄마다 생존자 번호(1부터) |
+| make_tests07.py | 두 파일을 다시 만드는 스크립트. 답은 『구체수학Concrete Mathematics』 3.3절의 식 J = qN + 1 − D로 계산합니다. D는 1에서 시작해 D ← ⌈qD / (q − 1)⌉를 되풀이하다가 (q − 1)N보다 처음 커진 값입니다. N = 1~100에서는 사람을 한 명씩 빼는 시뮬레이션과 대조합니다. 풀이 코드의 방법과 일부러 다른 방법을 썼습니다. |
 
-## 실행
-
-```sh
-make
-bin/07_josephus_answer < 07_josephus/check/in07.txt > work/07.txt
-diff work/07.txt 07_josephus/check/ans07.txt && echo 통과
-bin/07_josephus
+```
+./내프로그램 < check/in07.txt > my07.txt
+diff my07.txt check/ans07.txt && echo 통과
 ```
 
-## 확인한 값
+## 풀이(solution/)
 
-- K = 3, N = 10<sup>18</sup>: 774,011,304,974,515,843번(0.000001초)
-- O(N) 점화식은 N = 10<sup>9</sup>에 5.44초라서 10<sup>18</sup>에는 약 172년이 걸립니다.
-- 번호를 int로 계산하면 N = 10<sup>18</sup>에서 -1486618624처럼 넘침이 일어납니다.
+| 파일 | 하는 일 | 이 환경에서 나온 값 |
+| :---- | :---- | :---- |
+| josephus.c | O(N) 점화식, O(K log N) 점화식, K = 2 표, 큰 N | K = 3, N = 10<sup>18</sup>의 생존자 774,011,304,974,515,843. O(N) 점화식으로 N = 10억에 5.5초 안팎(10<sup>18</sup>이면 170년이 넘음). 10<sup>18</sup>을 int에 넣으면 −1,486,618,624가 됨 |
+| josephus_answer.c | 채점 형식 풀이(O(K log N)) | ans07.txt와 같음 |
+
+AI 실험(ai_experiment 폴더)에서 받은 코드 10개를 이 확인 데이터와 다른 공식으로 다시 대조했을 때, 404개 입력에서 불일치는 없었습니다.

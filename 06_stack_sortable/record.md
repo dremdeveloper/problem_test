@@ -69,3 +69,4 @@ gcc -O2 -o stack_sortable solution/stack_sortable.c && ./stack_sortable
 | 2 | 스택 용량이 K개로 제한되는 확장 과제와 정답 추가 | N = 1~8에서 직접 센 값과 높이 제한 경로 수가 K = 2(2<sup>N-1</sup>), K = 3(1, 2, 5, 13, 34, 89, 233, 610) 모두 일치 |
 | 3 | AI가 백트래킹 코드를 준다는 문장을, AI가 증명 방향까지 주니 백트래킹 확인 코드는 직접 짜라는 문장으로 고침 | AI 실제 반응 실험(같은 질문 10번)의 결과와 문장이 맞는지 기록의 "AI 실제 반응 실험" 항목과 대조 |
 | 4 | 순서를 바꿈. 독자가 N = 1~8을 직접 세고 2, 3, 1 모양과 점화식 증명을 먼저 글로 쓴 뒤 AI에게 빈틈을 찾게 함. 정답 확인에 N = 15의 K = 1~15 값 추가. 정답 파일 check/ans06.txt 추가(값을 세는 코드는 06b_stack_capacity의 stack_capacity.c) | stack_sortable.c N = 1~8 카탈란 수, 정렬 불가 순열과 2, 3, 1 모양 포함 순열 일치. stack_capacity.c N = 1~10 전수 조사와 경로 수 일치, N = 15의 K별 값이 ans06.txt와 같음 |
+| 5 | 정답 파일 check/ans06.txt를 지움(원고에는 정답 확인의 값으로만 대조). problem.md 본문과 정답 확인을 대화창 최종 원고 문장으로 다시 바꿈(appendix_final.md와 같은 문장). | stack_sortable N = 1~8 카탈란 수, N = 15 9,694,845 |

@@ -62,3 +62,4 @@ gcc -O2 -o knuth_estimate solution/knuth_estimate.c -lm && ./knuth_estimate 14 1
 | 단계 | 수정 내용 | 수정 뒤 다시 확인한 것 |
 |---|---|---|
 | 1 | 최종 원고의 문제 11로 씀. N-Queen 대신 12장 부분집합 합 backtrack( )의 호출 수를 짐작, 커누스 추정, 표 채우기(동적 계획법) 세 단계로 구하는 문제로 바꿈. N-Queen 안은 AI가 10번 모두 실제 값에 가깝게 맞혀 원래 약점이 고쳐지지 않았고(이 폴더 ai_experiment), 부분집합 합은 커누스 추정이 정확한 값보다 작게 나오는 이유를 따지는 일이 독자에게 남음. 풀이 subset_*.c와 knuth_common.h, 확인 도구(in11.txt 12개, ans11.txt) 추가. N-Queen 풀이 두 개는 주석의 이름 표기만 고쳐 남겨 둠. 새 문제로는 아직 AI 반복 실험을 하지 않음 | subset_calls 20 60: 50,643번. subset_calls 36 250: 6,291,760,698번, 11.5초. subset_dp 같은 값 0.6밀리초, in11 출력이 ans11.txt와 같음. 커누스 추정 1,000만 경로 씨앗 10개 모두 정확한 값보다 21~81% 작음. 100만 경로 중 정확한 값 이상은 0.15%이고 그 경로가 합의 99.1% |
+| 2 | in11.txt를 원고의 열 쌍으로 바꾸고 ans11.txt를 "N 목푯값 호출수 해의수" 꼴로 다시 냄. subset_dp.c가 해의 수도 세고 표준 입력의 쌍을 읽도록 고침. problem.md 본문과 정답 확인을 대화창 최종 원고 문장으로 다시 바꿈(appendix_final.md와 같은 문장). | subset_dp 출력이 ans11.txt와 같음, 작은 쌍은 subset_calls와 같음, N-Queen 14 호출 27,358,553 |
