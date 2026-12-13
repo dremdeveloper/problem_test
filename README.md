@@ -2,7 +2,7 @@
 
 [문제별 최종 판단과 양쪽 실험](COMPARISON.md) · [부록 원고](appendix_final.md) · [편집 변경 내역](changes_for_editor.md) · [추가 대조 로그](gpt_experiment/cross_check.log)
 
-기존 Claude 실험과 GPT의 풀이를 검토해 **최종 17문제와 도입·확장 활동 4개**을 정리했습니다. 각 폴더에서 **`problem.md` 하나**가 최종 문제와 정답입니다. 이전 문제와 GPT 초안·개정안의 조건이 달랐던 곳은 풀이와 검사기를 대조해 결정했습니다.
+기존 Claude 실험과 GPT의 풀이를 검토해 **최종 17문제와 도입·확장 활동 4개**를 정리했습니다. 각 폴더에서 **`problem.md` 하나**가 최종 문제와 정답입니다. 이전 문제와 GPT 초안·개정안의 조건이 달랐던 곳은 풀이와 검사기를 대조해 결정했습니다.
 
 [전체 목록](COMPARISON.md)에서 문제 이름을 누르면 본문으로, 판단을 누르면 근거로 이동합니다. 예를 들어 11번의 [문제와 정답](11b_search_tree_estimate/problem.md), [판단 근거](11b_search_tree_estimate/record.md), [Claude 실험](11b_search_tree_estimate/claude_experiment/summary.md), [GPT 통합 결과](11b_search_tree_estimate/gpt_experiment/summary.md)를 따로 확인할 수 있습니다.
 
@@ -19,42 +19,40 @@
 
 기존 Claude 실험은 원래 질문별로 독립 대화 10개를 사용했습니다. GPT는 원문 정답을 볼 수 있었던 한 세션입니다. [GPT 검사 210개](gpt_experiment/VALIDATION_REPORT_V3.md)는 코드 검증 그룹이므로 두 모델의 정답률을 비교할 근거로 쓰지 않습니다. 이번에는 [별도 대조 프로그램](gpt_experiment/check_against_repo.py)으로 최종 17문제의 핵심 항목도 확인했습니다. 개별 검사가 포괄하지 못한 조건은 각 기록에 표시했습니다.
 
-『바로바로 자료구조 알고리즘 C언어 편』 부록에 실린 문제 17개를 직접 풀고, 문제가 의도한 대로 동작하는지 확인한 기록입니다.
-
-## 최종본
-
-검증과 실험을 마친 뒤 부록 원고를 최종본으로 고쳤습니다. 최종 원고 전체는 [appendix_final.md](appendix_final.md)에 있고, 문제마다 쓰는 폴더의 `problem.md`도 같은 최종 문장으로 바꿨습니다. 무엇을 왜 바꿨는지는 각 폴더 `record.md`의 첫 부분과 아래 문서에 있습니다.
+## 『바로바로 자료구조 알고리즘 C언어 편』 부록 최종본
 
 | 문서 | 내용 |
 | :-- | :-- |
 | [appendix_final.md](appendix_final.md) | 최종 원고(부록 머리말, A.1~A.3, 정답 확인, 코칭 상자, 핵심 요약) |
 | [criteria_and_verdicts.md](criteria_and_verdicts.md) | 문제마다 AI를 활용하게 하는 것이 적절한지 본 기준 다섯 가지와 판단 |
 | [changes_for_editor.md](changes_for_editor.md) | 원고 초안과 비교해 바꾼 곳, 편집 단계에서 정해야 할 것 |
-| [verification_log.md](verification_log.md) | 최종본의 숫자를 낸 실행 결과 |
+| [verification_log.md](verification_log.md) | 기존 풀이와 검사 도구의 실행 결과 |
 
-최종본의 문제 번호와 폴더는 다음과 같습니다. 02, 11, 12는 b 폴더가 최종본이고, 원래 폴더(02_quicksort_killer, 11_nqueen_no_formula, 12_linear_probing)와 06b_stack_capacity는 검증 기록으로 남겨 두었습니다. 11b 폴더는 처음에 N-Queen 호출 수를 짐작하는 안이었지만, AI가 10번 모두 맞혀 약점이 고쳐지지 않아 12장 부분집합 합의 호출 수를 세는 문제로 바꿨습니다.
+문제 제목을 누르면 최종 문제와 정답이 열립니다. 폴더에는 풀이와 검사 도구가 있습니다. 두 모델의 결과는 오른쪽 실험 열에서 각각 확인하세요.
 
-| 번호 | 최종 문제 | 폴더 | 초안 대비 | AI 활용 방식 | 확인 도구 |
+| 번호 | 최종 문제 | 폴더 | 활용 방식 | 확인 도구 | 실험 |
 | :---- | :---- | :---- | :---- | :---- | :---- |
-| 01 | 해시값이 모두 같은 문자열 만들기 (13장) | [01_hash_flooding](01_hash_flooding/) | 유지, 문구와 정답 보강 | 검증형 | check01 |
-| 02 | 최악의 입력에도 무너지지 않는 퀵 정렬 (09장) | [02b_introsort_defense](02b_introsort_defense/) | **교체**(킬러 입력 만들기에서 인트로 정렬로) | 검증형 | harness02 |
-| 03 | 그리디가 틀리는 동전 체계 판별하기 (15장) | [03_coin_greedy_check](03_coin_greedy_check/) | 유지, 활동을 검증 중심으로 | 검증형 | in03/ans03 |
-| 04 | 회의실 배정 기준의 반례 찾기 (15장) | [04_meeting_min_overlap](04_meeting_min_overlap/) | 유지, 구간 규칙 명시 | 검증형 | check04 |
-| 05 | 스트레스 테스트 공장 만들기 (07장, 09장, 14장) | [05_stress_test_factory](05_stress_test_factory/) | 유지, 본문에 없는 함수 참조를 고침 | 검증형 | harness05 |
-| 06 | 스택으로 정렬할 수 있는 순열 (05장) | [06_stack_sortable](06_stack_sortable/) | **재구성**(먼저 증명하고 AI가 검토) | 검토형 | 정답 확인 값 |
-| 07 | 요세푸스 문제의 생존자 (04장) | [07_josephus](07_josephus/) | 유지 | 검증형 | in07/ans07 |
-| 08 | 퀵 정렬 비교 횟수의 정확한 공식 (09장) | [08_quicksort_exact_average](08_quicksort_exact_average/) | 유지, 예측 단계 추가 | 예측형 | 정답 확인 값 |
-| 09 | 힙은 하나씩 넣어도 빠를까? (08장) | [09_heap_insert_vs_build](09_heap_insert_vs_build/) | 유지, 예측 단계 추가 | 예측형 | 정답 확인 값 |
-| 10 | 가장 키가 큰 AVL 트리 (07장) | [10_tallest_avl](10_tallest_avl/) | 유지, 높이 정의 보충 | 검증형 | check10 |
-| 11 | 끝까지 돌리기 전에 탐색 크기 재기 (12장, 14장) | [11b_search_tree_estimate](11b_search_tree_estimate/) | **교체**(공식이 없는 수열에서) | 예측형 | in11/ans11 |
-| 12 | 선형 탐사 식이 맞는 조건 (13장) | [12b_probing_key_patterns](12b_probing_key_patterns/) | **재구성**(키 모양 실험과 설명 확인 실험 추가) | 예측형 | 정답 확인 값 |
-| 13 | 8-퍼즐의 모든 배치 탐색하기 (10장, 13장) | [13_8puzzle_all_states](13_8puzzle_all_states/) | 유지, 메모리 조건 명확히 | 검증형 | ans13 |
-| 14 | 2 × 2 큐브의 최장 거리 구하기 (10장, 13장) | [14_2x2_cube](14_2x2_cube/) | 유지, 돌연변이 시험 추가 | 검증형 | ans14 |
-| 15 | N-Queen 속도 경쟁 (12장) | [15_nqueen_speed](15_nqueen_speed/) | 유지, 해의 개수와 방문 수로 판정 | 검증형 | ans15 |
-| 16 | 100만 교차로 길찾기 엔진 (08장, 10장, 11장) | [16_dijkstra_1m](16_dijkstra_1m/) | 유지, 표준 도시 추가 | 검증형 | gen16, check16 |
-| 17 | 텍스트 비교기 (13장, 14장) | [17_text_diff](17_text_diff/) | 유지, 14장 연결 문장 고침 | 검증형 | check17 |
+| 01 | [해시값이 모두 같은 문자열 만들기 (13장)](01_hash_flooding/problem.md) | [01_hash_flooding](01_hash_flooding/) | 검증형 | check01 | [Claude](01_hash_flooding/claude_experiment/summary.md) · [GPT](01_hash_flooding/gpt_experiment/summary.md) |
+| 02 | [최악의 입력에도 무너지지 않는 퀵 정렬 (09장)](02b_introsort_defense/problem.md) | [02b_introsort_defense](02b_introsort_defense/) | 검증형 | harness02 | [Claude](02b_introsort_defense/claude_experiment/summary.md) · [GPT](02b_introsort_defense/gpt_experiment/summary.md) |
+| 03 | [그리디가 틀리는 동전 체계 판별하기 (15장)](03_coin_greedy_check/problem.md) | [03_coin_greedy_check](03_coin_greedy_check/) | 검증형 | in03/ans03 | [Claude](03_coin_greedy_check/claude_experiment/summary.md) · [GPT](03_coin_greedy_check/gpt_experiment/summary.md) |
+| 04 | [회의실 배정 기준의 반례 찾기 (15장)](04_meeting_min_overlap/problem.md) | [04_meeting_min_overlap](04_meeting_min_overlap/) | 검증형 | check04 | [Claude](04_meeting_min_overlap/claude_experiment/summary.md) · [GPT](04_meeting_min_overlap/gpt_experiment/summary.md) |
+| 05 | [스트레스 테스트 공장 만들기 (07장, 09장, 14장)](05_stress_test_factory/problem.md) | [05_stress_test_factory](05_stress_test_factory/) | 검증형 | harness05 | [Claude](05_stress_test_factory/claude_experiment/summary.md) · [GPT](05_stress_test_factory/gpt_experiment/summary.md) |
+| 06 | [스택으로 정렬할 수 있는 순열 (05장)](06_stack_sortable/problem.md) | [06_stack_sortable](06_stack_sortable/) | 검토형 | 정답 확인 값 | [Claude](06_stack_sortable/claude_experiment/summary.md) · [GPT](06_stack_sortable/gpt_experiment/summary.md) |
+| 07 | [요세푸스 문제의 생존자 (04장)](07_josephus/problem.md) | [07_josephus](07_josephus/) | 검증형 | in07/ans07 | [Claude](07_josephus/claude_experiment/summary.md) · [GPT](07_josephus/gpt_experiment/summary.md) |
+| 08 | [퀵 정렬 비교 횟수의 정확한 공식 (09장)](08_quicksort_exact_average/problem.md) | [08_quicksort_exact_average](08_quicksort_exact_average/) | 예측형 | 정답 확인 값 | [Claude](08_quicksort_exact_average/claude_experiment/summary.md) · [GPT](08_quicksort_exact_average/gpt_experiment/summary.md) |
+| 09 | [힙은 하나씩 넣어도 빠를까? (08장)](09_heap_insert_vs_build/problem.md) | [09_heap_insert_vs_build](09_heap_insert_vs_build/) | 예측형 | 정답 확인 값 | [Claude](09_heap_insert_vs_build/claude_experiment/summary.md) · [GPT](09_heap_insert_vs_build/gpt_experiment/summary.md) |
+| 10 | [가장 키가 큰 AVL 트리 (07장)](10_tallest_avl/problem.md) | [10_tallest_avl](10_tallest_avl/) | 검증형 | check10 | [Claude](10_tallest_avl/claude_experiment/summary.md) · [GPT](10_tallest_avl/gpt_experiment/summary.md) |
+| 11 | [끝까지 돌리기 전에 탐색 크기 재기 (12장, 14장)](11b_search_tree_estimate/problem.md) | [11b_search_tree_estimate](11b_search_tree_estimate/) | 예측형 | in11/ans11 | [Claude](11b_search_tree_estimate/claude_experiment/summary.md) · [GPT](11b_search_tree_estimate/gpt_experiment/summary.md) |
+| 12 | [선형 탐사 식이 맞는 조건 (13장)](12b_probing_key_patterns/problem.md) | [12b_probing_key_patterns](12b_probing_key_patterns/) | 예측형 | 정답 확인 값 | [Claude](12b_probing_key_patterns/claude_experiment/summary.md) · [GPT](12b_probing_key_patterns/gpt_experiment/summary.md) |
+| 13 | [8-퍼즐의 모든 배치 탐색하기 (10장, 13장)](13_8puzzle_all_states/problem.md) | [13_8puzzle_all_states](13_8puzzle_all_states/) | 검증형 | ans13 | [Claude](13_8puzzle_all_states/claude_experiment/summary.md) · [GPT](13_8puzzle_all_states/gpt_experiment/summary.md) |
+| 14 | [2 × 2 큐브의 최장 거리 구하기 (10장, 13장)](14_2x2_cube/problem.md) | [14_2x2_cube](14_2x2_cube/) | 검증형 | ans14 | [Claude](14_2x2_cube/claude_experiment/summary.md) · [GPT](14_2x2_cube/gpt_experiment/summary.md) |
+| 15 | [N-Queen 속도 경쟁 (12장)](15_nqueen_speed/problem.md) | [15_nqueen_speed](15_nqueen_speed/) | 검증형 | ans15 | [Claude](15_nqueen_speed/claude_experiment/summary.md) · [GPT](15_nqueen_speed/gpt_experiment/summary.md) |
+| 16 | [100만 교차로 길찾기 엔진 (08장, 10장, 11장)](16_dijkstra_1m/problem.md) | [16_dijkstra_1m](16_dijkstra_1m/) | 검증형 | gen16, check16 | [Claude](16_dijkstra_1m/claude_experiment/summary.md) · [GPT](16_dijkstra_1m/gpt_experiment/summary.md) |
+| 17 | [텍스트 비교기 (13장, 14장)](17_text_diff/problem.md) | [17_text_diff](17_text_diff/) | 검증형 | check17 | [Claude](17_text_diff/claude_experiment/summary.md) · [GPT](17_text_diff/gpt_experiment/summary.md) |
 
-검증형은 AI가 준 코드나 반례를 직접 실행해 확인하는 방식, 예측형은 실행 전에 결과를 짐작해 적고 측정값과 비교하는 방식, 검토형은 증명을 먼저 직접 쓰고 AI에게 빈틈을 찾게 하는 방식입니다. 학생에게는 문제 본문과 해당하는 확인 도구만 제공합니다. 풀이와 검토 기록에는 정답이 나옵니다. 확인 도구 쓰는 법은 폴더마다 있는 `README.md`에 있습니다.
+도입과 확장 활동은 [퀵 정렬의 비교 횟수](02_quicksort_killer/problem.md), [스택 용량](06b_stack_capacity/problem.md), [N-Queen 다음 항 예측](11_nqueen_no_formula/problem.md), [무작위 키의 선형 탐사](12_linear_probing/problem.md)에서 볼 수 있습니다.
+
+검증형은 AI가 준 코드나 반례를 직접 실행해 확인하는 방식, 예측형은 실행 전에 결과를 짐작해 적고 측정값과 비교하는 방식, 검토형은 증명을 먼저 직접 쓰고 AI에게 빈틈을 찾게 하는 방식입니다. 학생에게 배포할 때는 각 문제의 ‘정답 확인’ 앞까지와 해당 확인 도구를 사용하세요. 확인 도구 쓰는 법은 폴더마다 있는 `README.md`에 있습니다.
 
 ### 빌드와 검증
 
