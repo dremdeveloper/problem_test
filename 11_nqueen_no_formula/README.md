@@ -8,9 +8,9 @@
 
 | 실험 | 확인한 내용 |
 |---|---|
-| [기존 Claude](ai_experiment/summary.md) | Claude 답 10개 모두 알려진 일반 닫힌식이 없다고 답하고 N=11~14의 값도 맞혔습니다. 초안에서 기대한 가짜 공식을 반박하는 상황이 생기지 않았습니다. |
+| [기존 Claude](claude_experiment/summary.md) | Claude 답 10개 모두 알려진 일반 닫힌식이 없다고 답하고 N=11~14의 값도 맞혔습니다. 초안에서 기대한 가짜 공식을 반박하는 상황이 생기지 않았습니다. |
 | [GPT](gpt_experiment/) | GPT도 N=14까지 세어 365,596개를 확인했고 유한한 표로 공식의 부재를 증명할 수 없다고 지적했습니다. |
-| [V3 검사 범위](gpt_experiment/ai_experiment/validation_v3/summary.md) | V3는 N=1~10에서 두 가지 탐색 구현을 대조했습니다. 이 결과로 일반항에 관한 주장을 검증할 수는 없습니다. |
+| [V3 검사 범위](gpt_experiment/validation_v3/summary.md) | V3는 N=1~10에서 두 가지 탐색 구현을 대조했습니다. 이 결과로 일반항에 관한 주장을 검증할 수는 없습니다. |
 
 ## 활용 방법
 

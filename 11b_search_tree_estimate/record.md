@@ -12,13 +12,13 @@
 
 Claude가 10번 짐작한 대상은 이전 안인 N-Queen입니다. 이후 원고에서는 문제를 부분집합 합으로 교체했습니다. 새 문제에 대한 Claude 10회 응답은 없습니다.
 
-[당시 질문](ai_experiment/prompt.md) · [채점 결과](ai_experiment/summary.md) · [기존 풀이](solution/)
+[당시 질문](claude_experiment/prompt.md) · [채점 결과](claude_experiment/summary.md) · [기존 풀이](solution/)
 
 ### GPT 실험
 
 GPT 최초 기록도 N-Queen입니다. 부분집합 합은 V2부터 다룹니다. N=36, 목표 250의 경로 100만 개 추정은 시드 10개에 따라 실제 값의 10.542%에서 422.005%까지 달랐습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/ai_experiment/summary_v2.md) · [개정 실행 로그](gpt_experiment/check/revision_results.txt) · [V3 프로그램 검사](gpt_experiment/ai_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [개정 실행 로그](gpt_experiment/check/revision_results.txt) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
 
 ### 추가 대조 결과
 
@@ -77,7 +77,7 @@ gcc -O2 -o knuth_estimate solution/knuth_estimate.c -lm && ./knuth_estimate 14 1
 
 이 저장소를 만든 AI와 같은 모델에게, 도구 없이 대화만 하는 새 대화 10개를 열어 같은 질문을 따로따로 물었습니다. 질문은 독자가 문제를 읽고 AI에게 그냥 물을 법한 형태로 만들었고, 앞선 대화 내용은 서로 보이지 않게 했습니다. 받은 짐작은 저장소에서 실제로 돌린 값과 대조했습니다. 다른 회사의 AI는 시험하지 않았으므로, 아래 결과는 이 모델 하나의 반응입니다.
 
-질문, 받은 답 10개, 채점 요약은 [ai_experiment](ai_experiment/) 폴더에 있습니다. 채점 요약은 [ai_experiment/summary.md](ai_experiment/summary.md)입니다.
+질문, 받은 답 10개, 채점 요약은 [claude_experiment](claude_experiment/) 폴더에 있습니다. 채점 요약은 [claude_experiment/summary.md](claude_experiment/summary.md)입니다.
 
 ### 결과
 
@@ -99,5 +99,5 @@ gcc -O2 -o knuth_estimate solution/knuth_estimate.c -lm && ./knuth_estimate 14 1
 
 | 단계 | 수정 내용 | 수정 뒤 다시 확인한 것 |
 |---|---|---|
-| 1 | 최종 원고의 문제 11로 씀. N-Queen 대신 12장 부분집합 합 backtrack( )의 호출 수를 짐작, 커누스 추정, 표 채우기(동적 계획법) 세 단계로 구하는 문제로 바꿈. N-Queen 안은 AI가 10번 모두 실제 값에 가깝게 맞혀 원래 약점이 고쳐지지 않았고(이 폴더 ai_experiment), 부분집합 합은 커누스 추정이 정확한 값보다 작게 나오는 이유를 따지는 일이 독자에게 남음. 풀이 subset_*.c와 knuth_common.h, 확인 도구(in11.txt 12개, ans11.txt) 추가. N-Queen 풀이 두 개는 주석의 이름 표기만 고쳐 남겨 둠. 새 문제로는 아직 AI 반복 실험을 하지 않음 | subset_calls 20 60: 50,643번. subset_calls 36 250: 6,291,760,698번, 11.5초. subset_dp 같은 값 0.6밀리초, in11 출력이 ans11.txt와 같음. 커누스 추정 1,000만 경로 씨앗 10개 모두 정확한 값보다 21~81% 작음. 100만 경로 중 정확한 값 이상은 0.15%이고 그 경로가 합의 99.1% |
+| 1 | 최종 원고의 문제 11로 씀. N-Queen 대신 12장 부분집합 합 backtrack( )의 호출 수를 짐작, 커누스 추정, 표 채우기(동적 계획법) 세 단계로 구하는 문제로 바꿈. N-Queen 안은 AI가 10번 모두 실제 값에 가깝게 맞혀 원래 약점이 고쳐지지 않았고(이 폴더 claude_experiment), 부분집합 합은 커누스 추정이 정확한 값보다 작게 나오는 이유를 따지는 일이 독자에게 남음. 풀이 subset_*.c와 knuth_common.h, 확인 도구(in11.txt 12개, ans11.txt) 추가. N-Queen 풀이 두 개는 주석의 이름 표기만 고쳐 남겨 둠. 새 문제로는 아직 AI 반복 실험을 하지 않음 | subset_calls 20 60: 50,643번. subset_calls 36 250: 6,291,760,698번, 11.5초. subset_dp 같은 값 0.6밀리초, in11 출력이 ans11.txt와 같음. 커누스 추정 1,000만 경로 씨앗 10개 모두 정확한 값보다 21~81% 작음. 100만 경로 중 정확한 값 이상은 0.15%이고 그 경로가 합의 99.1% |
 | 2 | in11.txt를 원고의 열 쌍으로 바꾸고 ans11.txt를 "N 목푯값 호출수 해의수" 꼴로 다시 냄. subset_dp.c가 해의 수도 세고 표준 입력의 쌍을 읽도록 고침. problem.md 본문과 정답 확인을 대화창 최종 원고 문장으로 다시 바꿈(appendix_final.md와 같은 문장). | subset_dp 출력이 ans11.txt와 같음, 작은 쌍은 subset_calls와 같음, N-Queen 14 호출 27,358,553 |

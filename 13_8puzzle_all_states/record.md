@@ -10,13 +10,13 @@
 
 Claude의 10개 풀이가 모두 181,440개 상태, 최대 거리 31, 최원거리 2개와 거리별 표를 맞혔습니다. 원형 대기열과 거리 배열 순회가 모두 가능했습니다.
 
-[당시 질문](ai_experiment/prompt.md) · [채점 결과](ai_experiment/summary.md) · [기존 풀이](solution/)
+[당시 질문](claude_experiment/prompt.md) · [채점 결과](claude_experiment/summary.md) · [기존 풀이](solution/)
 
 ### GPT 실험
 
 GPT는 순열 번호를 쓰고 거리 배열 362,880바이트를 층마다 훑었습니다. V3에서는 별도 BFS와 목표 배치의 숫자를 바꾼 사례를 비교했습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/ai_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/ai_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
 
 ### 추가 대조 결과
 
@@ -85,7 +85,7 @@ gcc -O2 -o circular_queue_bfs circular_queue_bfs.c && ./circular_queue_bfs
 
 이 저장소를 만든 AI와 같은 모델에게, 도구 없이 대화만 하는 새 대화 10개를 열어 같은 질문을 따로따로 물었습니다. 질문은 독자가 문제를 읽고 AI에게 그냥 물을 법한 형태로 만들었고, 앞선 대화 내용은 서로 보이지 않게 했습니다. 받은 답의 코드는 저장소의 검증 환경에서 직접 컴파일해 실행했고, 숫자나 식은 저장소의 풀이 결과와 대조했습니다. 다른 회사의 AI는 시험하지 않았으므로, 아래 결과는 이 모델 하나의 반응입니다.
 
-질문, 받은 답 10개, 채점에 쓴 코드와 채점 요약은 [ai_experiment](ai_experiment/) 폴더에 있습니다. 채점 요약은 [ai_experiment/summary.md](ai_experiment/summary.md)입니다.
+질문, 받은 답 10개, 채점에 쓴 코드와 채점 요약은 [claude_experiment](claude_experiment/) 폴더에 있습니다. 채점 요약은 [claude_experiment/summary.md](claude_experiment/summary.md)입니다.
 
 ### 결과
 

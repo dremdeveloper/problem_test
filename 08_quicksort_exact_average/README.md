@@ -6,7 +6,7 @@
 
 | 실험 | 확인한 내용 |
 |---|---|
-| [기존 Claude](ai_experiment/summary.md) | Claude 답 10개 모두 분할 한 번에 N−1회로 세고 정확한 식 2(N+1)Hₙ−4N을 얻었습니다. |
+| [기존 Claude](claude_experiment/summary.md) | Claude 답 10개 모두 분할 한 번에 N−1회로 세고 정확한 식 2(N+1)Hₙ−4N을 얻었습니다. |
 | [GPT](gpt_experiment/) | GPT는 피벗 순위별 점화식과 유리수 전수를 대조했습니다. V3의 N=9, 10은 점화식과 닫힌식만 비교했습니다. |
 | [추가 대조](gpt_experiment/check/cross_check.log) | N=1~8 전수 평균이 여덟 분수와 일치했습니다. N=8의 값은 2369/140입니다. |
 

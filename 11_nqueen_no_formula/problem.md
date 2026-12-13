@@ -4,7 +4,7 @@
 
 N=10까지 같은 값을 내는 두 식이 N=11에서 달라질 수 있는지 생각해 보세요. 개수 검증은 [15번](../15_nqueen_speed/), 탐색 크기 예측은 [최종 11번](../11b_search_tree_estimate/)에서 이어집니다.
 
-[판단 근거와 한계](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 한계](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)
 
 ## 당시 문제
 

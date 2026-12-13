@@ -4,7 +4,7 @@
 
 적재율마다 반복 횟수와 시드를 적고 평균과 범위를 구하세요. [12b](../12b_probing_key_patterns/)에서 이어진 정수와 100의 배수로 바꿔 보세요.
 
-[판단 근거와 한계](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 한계](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)
 
 ## 당시 문제
 

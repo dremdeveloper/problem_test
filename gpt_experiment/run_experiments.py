@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
 """Independent response collection; no automatic grading. Requires OpenAI SDK, API key and model access."""
-import argparse, hashlib, json, os, time, urllib.request, urllib.parse
+import argparse, hashlib, json, os, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-COMMIT = '8beb9f6c412bf8d2aae726bf9674d6faf59c11fe'
 
 def main():
     p = argparse.ArgumentParser()
@@ -16,7 +15,7 @@ def main():
     p.add_argument('--max-output-tokens', type=int, default=12000)
     args = p.parse_args()
     if args.runs < 1: p.error('--runs must be positive')
-    folders = sorted(d for d in ROOT.iterdir() if d.is_dir() and (d/'gpt_experiment'/'ai_experiment'/'prompt_patch.md').exists())
+    folders = sorted(d for d in ROOT.iterdir() if d.is_dir() and (d/'gpt_experiment'/'prompt_patch.md').exists())
     if args.problem:
         invalid=set(args.problem)-{d.name for d in folders}
         if invalid:p.error('Unknown problem: '+', '.join(sorted(invalid)))
@@ -28,16 +27,15 @@ def main():
     client=OpenAI(max_retries=0)
     model_dir=args.model.replace('/','_').replace('\\','_').replace(':','_')
     for folder in folders:
-        out=folder/'gpt_experiment'/'ai_experiment'/'independent_runs'/args.variant/model_dir
+        out=folder/'gpt_experiment'/'independent_runs'/args.variant/model_dir
         out.mkdir(parents=True,exist_ok=True)
         prompt_file=out/'prompt.md'
         if prompt_file.exists():
             prompt=prompt_file.read_text(encoding='utf-8')
         else:
-            url=f'https://raw.githubusercontent.com/dremdeveloper/problem_test/{COMMIT}/{urllib.parse.quote(folder.name)}/ai_experiment/prompt.md'
-            with urllib.request.urlopen(url,timeout=30) as f: prompt=f.read().decode('utf-8')
+            prompt=(folder/'claude_experiment'/'prompt.md').read_text(encoding='utf-8')
             if args.variant=='revised':
-                patch=(folder/'gpt_experiment'/'ai_experiment'/'prompt_patch.md').read_text(encoding='utf-8')
+                patch=(folder/'gpt_experiment'/'prompt_patch.md').read_text(encoding='utf-8')
                 if folder.name in {'11b_search_tree_estimate','11_nqueen_no_formula','02_quicksort_killer'}:
                     prompt=patch.split('\n\n',1)[-1]+'\n\nC 코드를 작성하고 검증 방법을 설명하세요. 실행하지 않은 결과는 실측값이라고 주장하지 마세요.'
                 else:

@@ -24,4 +24,4 @@ AVL 트리는 균형을 유지하므로 높이가 낮다고 배웠습니다. 그
 
 **높이 정의를 고정하고 모든 삽입 단계에서 회전 여부를 확인합니다.** 빈 트리를 0, 리프를 1로 세고 책의 높이에 1을 더해 비교하세요. 최소 노드 수 점화식과 check10 결과를 함께 제시하세요.
 
-[판단 근거와 대조 결과](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 대조 결과](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)

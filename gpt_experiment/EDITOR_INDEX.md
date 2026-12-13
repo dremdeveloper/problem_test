@@ -10,7 +10,7 @@
 |---|---|---|
 | 전체 문제 판정 | `criteria_and_verdicts.md` | `gpt_experiment/criteria_and_verdicts.md` (v1), `gpt_experiment/REVISION_REPORT.md` (v2) |
 | 문제별 원문 | `<문제>/problem.md` | `<문제>/gpt_experiment/problem.md`, `problem_v2.md` |
-| 응답 | `<문제>/ai_experiment/answers/` | `<문제>/gpt_experiment/ai_experiment/answers/run01.md` |
+| 응답 | `<문제>/claude_experiment/answers/` | `<문제>/gpt_experiment/answers/run01.md` |
 | 검증 코드 | `<문제>/check/`, `solution/` | `<문제>/gpt_experiment/check/`, `solution/` |
 | 수정 근거 | `changes_for_editor.md` | `gpt_experiment/REVISION_REPORT.md` |
 | 독립 반복 실험 | 기존 저장된 응답 | `gpt_experiment/run_experiments.py` (미실행; 수집 전용, 별도 채점 필요) |

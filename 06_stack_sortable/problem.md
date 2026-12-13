@@ -26,4 +26,4 @@ N = 1부터 8까지 1, 2, 5, 14, 42, 132, 429, 1430으로 카탈란 수입니다
 
 **독자가 먼저 231 패턴과 점화식을 설명한 뒤 AI에게 증명 검토를 맡깁니다.** 231 패턴이 있으면 어느 값이 꺼내지지 않는지 보이고, 최댓값 앞뒤를 독립적으로 셀 수 있는 이유를 쓰세요. AI가 지적한 빈틈은 작은 순열로 확인하세요.
 
-[판단 근거와 대조 결과](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 대조 결과](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)

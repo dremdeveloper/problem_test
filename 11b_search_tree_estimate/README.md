@@ -8,7 +8,7 @@
 
 | 실험 | 확인한 내용 |
 |---|---|
-| [기존 Claude](ai_experiment/summary.md) | Claude가 10번 짐작한 대상은 이전 안인 N-Queen입니다. 이후 원고에서는 문제를 부분집합 합으로 교체했습니다. 새 문제에 대한 Claude 10회 응답은 없습니다. |
+| [기존 Claude](claude_experiment/summary.md) | Claude가 10번 짐작한 대상은 이전 안인 N-Queen입니다. 이후 원고에서는 문제를 부분집합 합으로 교체했습니다. 새 문제에 대한 Claude 10회 응답은 없습니다. |
 | [GPT](gpt_experiment/) | GPT 최초 기록도 N-Queen입니다. 부분집합 합은 V2부터 다룹니다. N=36, 목표 250의 경로 100만 개 추정은 시드 10개에 따라 실제 값의 10.542%에서 422.005%까지 달랐습니다. |
 | [추가 대조](gpt_experiment/check/cross_check.log) | GPT 개정 코드의 호출 수와 해의 수가 ans11.txt 10행과 모두 일치했습니다. N=50, 목표 500은 호출 93,425,834,483,684회, 해 1,821,100,819,805개입니다. |
 

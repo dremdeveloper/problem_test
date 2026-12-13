@@ -6,7 +6,7 @@
 
 | 실험 | 확인한 내용 |
 |---|---|
-| [기존 Claude](ai_experiment/summary.md) | Claude 답 10개 모두 카탈란 수와 N=15의 답을 냈습니다. 기존 검토는 용량 제한으로 문제를 교체하는 대신 활동 순서를 바꿨습니다. |
+| [기존 Claude](claude_experiment/summary.md) | Claude 답 10개 모두 카탈란 수와 N=15의 답을 냈습니다. 기존 검토는 용량 제한으로 문제를 교체하는 대신 활동 순서를 바꿨습니다. |
 | [GPT](gpt_experiment/) | GPT는 최댓값 앞뒤를 나누어 점화식을 세웠습니다. V3는 N=7까지 패턴 판정과 스택 실행을, N=8까지 순열 전수와 경로 계산을 대조했습니다. |
 | [추가 대조](gpt_experiment/check/cross_check.log) | GPT의 C 코드에서 N=1~8과 15의 수가 카탈란 수와 일치했습니다. N=15는 9,694,845개입니다. |
 

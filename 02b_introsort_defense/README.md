@@ -6,7 +6,7 @@
 
 | 실험 | 확인한 내용 |
 |---|---|
-| [기존 Claude](ai_experiment/summary.md) | Claude 답 10개는 N=20,000의 일곱 입력에서 정렬과 비교 횟수 기준을 모두 충족했습니다. 원안과 달리 10회 모두 답을 받았습니다. |
+| [기존 Claude](claude_experiment/summary.md) | Claude 답 10개는 N=20,000의 일곱 입력에서 정렬과 비교 횟수 기준을 모두 충족했습니다. 원안과 달리 10회 모두 답을 받았습니다. |
 | [GPT](gpt_experiment/) | GPT는 깊이 제한에 닿으면 힙 정렬로 전환했습니다. V3는 비교자 방향, 중복 키, 빈 배열을 포함한 경계 조건과 원소 보존을 점검했습니다. |
 | [추가 대조](gpt_experiment/check/cross_check.log) | GPT의 introSort를 원본 harness02에 연결했습니다. 일곱 입력을 통과했고 최대 1,051,860회로 한도 1,143,017회 안에 들었습니다. |
 

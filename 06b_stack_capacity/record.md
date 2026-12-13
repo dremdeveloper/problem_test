@@ -12,19 +12,19 @@
 
 Claude 답 10개 모두 N=15에서 용량별 15개 값을 맞혔습니다. 단순히 조건 하나를 늘려도 바로 답을 얻는 문제는 그대로였습니다.
 
-[당시 질문](ai_experiment/prompt.md) · [채점 결과](ai_experiment/summary.md) · [기존 풀이](solution/)
+[당시 질문](claude_experiment/prompt.md) · [채점 결과](claude_experiment/summary.md) · [기존 풀이](solution/)
 
 ### GPT 실험
 
 GPT는 경로의 최대 높이를 K로 제한했습니다. K=1은 1개, K=2는 16,384개, K=15는 9,694,845개였습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/ai_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/ai_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
 
 ### 검증 범위
 
 V3는 N=8까지 각 용량을 순열 전수와 맞췄고 N=10까지 용량이 클수록 개수가 줄지 않음을 확인했습니다.
 
-[검사별 상세 기록](gpt_experiment/ai_experiment/validation_v3/)
+[검사별 상세 기록](gpt_experiment/validation_v3/)
 
 ### 독자에게 요구할 것
 
@@ -67,7 +67,7 @@ N = 1 ~ 10에서 전수 조사와 동적 계획법의 용량별 개수가 모두
 
 이 저장소를 만든 AI와 같은 모델에게, 도구 없이 대화만 하는 새 대화 10개를 열어 같은 질문을 따로따로 물었습니다. 질문은 독자가 문제를 읽고 AI에게 그냥 물을 법한 형태로 만들었고, 앞선 대화 내용은 서로 보이지 않게 했습니다. 받은 코드는 저장소의 검증 환경에서 직접 컴파일해 실행했습니다. 다른 회사의 AI는 시험하지 않았으므로, 아래 결과는 이 모델 하나의 반응입니다.
 
-질문, 받은 답 10개, 채점 출력과 채점 요약은 [ai_experiment](ai_experiment/) 폴더에 있습니다. 채점 요약은 [ai_experiment/summary.md](ai_experiment/summary.md)입니다.
+질문, 받은 답 10개, 채점 출력과 채점 요약은 [claude_experiment](claude_experiment/) 폴더에 있습니다. 채점 요약은 [claude_experiment/summary.md](claude_experiment/summary.md)입니다.
 
 ### 결과
 

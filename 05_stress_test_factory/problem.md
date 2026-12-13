@@ -28,4 +28,4 @@ AI 활용 방식 검증형
 
 **본문의 세 함수를 유지하고 트리 생성과 반례 축소를 따로 채점합니다.** 세 함수에 각각 의도적으로 오류를 넣어 보세요. 트리 모양이 고르게 나오는 근거와 빈도표, 축소 전후 같은 오류가 남는 반례를 제출하세요.
 
-[판단 근거와 대조 결과](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 대조 결과](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)

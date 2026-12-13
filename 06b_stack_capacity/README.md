@@ -8,9 +8,9 @@
 
 | 실험 | 확인한 내용 |
 |---|---|
-| [기존 Claude](ai_experiment/summary.md) | Claude 답 10개 모두 N=15에서 용량별 15개 값을 맞혔습니다. 단순히 조건 하나를 늘려도 바로 답을 얻는 문제는 그대로였습니다. |
+| [기존 Claude](claude_experiment/summary.md) | Claude 답 10개 모두 N=15에서 용량별 15개 값을 맞혔습니다. 단순히 조건 하나를 늘려도 바로 답을 얻는 문제는 그대로였습니다. |
 | [GPT](gpt_experiment/) | GPT는 경로의 최대 높이를 K로 제한했습니다. K=1은 1개, K=2는 16,384개, K=15는 9,694,845개였습니다. |
-| [V3 검사 범위](gpt_experiment/ai_experiment/validation_v3/summary.md) | V3는 N=8까지 각 용량을 순열 전수와 맞췄고 N=10까지 용량이 클수록 개수가 줄지 않음을 확인했습니다. |
+| [V3 검사 범위](gpt_experiment/validation_v3/summary.md) | V3는 N=8까지 각 용량을 순열 전수와 맞췄고 N=10까지 용량이 클수록 개수가 줄지 않음을 확인했습니다. |
 
 ## 활용 방법
 

@@ -24,4 +24,4 @@ AI에게 퀵 정렬의 평균 비교 횟수를 물으면 정확한 식을 바로
 
 **분할 코드에서 비교 횟수를 세고 정확한 식과 근사를 구분합니다.** 로무토 분할에서 키끼리 비교하는 줄을 표시하세요. 분할 비용으로 점화식을 세우고 N=1~8의 모든 순열에 대해 분수로 검산하세요.
 
-[판단 근거와 대조 결과](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 대조 결과](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)

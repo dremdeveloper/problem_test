@@ -26,4 +26,4 @@ AI 활용 방식 검증형
 
 **최소 반례와 반례가 없는 경우를 모두 검증합니다.** 7·5·1원에서 왜 10원이 첫 반례인지 보이고, 1원만 있는 경우도 시험하세요. 반례가 없으면 0을 출력하고 후보 밖에서 더 작은 반례가 나오지 않는 이유를 설명하세요.
 
-[판단 근거와 대조 결과](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 대조 결과](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)

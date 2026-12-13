@@ -28,4 +28,4 @@ AI 활용 방식 검증형
 
 **같은 도시의 최단 경로를 채점하고 배열 방식의 시간 초과는 따로 기록합니다.** 작은 같은 도시에서 배열과 힙의 거리를 비교하세요. 표준 도시에서는 경로를 한 줄에 행과 열로 출력해 check16에 넣고, 제한 시간 안에 끝나지 않은 실험은 제한값과 함께 표시하세요.
 
-[판단 근거와 대조 결과](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 대조 결과](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)

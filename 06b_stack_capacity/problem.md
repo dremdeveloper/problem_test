@@ -4,7 +4,7 @@
 
 [06번](../06_stack_sortable/)의 답과 K=N의 값이 같은 이유를 설명하고, K=1일 때 가능한 순열을 직접 적으세요.
 
-[판단 근거와 한계](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 한계](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)
 
 ## 당시 문제
 

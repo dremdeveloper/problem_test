@@ -6,7 +6,7 @@
 
 | 실험 | 확인한 내용 |
 |---|---|
-| [기존 Claude](ai_experiment/summary.md) | 기존 원고 검토에서 대상은 이진 탐색 트리의 성질, 회의 일정 겹침, 동전 최소화로 확정했습니다. Claude 답 10개는 균등 생성과 구조를 지키는 축소 방법을 제시했습니다. |
+| [기존 Claude](claude_experiment/summary.md) | 기존 원고 검토에서 대상은 이진 탐색 트리의 성질, 회의 일정 겹침, 동전 최소화로 확정했습니다. Claude 답 10개는 균등 생성과 구조를 지키는 축소 방법을 제시했습니다. |
 | [GPT](gpt_experiment/) | GPT 최초 실험은 초안의 이진 탐색과 0/1 배낭을 포함했습니다. V3는 트리 표본과 배열·트리의 단일 축소 가능성을 확인했습니다. |
 | [추가 대조](gpt_experiment/check/cross_check.log) | 노드 표현을 TNode로 변환해 원본 harness05에 연결했습니다. 노드 3·4·5개의 카이제곱 값은 1.2, 7.2, 33.8이었습니다. 이 검사는 회의와 동전 함수의 정확성을 보장하지 않습니다. |
 
@@ -27,7 +27,7 @@ gcc -O2 check/harness05.c my_tree.c -o check05 && ./check05
 
 생성기가 노드에 키 같은 다른 값을 붙이고 싶다면 TNode를 구조체의 첫 멤버로 두면 됩니다(solution/insert_tree_ref.c 참고).
 
-Claude 응답을 채점하던 당시의 표본 수와 99% 기준은 [옛 실험](ai_experiment/summary.md)에 보존했습니다. 현재 harness05.c의 기준은 위 표와 같습니다.
+Claude 응답을 채점하던 당시의 표본 수와 99% 기준은 [옛 실험](claude_experiment/summary.md)에 보존했습니다. 현재 harness05.c의 기준은 위 표와 같습니다.
 
 ## 풀이와 실험(solution/)
 

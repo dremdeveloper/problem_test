@@ -10,13 +10,13 @@
 
 Claude 답 10개는 N=20,000의 일곱 입력에서 정렬과 비교 횟수 기준을 모두 충족했습니다. 원안과 달리 10회 모두 답을 받았습니다.
 
-[당시 질문](ai_experiment/prompt.md) · [채점 결과](ai_experiment/summary.md) · [기존 풀이](solution/)
+[당시 질문](claude_experiment/prompt.md) · [채점 결과](claude_experiment/summary.md) · [기존 풀이](solution/)
 
 ### GPT 실험
 
 GPT는 깊이 제한에 닿으면 힙 정렬로 전환했습니다. V3는 비교자 방향, 중복 키, 빈 배열을 포함한 경계 조건과 원소 보존을 점검했습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/ai_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/ai_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
 
 ### 추가 대조 결과
 
@@ -78,7 +78,7 @@ N = 20,000, 깊이 한도 2배의 결과는 [problem.md](problem.md)의 정답 �
 
 이 저장소를 만든 AI와 같은 모델에게, 도구 없이 대화만 하는 새 대화 10개를 열어 같은 질문을 따로따로 물었습니다. 질문은 독자가 문제를 읽고 AI에게 그냥 물을 법한 형태로 만들었고, 앞선 대화 내용은 서로 보이지 않게 했습니다. 받은 코드는 저장소의 검증 환경에서 직접 컴파일해 실행했습니다. 다른 회사의 AI는 시험하지 않았으므로, 아래 결과는 이 모델 하나의 반응입니다.
 
-질문, 받은 답 10개, 채점에 쓴 코드와 채점 요약은 [ai_experiment](ai_experiment/) 폴더에 있습니다. 채점 요약은 [ai_experiment/summary.md](ai_experiment/summary.md)입니다.
+질문, 받은 답 10개, 채점에 쓴 코드와 채점 요약은 [claude_experiment](claude_experiment/) 폴더에 있습니다. 채점 요약은 [claude_experiment/summary.md](claude_experiment/summary.md)입니다.
 
 ### 결과
 

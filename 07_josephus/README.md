@@ -6,7 +6,7 @@
 
 | 실험 | 확인한 내용 |
 |---|---|
-| [기존 Claude](ai_experiment/summary.md) | Claude의 10개 풀이 모두 K=3에서 작은 입력 403개와 대형 정답을 맞혔습니다. 기존 채점 파일은 K가 달라지는 경우도 포함합니다. |
+| [기존 Claude](claude_experiment/summary.md) | Claude의 10개 풀이 모두 K=3에서 작은 입력 403개와 대형 정답을 맞혔습니다. 기존 채점 파일은 K가 달라지는 경우도 포함합니다. |
 | [GPT](gpt_experiment/) | GPT는 한 바퀴에 여러 사람을 제외하고 원래 번호로 복원했습니다. V3는 K=1~10에서 점화식과 직접 제거를 대조했습니다. |
 | [추가 대조](gpt_experiment/check/cross_check.log) | GPT 내부의 0부터 세는 답을 1부터 세는 번호로 바꿔 ans07.txt 605행과 맞췄습니다. N=10¹⁸, K=3은 774,011,304,974,515,843번입니다. |
 
@@ -32,4 +32,4 @@ diff my07.txt check/ans07.txt && echo 통과
 | josephus.c | O(N) 점화식, O(K log N) 점화식, K = 2 표, 큰 N | K = 3, N = 10<sup>18</sup>의 생존자 774,011,304,974,515,843. O(N) 점화식으로 N = 10억에 5.5초 안팎(10<sup>18</sup>이면 170년이 넘음). 10<sup>18</sup>을 int에 넣으면 −1,486,618,624가 됨 |
 | josephus_answer.c | 채점 형식 풀이(O(K log N)) | ans07.txt와 같음 |
 
-AI 실험(ai_experiment 폴더)에서 받은 코드 10개를 이 확인 데이터와 다른 공식으로 다시 대조했을 때, 404개 입력에서 불일치는 없었습니다.
+AI 실험(claude_experiment 폴더)에서 받은 코드 10개를 이 확인 데이터와 다른 공식으로 다시 대조했을 때, 404개 입력에서 불일치는 없었습니다.

@@ -2,6 +2,6 @@
 
 N=1..8 전수 확인 및 N=15 개수, 15! 전수 금지.
 
-[원문 문서](https://docs.google.com/document/d/1Srkjso3hGis5heajZIrvNFPw9cCoXuslkroB9buOwkE/edit) / [저장소 문제별 프롬프트](https://github.com/dremdeveloper/problem_test/blob/main/06_stack_sortable/ai_experiment/prompt.md)
+[원문 문서](https://docs.google.com/document/d/1Srkjso3hGis5heajZIrvNFPw9cCoXuslkroB9buOwkE/edit) / [저장소 문제별 프롬프트](https://github.com/dremdeveloper/problem_test/blob/main/06_stack_sortable/claude_experiment/prompt.md)
 
 문서와 GitHub 프롬프트의 요구사항을 요약한 것으로, 원문 전문의 복제는 아님.

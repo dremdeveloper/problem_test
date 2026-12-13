@@ -8,9 +8,9 @@
 
 | 실험 | 확인한 내용 |
 |---|---|
-| [기존 Claude](ai_experiment/summary.md) | Claude 실험은 같은 요청 10회에서 답을 받지 못했습니다. 저장소의 직접 풀이와 AI 응답 수집은 별개였습니다. |
+| [기존 Claude](claude_experiment/summary.md) | Claude 실험은 같은 요청 10회에서 답을 받지 못했습니다. 저장소의 직접 풀이와 AI 응답 수집은 별개였습니다. |
 | [GPT](gpt_experiment/) | GPT 최초 풀이는 지정 구현의 고정 순열에서 비교 100,030,000회를 기록했습니다. V3의 작은 배열 검사는 정렬 결과를 확인했습니다. |
-| [V3 검사 범위](gpt_experiment/ai_experiment/validation_v3/summary.md) | 소형 정렬 검사로 원래 비교 횟수 하한을 확인할 수 없습니다. 표준 라이브러리 구현의 수치와도 구분해야 합니다. |
+| [V3 검사 범위](gpt_experiment/validation_v3/summary.md) | 소형 정렬 검사로 원래 비교 횟수 하한을 확인할 수 없습니다. 표준 라이브러리 구현의 수치와도 구분해야 합니다. |
 
 ## 활용 방법
 

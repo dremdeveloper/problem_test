@@ -26,4 +26,4 @@ AI 활용 방식 검증형
 
 **두 회전 규칙의 전체 거리표와 한 번의 회전이 올바른지 함께 확인합니다.** 반 바퀴를 한 번으로 세는 경우와 두 번으로 세는 경우의 표를 따로 내세요. 같은 면을 네 번 돌려 원상 복구되는지와 한 번 돌린 결과가 예상한 위치·방향인지도 확인하세요.
 
-[판단 근거와 대조 결과](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 대조 결과](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)

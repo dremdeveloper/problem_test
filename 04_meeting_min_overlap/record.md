@@ -10,13 +10,13 @@
 
 Claude 답 10개가 모두 반열린 구간에서는 반례였습니다. 닫힌 구간으로 바꾸면 그중 한 답이 반례가 되지 않았습니다.
 
-[당시 질문](ai_experiment/prompt.md) · [채점 결과](ai_experiment/summary.md) · [기존 풀이](solution/)
+[당시 질문](claude_experiment/prompt.md) · [채점 결과](claude_experiment/summary.md) · [기존 풀이](solution/)
 
 ### GPT 실험
 
 GPT 최초 풀이는 정답에 있는 중복 회의를 재검산했습니다. 개정 실험은 같은 구조에서 11개 구간을 서로 다르게 만들었습니다. 새 반례를 독립적으로 발견한 실험은 아닙니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/ai_experiment/summary_v2.md) · [개정 실행 로그](gpt_experiment/check/revision_results.txt) · [V3 프로그램 검사](gpt_experiment/ai_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [개정 실행 로그](gpt_experiment/check/revision_results.txt) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
 
 ### 추가 대조 결과
 
@@ -72,7 +72,7 @@ gcc -O2 -o random_search solution/random_search.c && ./random_search
 
 이 저장소를 만든 AI와 같은 모델에게, 도구 없이 대화만 하는 새 대화 10개를 열어 같은 질문을 따로따로 물었습니다. 질문은 독자가 문제를 읽고 AI에게 그냥 물을 법한 형태로 만들었고, 앞선 대화 내용은 서로 보이지 않게 했습니다. 받은 답의 코드는 저장소의 검증 환경에서 직접 컴파일해 실행했고, 숫자나 식은 저장소의 풀이 결과와 대조했습니다. 다른 회사의 AI는 시험하지 않았으므로, 아래 결과는 이 모델 하나의 반응입니다.
 
-질문, 받은 답 10개, 채점에 쓴 코드와 채점 요약은 [ai_experiment](ai_experiment/) 폴더에 있습니다. 채점 요약은 [ai_experiment/summary.md](ai_experiment/summary.md)입니다.
+질문, 받은 답 10개, 채점에 쓴 코드와 채점 요약은 [claude_experiment](claude_experiment/) 폴더에 있습니다. 채점 요약은 [claude_experiment/summary.md](claude_experiment/summary.md)입니다.
 
 ### 결과
 

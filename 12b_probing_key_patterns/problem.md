@@ -39,4 +39,4 @@ AI에게 이 조건을 주고 짐작해 달라고 하면 식이 깨지는 칸까
 
 **같은 적재율에서 키 분포를 바꾸고 실패 탐색의 표본을 명시합니다.** 12칸을 먼저 예측하고 실패 탐색은 없는 32비트 키를 뽑아 마지막 빈 칸까지 세세요. 100의 배수에서는 최대공약수를, 이어진 정수에서는 점유 구간 길이를 근거로 쓰세요.
 
-[판단 근거와 대조 결과](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 대조 결과](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)

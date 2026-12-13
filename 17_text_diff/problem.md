@@ -24,4 +24,4 @@ AI 활용 방식 검증형
 
 **두 파일이 복원되고 공통 줄 수가 최장 공통 부분 수열의 길이와 같은지 확인합니다.** 공백·삭제·추가 표시로 두 파일을 복원하고 공통 줄 수를 독립 정답과 비교하세요. 줄 길이는 LF를 제외한 바이트로 세고 비교기 단독의 최대 상주 메모리를 기록하세요.
 
-[판단 근거와 대조 결과](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 대조 결과](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)

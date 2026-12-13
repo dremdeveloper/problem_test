@@ -26,4 +26,4 @@ K = 2일 때 생존자는 1, 1, 3, 1, 3, 5, 7, 1, 3, 5, …입니다. N = 2<sup>
 
 **작은 원의 제거 순서와 64비트 대형 입력을 함께 확인합니다.** 한 바퀴를 돈 뒤 다음 시작점을 그림으로 표시하고, 내부 번호를 최종 출력에서 한 번만 바꾸세요. 작은 원의 직접 제거 결과와 대조하세요.
 
-[판단 근거와 대조 결과](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 대조 결과](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)

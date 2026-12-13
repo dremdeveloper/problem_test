@@ -35,4 +35,4 @@ AI 활용 방식 예측형
 
 **부분집합 합을 채택하고 정확한 호출 수와 무작위 추정 오차를 따로 평가합니다.** 첫 호출과 즉시 끝나는 호출도 한 번씩 세세요. 남은 수를 모두 더해도 목표에 못 미치면 멈추고, 다음 수를 더해 목표를 넘기기 전까지만 재귀 호출하세요. 정확한 값과 시드별 추정을 나란히 적으세요.
 
-[판단 근거와 대조 결과](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 대조 결과](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)

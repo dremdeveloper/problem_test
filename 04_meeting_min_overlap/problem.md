@@ -26,4 +26,4 @@ AI 활용 방식 검증형
 
 **반열린 구간과 모든 동률 선택을 기준으로 반례를 판정합니다.** 끝과 시작이 맞닿으면 겹치지 않는다고 두세요. 매번 겹침 수를 다시 세고 모든 동률 경로의 최댓값도 최적해보다 작은지 확인하세요.
 
-[판단 근거와 대조 결과](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 대조 결과](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)

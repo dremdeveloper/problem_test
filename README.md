@@ -109,7 +109,7 @@ python3 gpt_experiment/check_against_repo.py --full # 최종 17문제의 대조 
 | `check/` | 독자에게 주는 확인 도구와 정답 파일(최종본에서 쓰는 폴더에만 있습니다) |
 | `solution/` | 직접 푼 풀이 코드와 검증 코드 |
 | `record.md` | 풀이 기록. 무엇을 실행했고 어떤 결과가 나왔는지, 문제 의도와 맞았는지, AI의 실제 반응과 문제 품질 평가, 무엇을 고쳤는지 적습니다. |
-| `ai_experiment/` | Claude에 같은 질문을 10번 한 기록, 응답과 거절, 채점 요약(`summary.md`) |
+| `claude_experiment/` | Claude에 같은 질문을 10번 한 기록, 응답과 거절, 채점 요약(`summary.md`) |
 | `gpt_experiment/` | 각 문제의 GPT 최초 풀이, 개정안, 코드, 실행 로그와 V3 검사입니다. [예시](11b_search_tree_estimate/gpt_experiment/) |
 | `gpt_experiment/check/cross_check.log` | 최종 17문제에서 다시 확인한 항목의 출력입니다. |
 

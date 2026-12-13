@@ -1,7 +1,0 @@
-# 풀이 요청 요약
-
-약 10만 버킷 α=.5,.7,.9,.95, .5/.7에서 오차 ≤.05; 체이닝 비교.
-
-[원문 문서](https://docs.google.com/document/d/1Srkjso3hGis5heajZIrvNFPw9cCoXuslkroB9buOwkE/edit) / [저장소 문제별 프롬프트](https://github.com/dremdeveloper/problem_test/blob/main/12_linear_probing/ai_experiment/prompt.md)
-
-이번 실험은 Google 문서 전체를 읽은 한 GPT-6.2 세션에서 수행했다. 원문 프롬프트 단독 독립 호출은 아니다.

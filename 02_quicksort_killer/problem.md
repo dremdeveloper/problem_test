@@ -4,7 +4,7 @@
 
 사례를 읽고 피벗 선택과 분할 규칙을 짚은 뒤 [02b 인트로 정렬](../02b_introsort_defense/)에서 비교 횟수와 정렬 결과를 확인하세요.
 
-[판단 근거와 한계](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 한계](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)
 
 ## 당시 문제
 

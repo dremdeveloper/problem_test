@@ -30,4 +30,4 @@ AI 활용 방식 예측형
 
 **같은 배열로 두 방법을 재고 평균과 최악을 구분합니다.** 실행 전에 원소당 비교 횟수를 짐작하고, 실제로 올라간 단계 수도 세세요. 상향식 비교가 2N을 넘지 않는 근거를 노드 높이의 합으로 설명하세요.
 
-[판단 근거와 대조 결과](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 대조 결과](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)

@@ -66,4 +66,4 @@ N = 20,000(N log₂N은 약 28만 6천)에서 A_1_3의 퀵 정렬과, 깊이 한
 
 **지정 입력의 비교 횟수와 일반적인 최악 시간 보장을 따로 평가합니다.** 중복 키를 포함해 정렬 전후 각 값의 개수를 대조하세요. 일곱 입력의 비교 횟수 표와 최악 시간 O(N log N)의 근거를 함께 제출하세요.
 
-[판단 근거와 대조 결과](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 대조 결과](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)

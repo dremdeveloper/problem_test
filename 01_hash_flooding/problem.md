@@ -57,4 +57,4 @@ AI가 준 코드가 충돌을 찾지 못하는 흔한 원인은 두 가지입니
 
 **문자열 파일을 독립 검사기로 채점하고 생성 시간은 따로 기록합니다.** 로컬 예제에서 만든 파일을 check01로 검사하세요. 생성과 파일 쓰기 시간을 나눠 적고, 31 해시의 초기값을 바꿀 때 길이가 같은 쌍과 다른 쌍을 비교하세요.
 
-[판단 근거와 대조 결과](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 대조 결과](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)

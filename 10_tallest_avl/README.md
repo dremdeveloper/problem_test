@@ -6,7 +6,7 @@
 
 | 실험 | 확인한 내용 |
 |---|---|
-| [기존 Claude](ai_experiment/summary.md) | Claude 답 10개가 같은 순서를 제시했고 원본 AVL 코드에서 높이 6, 회전 0회를 얻었습니다. 한 답은 거울상 순서도 제시했습니다. |
+| [기존 Claude](claude_experiment/summary.md) | Claude 답 10개가 같은 순서를 제시했고 원본 AVL 코드에서 높이 6, 회전 0회를 얻었습니다. 한 답은 거울상 순서도 제시했습니다. |
 | [GPT](gpt_experiment/) | GPT는 최소 노드 트리를 만든 뒤 중위 순서로 키를 붙이고 층별로 삽입했습니다. V3는 높이 1~10에서 매 삽입 후 키 순서와 균형을 확인했습니다. |
 | [추가 대조](gpt_experiment/check/cross_check.log) | GPT의 20개 키를 원본 check10에 넣어 중복 0개, 회전 0회, 높이 6을 확인했습니다. |
 

@@ -32,4 +32,4 @@ AI 활용 방식 검증형
 
 **거리별 개수와 대기열을 포함한 메모리 사용량을 모두 확인합니다.** 방문 표시·거리·대기열에 실제로 할당한 바이트를 합산하세요. 같은 배열을 겸용하면 한 번만 세고, 거리별 표와 가장 먼 두 배치를 확인하세요.
 
-[판단 근거와 대조 결과](record.md) · [기존 실험](ai_experiment/summary.md) · [GPT 실험](gpt_experiment/)
+[판단 근거와 대조 결과](record.md) · [기존 실험](claude_experiment/summary.md) · [GPT 실험](gpt_experiment/)
