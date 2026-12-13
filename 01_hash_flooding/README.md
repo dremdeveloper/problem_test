@@ -1,5 +1,7 @@
 # 문제 01 해시값이 모두 같은 문자열 만들기 (13장)
 
+**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](../gpt_experiment/01_hash_flooding/record.md) · [수정 기록](../gpt_experiment/01_hash_flooding/ai_experiment/summary_v2.md) · [검증 10개 그룹](../gpt_experiment/01_hash_flooding/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+
 AI 활용 방식: 검증형. 원고는 [appendix_final.md](../appendix_final.md)의 A.1 문제 01입니다.
 
 AI는 충돌 쌍을 이어 붙이는 방향은 대개 맞게 알려 주지만, 받은 코드를 그대로 돌리면 조건을 채우지 못하는 경우가 많았습니다(ai_experiment 폴더의 실험에서 10번 중 2번 거절, 8번 답 가운데 그대로 돌려 조건을 채운 코드 0개). 그래서 독자가 직접 실행하고 고치는 일이 남습니다.

@@ -1,0 +1,1304 @@
+{
+  "01_hash_flooding": [
+    {
+      "case": 1,
+      "name": "해시 독립 계산·초깃값 검증",
+      "status": "PASS",
+      "detail": "0 110251486 2585997903 1"
+    },
+    {
+      "case": 2,
+      "name": "해시 독립 계산·초깃값 검증",
+      "status": "PASS",
+      "detail": "1 138880638 2569220284 1"
+    },
+    {
+      "case": 3,
+      "name": "해시 독립 계산·초깃값 검증",
+      "status": "PASS",
+      "detail": "2 167509790 2619553141 1"
+    },
+    {
+      "case": 4,
+      "name": "해시 독립 계산·초깃값 검증",
+      "status": "PASS",
+      "detail": "3 196138942 2602775522 1"
+    },
+    {
+      "case": 5,
+      "name": "해시 독립 계산·초깃값 검증",
+      "status": "PASS",
+      "detail": "4 224768094 2518887427 1"
+    },
+    {
+      "case": 6,
+      "name": "해시 독립 계산·초깃값 검증",
+      "status": "PASS",
+      "detail": "5 253397246 2502109808 1"
+    },
+    {
+      "case": 7,
+      "name": "해시 독립 계산·초깃값 검증",
+      "status": "PASS",
+      "detail": "6 282026398 2552442665 1"
+    },
+    {
+      "case": 8,
+      "name": "해시 독립 계산·초깃값 검증",
+      "status": "PASS",
+      "detail": "7 310655550 2535665046 1"
+    },
+    {
+      "case": 9,
+      "name": "해시 독립 계산·초깃값 검증",
+      "status": "PASS",
+      "detail": "8 339284702 2720218855 1"
+    },
+    {
+      "case": 10,
+      "name": "해시 독립 계산·초깃값 검증",
+      "status": "PASS",
+      "detail": "9 367913854 2703441236 1"
+    }
+  ],
+  "02_quicksort_killer": [
+    {
+      "case": 1,
+      "name": "소형 정렬·중복 키 qsort 대조",
+      "status": "PASS",
+      "detail": "n=2 comparisons=4"
+    },
+    {
+      "case": 2,
+      "name": "소형 정렬·중복 키 qsort 대조",
+      "status": "PASS",
+      "detail": "n=9 comparisons=49"
+    },
+    {
+      "case": 3,
+      "name": "소형 정렬·중복 키 qsort 대조",
+      "status": "PASS",
+      "detail": "n=16 comparisons=77"
+    },
+    {
+      "case": 4,
+      "name": "소형 정렬·중복 키 qsort 대조",
+      "status": "PASS",
+      "detail": "n=23 comparisons=126"
+    },
+    {
+      "case": 5,
+      "name": "소형 정렬·중복 키 qsort 대조",
+      "status": "PASS",
+      "detail": "n=30 comparisons=184"
+    },
+    {
+      "case": 6,
+      "name": "소형 정렬·중복 키 qsort 대조",
+      "status": "PASS",
+      "detail": "n=37 comparisons=221"
+    },
+    {
+      "case": 7,
+      "name": "소형 정렬·중복 키 qsort 대조",
+      "status": "PASS",
+      "detail": "n=44 comparisons=285"
+    },
+    {
+      "case": 8,
+      "name": "소형 정렬·중복 키 qsort 대조",
+      "status": "PASS",
+      "detail": "n=51 comparisons=349"
+    },
+    {
+      "case": 9,
+      "name": "소형 정렬·중복 키 qsort 대조",
+      "status": "PASS",
+      "detail": "n=58 comparisons=421"
+    },
+    {
+      "case": 10,
+      "name": "소형 정렬·중복 키 qsort 대조",
+      "status": "PASS",
+      "detail": "n=65 comparisons=482"
+    }
+  ],
+  "02b_introsort_defense": [
+    {
+      "case": 1,
+      "name": "비교자·다중집합·경계",
+      "status": "PASS",
+      "detail": "case=0 n=0 comparisons=0"
+    },
+    {
+      "case": 2,
+      "name": "비교자·다중집합·경계",
+      "status": "PASS",
+      "detail": "case=1 n=1 comparisons=0"
+    },
+    {
+      "case": 3,
+      "name": "비교자·다중집합·경계",
+      "status": "PASS",
+      "detail": "case=2 n=20000 comparisons=951162"
+    },
+    {
+      "case": 4,
+      "name": "비교자·다중집합·경계",
+      "status": "PASS",
+      "detail": "case=3 n=20000 comparisons=876610"
+    },
+    {
+      "case": 5,
+      "name": "비교자·다중집합·경계",
+      "status": "PASS",
+      "detail": "case=4 n=20000 comparisons=20003"
+    },
+    {
+      "case": 6,
+      "name": "비교자·다중집합·경계",
+      "status": "PASS",
+      "detail": "case=5 n=20000 comparisons=30006"
+    },
+    {
+      "case": 7,
+      "name": "비교자·다중집합·경계",
+      "status": "PASS",
+      "detail": "case=6 n=20000 comparisons=745052"
+    },
+    {
+      "case": 8,
+      "name": "비교자·다중집합·경계",
+      "status": "PASS",
+      "detail": "case=7 n=20000 comparisons=59965"
+    },
+    {
+      "case": 9,
+      "name": "비교자·다중집합·경계",
+      "status": "PASS",
+      "detail": "case=8 n=20000 comparisons=30006"
+    },
+    {
+      "case": 10,
+      "name": "비교자·다중집합·경계",
+      "status": "PASS",
+      "detail": "case=9 n=20000 comparisons=330846"
+    }
+  ],
+  "03_coin_greedy_check": [
+    {
+      "case": 1,
+      "name": "C/Python Pearson/DP 대조",
+      "status": "PASS",
+      "detail": "seed=0, 100 systems"
+    },
+    {
+      "case": 2,
+      "name": "C/Python Pearson/DP 대조",
+      "status": "PASS",
+      "detail": "seed=1, 100 systems"
+    },
+    {
+      "case": 3,
+      "name": "C/Python Pearson/DP 대조",
+      "status": "PASS",
+      "detail": "seed=2, 100 systems"
+    },
+    {
+      "case": 4,
+      "name": "C/Python Pearson/DP 대조",
+      "status": "PASS",
+      "detail": "seed=3, 100 systems"
+    },
+    {
+      "case": 5,
+      "name": "C/Python Pearson/DP 대조",
+      "status": "PASS",
+      "detail": "seed=4, 100 systems"
+    },
+    {
+      "case": 6,
+      "name": "C/Python Pearson/DP 대조",
+      "status": "PASS",
+      "detail": "seed=5, 100 systems"
+    },
+    {
+      "case": 7,
+      "name": "C/Python Pearson/DP 대조",
+      "status": "PASS",
+      "detail": "seed=6, 100 systems"
+    },
+    {
+      "case": 8,
+      "name": "C/Python Pearson/DP 대조",
+      "status": "PASS",
+      "detail": "seed=7, 100 systems"
+    },
+    {
+      "case": 9,
+      "name": "C/Python Pearson/DP 대조",
+      "status": "PASS",
+      "detail": "seed=8, 100 systems"
+    },
+    {
+      "case": 10,
+      "name": "C/Python Pearson/DP 대조",
+      "status": "PASS",
+      "detail": "seed=9, 100 systems"
+    }
+  ],
+  "04_meeting_min_overlap": [
+    {
+      "case": 1,
+      "name": "동률 전수·순서 및 시각 변환",
+      "status": "PASS",
+      "detail": "[(366, 430), (310, 488), (849, 988), (802, 940), (497, 776), (41, 394), (414, 523), (265, 497), (597, 864), (776, 913), (911, 991)] optimal=4 greedy={3}"
+    },
+    {
+      "case": 2,
+      "name": "동률 전수·순서 및 시각 변환",
+      "status": "PASS",
+      "detail": "[(582, 821), (782, 914), (64, 460), (507, 807), (214, 483), (96, 388), (499, 779), (460, 507), (29, 137), (667, 867), (120, 261)] optimal=4 greedy={3}"
+    },
+    {
+      "case": 3,
+      "name": "동률 전수·순서 및 시각 변환",
+      "status": "PASS",
+      "detail": "[(36, 173), (217, 620), (869, 978), (828, 970), (57, 369), (86, 315), (369, 685), (685, 874), (93, 257), (621, 855), (753, 883)] optimal=4 greedy={3}"
+    },
+    {
+      "case": 4,
+      "name": "동률 전수·순서 및 시각 변환",
+      "status": "PASS",
+      "detail": "[(196, 265), (13, 239), (557, 618), (67, 480), (243, 485), (133, 378), (620, 937), (606, 930), (594, 857), (564, 640), (480, 564)] optimal=4 greedy={3}"
+    },
+    {
+      "case": 5,
+      "name": "동률 전수·순서 및 시각 변환",
+      "status": "PASS",
+      "detail": "[(562, 939), (490, 783), (532, 819), (92, 227), (20, 105), (296, 411), (411, 738), (158, 310), (405, 549), (60, 296), (68, 241)] optimal=4 greedy={3}"
+    },
+    {
+      "case": 6,
+      "name": "동률 전수·순서 및 시각 변환",
+      "status": "PASS",
+      "detail": "[(757, 861), (53, 664), (794, 944), (29, 367), (860, 965), (759, 922), (261, 542), (664, 757), (255, 637), (476, 667), (707, 814)] optimal=4 greedy={3}"
+    },
+    {
+      "case": 7,
+      "name": "동률 전수·순서 및 시각 변환",
+      "status": "PASS",
+      "detail": "[(37, 382), (600, 788), (587, 777), (267, 496), (0, 149), (678, 812), (752, 841), (82, 327), (780, 988), (481, 600), (22, 481)] optimal=4 greedy={3}"
+    },
+    {
+      "case": 8,
+      "name": "동률 전수·순서 및 시각 변환",
+      "status": "PASS",
+      "detail": "[(444, 840), (59, 219), (404, 548), (428, 666), (331, 428), (49, 331), (38, 88), (74, 154), (519, 931), (596, 970), (96, 374)] optimal=4 greedy={3}"
+    },
+    {
+      "case": 9,
+      "name": "동률 전수·순서 및 시각 변환",
+      "status": "PASS",
+      "detail": "[(87, 232), (44, 253), (384, 499), (464, 721), (197, 379), (410, 657), (31, 140), (470, 830), (518, 985), (253, 410), (129, 214)] optimal=4 greedy={3}"
+    },
+    {
+      "case": 10,
+      "name": "동률 전수·순서 및 시각 변환",
+      "status": "PASS",
+      "detail": "[(41, 382), (619, 887), (692, 958), (6, 190), (82, 346), (567, 716), (273, 474), (627, 919), (382, 567), (514, 631), (141, 342)] optimal=4 greedy={3}"
+    }
+  ],
+  "05_stress_test_factory": [
+    {
+      "case": 1,
+      "name": "균등 표본·1-minimal 축소",
+      "status": "PASS",
+      "detail": "seed=1 n=4 shapes=14 chi2=11.351 minimal=array1/tree3; chi2는 기술통계"
+    },
+    {
+      "case": 2,
+      "name": "균등 표본·1-minimal 축소",
+      "status": "PASS",
+      "detail": "seed=2 n=3 shapes=5 chi2=0.473 minimal=array1/tree3; chi2는 기술통계"
+    },
+    {
+      "case": 3,
+      "name": "균등 표본·1-minimal 축소",
+      "status": "PASS",
+      "detail": "seed=3 n=4 shapes=14 chi2=17.336 minimal=array1/tree3; chi2는 기술통계"
+    },
+    {
+      "case": 4,
+      "name": "균등 표본·1-minimal 축소",
+      "status": "PASS",
+      "detail": "seed=4 n=3 shapes=5 chi2=3.636 minimal=array1/tree3; chi2는 기술통계"
+    },
+    {
+      "case": 5,
+      "name": "균등 표본·1-minimal 축소",
+      "status": "PASS",
+      "detail": "seed=5 n=4 shapes=14 chi2=14.299 minimal=array1/tree3; chi2는 기술통계"
+    },
+    {
+      "case": 6,
+      "name": "균등 표본·1-minimal 축소",
+      "status": "PASS",
+      "detail": "seed=6 n=3 shapes=5 chi2=3.284 minimal=array1/tree3; chi2는 기술통계"
+    },
+    {
+      "case": 7,
+      "name": "균등 표본·1-minimal 축소",
+      "status": "PASS",
+      "detail": "seed=7 n=4 shapes=14 chi2=8.827 minimal=array1/tree3; chi2는 기술통계"
+    },
+    {
+      "case": 8,
+      "name": "균등 표본·1-minimal 축소",
+      "status": "PASS",
+      "detail": "seed=8 n=3 shapes=5 chi2=2.402 minimal=array1/tree3; chi2는 기술통계"
+    },
+    {
+      "case": 9,
+      "name": "균등 표본·1-minimal 축소",
+      "status": "PASS",
+      "detail": "seed=9 n=4 shapes=14 chi2=19.033 minimal=array1/tree3; chi2는 기술통계"
+    },
+    {
+      "case": 10,
+      "name": "균등 표본·1-minimal 축소",
+      "status": "PASS",
+      "detail": "seed=10 n=3 shapes=5 chi2=8.445 minimal=array1/tree3; chi2는 기술통계"
+    }
+  ],
+  "06_stack_sortable": [
+    {
+      "case": 1,
+      "name": "경로 DP·카탈란·순열 전수",
+      "status": "PASS",
+      "detail": "N=1, 1"
+    },
+    {
+      "case": 2,
+      "name": "경로 DP·카탈란·순열 전수",
+      "status": "PASS",
+      "detail": "N=2, 2"
+    },
+    {
+      "case": 3,
+      "name": "경로 DP·카탈란·순열 전수",
+      "status": "PASS",
+      "detail": "N=3, 5"
+    },
+    {
+      "case": 4,
+      "name": "경로 DP·카탈란·순열 전수",
+      "status": "PASS",
+      "detail": "N=4, 14"
+    },
+    {
+      "case": 5,
+      "name": "경로 DP·카탈란·순열 전수",
+      "status": "PASS",
+      "detail": "N=5, 42"
+    },
+    {
+      "case": 6,
+      "name": "경로 DP·카탈란·순열 전수",
+      "status": "PASS",
+      "detail": "N=6, 132"
+    },
+    {
+      "case": 7,
+      "name": "경로 DP·카탈란·순열 전수",
+      "status": "PASS",
+      "detail": "N=7, 429"
+    },
+    {
+      "case": 8,
+      "name": "경로 DP·카탈란·순열 전수",
+      "status": "PASS",
+      "detail": "N=8, 1430"
+    },
+    {
+      "case": 9,
+      "name": "경로 DP·카탈란",
+      "status": "PASS",
+      "detail": "N=9, 4862"
+    },
+    {
+      "case": 10,
+      "name": "경로 DP·카탈란",
+      "status": "PASS",
+      "detail": "N=10, 16796"
+    }
+  ],
+  "06b_stack_capacity": [
+    {
+      "case": 1,
+      "name": "경로 DP·카탈란·순열 전수",
+      "status": "PASS",
+      "detail": "N=1, [1]"
+    },
+    {
+      "case": 2,
+      "name": "경로 DP·카탈란·순열 전수",
+      "status": "PASS",
+      "detail": "N=2, [1, 2]"
+    },
+    {
+      "case": 3,
+      "name": "경로 DP·카탈란·순열 전수",
+      "status": "PASS",
+      "detail": "N=3, [1, 4, 5]"
+    },
+    {
+      "case": 4,
+      "name": "경로 DP·카탈란·순열 전수",
+      "status": "PASS",
+      "detail": "N=4, [1, 8, 13, 14]"
+    },
+    {
+      "case": 5,
+      "name": "경로 DP·카탈란·순열 전수",
+      "status": "PASS",
+      "detail": "N=5, [1, 16, 34, 41, 42]"
+    },
+    {
+      "case": 6,
+      "name": "경로 DP·카탈란·순열 전수",
+      "status": "PASS",
+      "detail": "N=6, [1, 32, 89, 122, 131, 132]"
+    },
+    {
+      "case": 7,
+      "name": "경로 DP·카탈란·순열 전수",
+      "status": "PASS",
+      "detail": "N=7, [1, 64, 233, 365, 417, 428, 429]"
+    },
+    {
+      "case": 8,
+      "name": "경로 DP·카탈란·순열 전수",
+      "status": "PASS",
+      "detail": "N=8, [1, 128, 610, 1094, 1341, 1416, 1429, 1430]"
+    },
+    {
+      "case": 9,
+      "name": "경로 DP·카탈란",
+      "status": "PASS",
+      "detail": "N=9, [1, 256, 1597, 3281, 4334, 4744, 4846, 4861, 4862]"
+    },
+    {
+      "case": 10,
+      "name": "경로 DP·카탈란",
+      "status": "PASS",
+      "detail": "N=10, [1, 512, 4181, 9842, 14041, 16016, 16645, 16778, 16795, 16796]"
+    }
+  ],
+  "07_josephus": [
+    {
+      "case": 1,
+      "name": "축소식/O(N)/제거 시뮬레이션",
+      "status": "PASS",
+      "detail": "K=1, 1000 cases + 5 direct"
+    },
+    {
+      "case": 2,
+      "name": "축소식/O(N)/제거 시뮬레이션",
+      "status": "PASS",
+      "detail": "K=2, 1000 cases + 5 direct"
+    },
+    {
+      "case": 3,
+      "name": "축소식/O(N)/제거 시뮬레이션",
+      "status": "PASS",
+      "detail": "K=3, 1000 cases + 5 direct"
+    },
+    {
+      "case": 4,
+      "name": "축소식/O(N)/제거 시뮬레이션",
+      "status": "PASS",
+      "detail": "K=4, 1000 cases + 5 direct"
+    },
+    {
+      "case": 5,
+      "name": "축소식/O(N)/제거 시뮬레이션",
+      "status": "PASS",
+      "detail": "K=5, 1000 cases + 5 direct"
+    },
+    {
+      "case": 6,
+      "name": "축소식/O(N)/제거 시뮬레이션",
+      "status": "PASS",
+      "detail": "K=6, 1000 cases + 5 direct"
+    },
+    {
+      "case": 7,
+      "name": "축소식/O(N)/제거 시뮬레이션",
+      "status": "PASS",
+      "detail": "K=7, 1000 cases + 5 direct"
+    },
+    {
+      "case": 8,
+      "name": "축소식/O(N)/제거 시뮬레이션",
+      "status": "PASS",
+      "detail": "K=8, 1000 cases + 5 direct"
+    },
+    {
+      "case": 9,
+      "name": "축소식/O(N)/제거 시뮬레이션",
+      "status": "PASS",
+      "detail": "K=9, 1000 cases + 5 direct"
+    },
+    {
+      "case": 10,
+      "name": "축소식/O(N)/제거 시뮬레이션",
+      "status": "PASS",
+      "detail": "K=10, 1000 cases + 5 direct"
+    }
+  ],
+  "08_quicksort_exact_average": [
+    {
+      "case": 1,
+      "name": "정확한 평균·점화식·전수",
+      "status": "PASS",
+      "detail": "N=1, mean=0"
+    },
+    {
+      "case": 2,
+      "name": "정확한 평균·점화식·전수",
+      "status": "PASS",
+      "detail": "N=2, mean=1"
+    },
+    {
+      "case": 3,
+      "name": "정확한 평균·점화식·전수",
+      "status": "PASS",
+      "detail": "N=3, mean=8/3"
+    },
+    {
+      "case": 4,
+      "name": "정확한 평균·점화식·전수",
+      "status": "PASS",
+      "detail": "N=4, mean=29/6"
+    },
+    {
+      "case": 5,
+      "name": "정확한 평균·점화식·전수",
+      "status": "PASS",
+      "detail": "N=5, mean=37/5"
+    },
+    {
+      "case": 6,
+      "name": "정확한 평균·점화식·전수",
+      "status": "PASS",
+      "detail": "N=6, mean=103/10"
+    },
+    {
+      "case": 7,
+      "name": "정확한 평균·점화식·전수",
+      "status": "PASS",
+      "detail": "N=7, mean=472/35"
+    },
+    {
+      "case": 8,
+      "name": "정확한 평균·점화식·전수",
+      "status": "PASS",
+      "detail": "N=8, mean=2369/140"
+    },
+    {
+      "case": 9,
+      "name": "정확한 평균·점화식",
+      "status": "PASS",
+      "detail": "N=9, mean=2593/126"
+    },
+    {
+      "case": 10,
+      "name": "정확한 평균·점화식",
+      "status": "PASS",
+      "detail": "N=10, mean=30791/1260"
+    }
+  ],
+  "09_heap_insert_vs_build": [
+    {
+      "case": 1,
+      "name": "동일 입력·힙 성질·다중집합",
+      "status": "PASS",
+      "detail": "case=0 n=1000000 insert=17951445 build=1999974"
+    },
+    {
+      "case": 2,
+      "name": "동일 입력·힙 성질·다중집합",
+      "status": "PASS",
+      "detail": "case=1 n=1000000 insert=999999 build=999999"
+    },
+    {
+      "case": 3,
+      "name": "동일 입력·힙 성질·다중집합",
+      "status": "PASS",
+      "detail": "case=2 n=1000000 insert=2281717 build=1881848"
+    },
+    {
+      "case": 4,
+      "name": "동일 입력·힙 성질·다중집합",
+      "status": "PASS",
+      "detail": "case=3 n=100000 insert=227893 build=187955"
+    },
+    {
+      "case": 5,
+      "name": "동일 입력·힙 성질·다중집합",
+      "status": "PASS",
+      "detail": "case=4 n=100000 insert=227912 build=188163"
+    },
+    {
+      "case": 6,
+      "name": "동일 입력·힙 성질·다중집합",
+      "status": "PASS",
+      "detail": "case=5 n=100000 insert=228193 build=188080"
+    },
+    {
+      "case": 7,
+      "name": "동일 입력·힙 성질·다중집합",
+      "status": "PASS",
+      "detail": "case=6 n=100000 insert=227903 build=187981"
+    },
+    {
+      "case": 8,
+      "name": "동일 입력·힙 성질·다중집합",
+      "status": "PASS",
+      "detail": "case=7 n=100000 insert=228111 build=187966"
+    },
+    {
+      "case": 9,
+      "name": "동일 입력·힙 성질·다중집합",
+      "status": "PASS",
+      "detail": "case=8 n=100000 insert=228291 build=188155"
+    },
+    {
+      "case": 10,
+      "name": "동일 입력·힙 성질·다중집합",
+      "status": "PASS",
+      "detail": "case=9 n=100000 insert=227522 build=188117"
+    }
+  ],
+  "10_tallest_avl": [
+    {
+      "case": 1,
+      "name": "최소 AVL·매 삽입 균형",
+      "status": "PASS",
+      "detail": "h=1, nodes=1, rotations=0"
+    },
+    {
+      "case": 2,
+      "name": "최소 AVL·매 삽입 균형",
+      "status": "PASS",
+      "detail": "h=2, nodes=2, rotations=0"
+    },
+    {
+      "case": 3,
+      "name": "최소 AVL·매 삽입 균형",
+      "status": "PASS",
+      "detail": "h=3, nodes=4, rotations=0"
+    },
+    {
+      "case": 4,
+      "name": "최소 AVL·매 삽입 균형",
+      "status": "PASS",
+      "detail": "h=4, nodes=7, rotations=0"
+    },
+    {
+      "case": 5,
+      "name": "최소 AVL·매 삽입 균형",
+      "status": "PASS",
+      "detail": "h=5, nodes=12, rotations=0"
+    },
+    {
+      "case": 6,
+      "name": "최소 AVL·매 삽입 균형",
+      "status": "PASS",
+      "detail": "h=6, nodes=20, rotations=0"
+    },
+    {
+      "case": 7,
+      "name": "최소 AVL·매 삽입 균형",
+      "status": "PASS",
+      "detail": "h=7, nodes=33, rotations=0"
+    },
+    {
+      "case": 8,
+      "name": "최소 AVL·매 삽입 균형",
+      "status": "PASS",
+      "detail": "h=8, nodes=54, rotations=0"
+    },
+    {
+      "case": 9,
+      "name": "최소 AVL·매 삽입 균형",
+      "status": "PASS",
+      "detail": "h=9, nodes=88, rotations=0"
+    },
+    {
+      "case": 10,
+      "name": "최소 AVL·매 삽입 균형",
+      "status": "PASS",
+      "detail": "h=10, nodes=143, rotations=0"
+    }
+  ],
+  "11_nqueen_no_formula": [
+    {
+      "case": 1,
+      "name": "비트마스크/집합 백트래킹",
+      "status": "PASS",
+      "detail": "N=1, solutions=1"
+    },
+    {
+      "case": 2,
+      "name": "비트마스크/집합 백트래킹",
+      "status": "PASS",
+      "detail": "N=2, solutions=0"
+    },
+    {
+      "case": 3,
+      "name": "비트마스크/집합 백트래킹",
+      "status": "PASS",
+      "detail": "N=3, solutions=0"
+    },
+    {
+      "case": 4,
+      "name": "비트마스크/집합 백트래킹",
+      "status": "PASS",
+      "detail": "N=4, solutions=2"
+    },
+    {
+      "case": 5,
+      "name": "비트마스크/집합 백트래킹",
+      "status": "PASS",
+      "detail": "N=5, solutions=10"
+    },
+    {
+      "case": 6,
+      "name": "비트마스크/집합 백트래킹",
+      "status": "PASS",
+      "detail": "N=6, solutions=4"
+    },
+    {
+      "case": 7,
+      "name": "비트마스크/집합 백트래킹",
+      "status": "PASS",
+      "detail": "N=7, solutions=40"
+    },
+    {
+      "case": 8,
+      "name": "비트마스크/집합 백트래킹",
+      "status": "PASS",
+      "detail": "N=8, solutions=92"
+    },
+    {
+      "case": 9,
+      "name": "비트마스크/집합 백트래킹",
+      "status": "PASS",
+      "detail": "N=9, solutions=352"
+    },
+    {
+      "case": 10,
+      "name": "비트마스크/집합 백트래킹",
+      "status": "PASS",
+      "detail": "N=10, solutions=724"
+    }
+  ],
+  "11b_search_tree_estimate": [
+    {
+      "case": 1,
+      "name": "전방 DP/메모이제이션",
+      "status": "PASS",
+      "detail": "N=4, target=5, calls=9, solutions=2"
+    },
+    {
+      "case": 2,
+      "name": "전방 DP/메모이제이션",
+      "status": "PASS",
+      "detail": "N=10, target=20, calls=251, solutions=31"
+    },
+    {
+      "case": 3,
+      "name": "전방 DP/메모이제이션",
+      "status": "PASS",
+      "detail": "N=20, target=60, calls=50643, solutions=3991"
+    },
+    {
+      "case": 4,
+      "name": "전방 DP/메모이제이션",
+      "status": "PASS",
+      "detail": "N=25, target=100, calls=1578322, solutions=90888"
+    },
+    {
+      "case": 5,
+      "name": "전방 DP/메모이제이션",
+      "status": "PASS",
+      "detail": "N=30, target=150, calls=47957871, solutions=2153421"
+    },
+    {
+      "case": 6,
+      "name": "전방 DP/메모이제이션",
+      "status": "PASS",
+      "detail": "N=30, target=200, calls=244740290, solutions=7026242"
+    },
+    {
+      "case": 7,
+      "name": "전방 DP/메모이제이션",
+      "status": "PASS",
+      "detail": "N=36, target=250, calls=6291760698, solutions=187385984"
+    },
+    {
+      "case": 8,
+      "name": "전방 DP/메모이제이션",
+      "status": "PASS",
+      "detail": "N=40, target=300, calls=72738198430, solutions=2016576382"
+    },
+    {
+      "case": 9,
+      "name": "전방 DP/메모이제이션",
+      "status": "PASS",
+      "detail": "N=50, target=500, calls=93425834483684, solutions=1821100819805"
+    },
+    {
+      "case": 10,
+      "name": "전방 DP/메모이제이션",
+      "status": "PASS",
+      "detail": "N=60, target=800, calls=182108577393260065, solutions=2370644906490213"
+    }
+  ],
+  "12_linear_probing": [
+    {
+      "case": 1,
+      "name": "적재율 4종·독립 시드",
+      "status": "PASS",
+      "detail": "seed=1: 0.50 linear 1.503170 formula 1.500000 chaining 1.249975 error 0.003170 | 0.70 linear 2.232465 formula 2.166667 chaining 1.352761 error 0.065798 | 0.90 linear 5.535344 formula 5.500000 chaining 1.450157 error 0.035344 | 0.95 linear 10.090114 formula 10.500000 chaining 1.472053 error 0.409886"
+    },
+    {
+      "case": 2,
+      "name": "적재율 4종·독립 시드",
+      "status": "PASS",
+      "detail": "seed=2: 0.50 linear 1.515210 formula 1.500000 chaining 1.252175 error 0.015210 | 0.70 linear 2.173909 formula 2.166667 chaining 1.353647 error 0.007243 | 0.90 linear 5.417146 formula 5.500000 chaining 1.448868 error 0.082854 | 0.95 linear 9.840835 formula 10.500000 chaining 1.475474 error 0.659165"
+    },
+    {
+      "case": 3,
+      "name": "적재율 4종·독립 시드",
+      "status": "PASS",
+      "detail": "seed=3: 0.50 linear 1.498810 formula 1.500000 chaining 1.249975 error 0.001190 | 0.70 linear 2.206066 formula 2.166667 chaining 1.352604 error 0.039399 | 0.90 linear 5.329348 formula 5.500000 chaining 1.448434 error 0.170652 | 0.95 linear 9.409886 formula 10.500000 chaining 1.473527 error 1.090114"
+    },
+    {
+      "case": 4,
+      "name": "적재율 4종·독립 시드",
+      "status": "PASS",
+      "detail": "seed=4: 0.50 linear 1.499710 formula 1.500000 chaining 1.250115 error 0.000290 | 0.70 linear 2.153938 formula 2.166667 chaining 1.348919 error 0.012728 | 0.90 linear 5.511000 formula 5.500000 chaining 1.446012 error 0.011000 | 0.95 linear 10.585798 formula 10.500000 chaining 1.474064 error 0.085798"
+    },
+    {
+      "case": 5,
+      "name": "적재율 4종·독립 시드",
+      "status": "PASS",
+      "detail": "seed=5: 0.50 linear 1.507650 formula 1.500000 chaining 1.251075 error 0.007650 | 0.70 linear 2.163552 formula 2.166667 chaining 1.348819 error 0.003114 | 0.90 linear 5.510933 formula 5.500000 chaining 1.449923 error 0.010933 | 0.95 linear 10.111198 formula 10.500000 chaining 1.473064 error 0.388802"
+    },
+    {
+      "case": 6,
+      "name": "적재율 4종·독립 시드",
+      "status": "PASS",
+      "detail": "seed=6: 0.50 linear 1.492870 formula 1.500000 chaining 1.247115 error 0.007130 | 0.70 linear 2.139167 formula 2.166667 chaining 1.350233 error 0.027499 | 0.90 linear 5.371803 formula 5.500000 chaining 1.448479 error 0.128197 | 0.95 linear 10.438286 formula 10.500000 chaining 1.472927 error 0.061714"
+    },
+    {
+      "case": 7,
+      "name": "적재율 4종·독립 시드",
+      "status": "PASS",
+      "detail": "seed=7: 0.50 linear 1.487450 formula 1.500000 chaining 1.247115 error 0.012550 | 0.70 linear 2.127239 formula 2.166667 chaining 1.346576 error 0.039427 | 0.90 linear 5.694529 formula 5.500000 chaining 1.446790 error 0.194529 | 0.95 linear 10.145271 formula 10.500000 chaining 1.477685 error 0.354729"
+    },
+    {
+      "case": 8,
+      "name": "적재율 4종·독립 시드",
+      "status": "PASS",
+      "detail": "seed=8: 0.50 linear 1.501190 formula 1.500000 chaining 1.250035 error 0.001190 | 0.70 linear 2.183723 formula 2.166667 chaining 1.349561 error 0.017057 | 0.90 linear 5.486367 formula 5.500000 chaining 1.448090 error 0.013633 | 0.95 linear 10.164418 formula 10.500000 chaining 1.476400 error 0.335582"
+    },
+    {
+      "case": 9,
+      "name": "적재율 4종·독립 시드",
+      "status": "PASS",
+      "detail": "seed=9: 0.50 linear 1.504850 formula 1.500000 chaining 1.250595 error 0.004850 | 0.70 linear 2.170767 formula 2.166667 chaining 1.350476 error 0.004100 | 0.90 linear 5.508933 formula 5.500000 chaining 1.449190 error 0.008933 | 0.95 linear 11.139208 formula 10.500000 chaining 1.473548 error 0.639208"
+    },
+    {
+      "case": 10,
+      "name": "적재율 4종·독립 시드",
+      "status": "PASS",
+      "detail": "seed=10: 0.50 linear 1.488870 formula 1.500000 chaining 1.247935 error 0.011130 | 0.70 linear 2.160267 formula 2.166667 chaining 1.352047 error 0.006400 | 0.90 linear 5.568598 formula 5.500000 chaining 1.447868 error 0.068598 | 0.95 linear 10.318530 formula 10.500000 chaining 1.477422 error 0.181470"
+    }
+  ],
+  "12b_probing_key_patterns": [
+    {
+      "case": 1,
+      "name": "군집 스캔/직접 탐사 대조",
+      "status": "PASS",
+      "detail": "m=11, hit=1.66666667, miss=5.09090909, uniform=5.09090909"
+    },
+    {
+      "case": 2,
+      "name": "군집 스캔/직접 탐사 대조",
+      "status": "PASS",
+      "detail": "m=12, hit=2.50000000, miss=5.58333333, uniform=5.58333333"
+    },
+    {
+      "case": 3,
+      "name": "군집 스캔/직접 탐사 대조",
+      "status": "PASS",
+      "detail": "m=13, hit=1.63636364, miss=5.30769231, uniform=5.30769231"
+    },
+    {
+      "case": 4,
+      "name": "군집 스캔/직접 탐사 대조",
+      "status": "PASS",
+      "detail": "m=14, hit=1.58333333, miss=5.14285714, uniform=5.14285714"
+    },
+    {
+      "case": 5,
+      "name": "군집 스캔/직접 탐사 대조",
+      "status": "PASS",
+      "detail": "m=15, hit=2.30769231, miss=7.06666666, uniform=7.06666667"
+    },
+    {
+      "case": 6,
+      "name": "군집 스캔/직접 탐사 대조",
+      "status": "PASS",
+      "detail": "m=16, hit=3.35714286, miss=6.74999999, uniform=6.75000000"
+    },
+    {
+      "case": 7,
+      "name": "군집 스캔/직접 탐사 대조",
+      "status": "PASS",
+      "detail": "m=17, hit=2.26666667, miss=6.52941176, uniform=6.52941176"
+    },
+    {
+      "case": 8,
+      "name": "군집 스캔/직접 탐사 대조",
+      "status": "PASS",
+      "detail": "m=18, hit=1.56250000, miss=8.55555555, uniform=8.55555556"
+    },
+    {
+      "case": 9,
+      "name": "군집 스캔/직접 탐사 대조",
+      "status": "PASS",
+      "detail": "m=19, hit=1.94117647, miss=5.89473684, uniform=5.89473684"
+    },
+    {
+      "case": 10,
+      "name": "군집 스캔/직접 탐사 대조",
+      "status": "PASS",
+      "detail": "m=20, hit=2.27777778, miss=9.54999999, uniform=9.55000000"
+    }
+  ],
+  "13_8puzzle_all_states": [
+    {
+      "case": 1,
+      "name": "독립 BFS 전체 히스토그램·목표 재라벨",
+      "status": "PASS",
+      "detail": "goal=[5, 2, 6, 3, 1, 4, 8, 7, 0], states=181440, max=31, bytes=362880"
+    },
+    {
+      "case": 2,
+      "name": "독립 BFS 전체 히스토그램·목표 재라벨",
+      "status": "PASS",
+      "detail": "goal=[4, 7, 2, 6, 8, 1, 5, 3, 0], states=181440, max=31, bytes=362880"
+    },
+    {
+      "case": 3,
+      "name": "독립 BFS 전체 히스토그램·목표 재라벨",
+      "status": "PASS",
+      "detail": "goal=[6, 4, 5, 2, 3, 7, 8, 1, 0], states=181440, max=31, bytes=362880"
+    },
+    {
+      "case": 4,
+      "name": "독립 BFS 전체 히스토그램·목표 재라벨",
+      "status": "PASS",
+      "detail": "goal=[1, 6, 8, 3, 2, 7, 5, 4, 0], states=181440, max=31, bytes=362880"
+    },
+    {
+      "case": 5,
+      "name": "독립 BFS 전체 히스토그램·목표 재라벨",
+      "status": "PASS",
+      "detail": "goal=[2, 7, 6, 5, 8, 1, 3, 4, 0], states=181440, max=31, bytes=362880"
+    },
+    {
+      "case": 6,
+      "name": "독립 BFS 전체 히스토그램·목표 재라벨",
+      "status": "PASS",
+      "detail": "goal=[7, 4, 2, 1, 8, 3, 6, 5, 0], states=181440, max=31, bytes=362880"
+    },
+    {
+      "case": 7,
+      "name": "독립 BFS 전체 히스토그램·목표 재라벨",
+      "status": "PASS",
+      "detail": "goal=[6, 8, 7, 5, 1, 3, 4, 2, 0], states=181440, max=31, bytes=362880"
+    },
+    {
+      "case": 8,
+      "name": "독립 BFS 전체 히스토그램·목표 재라벨",
+      "status": "PASS",
+      "detail": "goal=[7, 8, 3, 5, 1, 4, 2, 6, 0], states=181440, max=31, bytes=362880"
+    },
+    {
+      "case": 9,
+      "name": "독립 BFS 전체 히스토그램·목표 재라벨",
+      "status": "PASS",
+      "detail": "goal=[6, 1, 7, 5, 2, 8, 3, 4, 0], states=181440, max=31, bytes=362880"
+    },
+    {
+      "case": 10,
+      "name": "독립 BFS 전체 히스토그램·목표 재라벨",
+      "status": "PASS",
+      "detail": "goal=[4, 7, 1, 2, 6, 3, 5, 8, 0], states=181440, max=31, bytes=362880"
+    }
+  ],
+  "14_2x2_cube": [
+    {
+      "case": 1,
+      "name": "독립 3D 스티커 모델",
+      "status": "PASS",
+      "detail": "seed=0, 1000 face turns exact"
+    },
+    {
+      "case": 2,
+      "name": "독립 3D 스티커 모델",
+      "status": "PASS",
+      "detail": "seed=1, 1000 face turns exact"
+    },
+    {
+      "case": 3,
+      "name": "독립 3D 스티커 모델",
+      "status": "PASS",
+      "detail": "seed=2, 1000 face turns exact"
+    },
+    {
+      "case": 4,
+      "name": "독립 3D 스티커 모델",
+      "status": "PASS",
+      "detail": "seed=3, 1000 face turns exact"
+    },
+    {
+      "case": 5,
+      "name": "독립 3D 스티커 모델",
+      "status": "PASS",
+      "detail": "seed=4, 1000 face turns exact"
+    },
+    {
+      "case": 6,
+      "name": "독립 3D 스티커 모델",
+      "status": "PASS",
+      "detail": "seed=5, 1000 face turns exact"
+    },
+    {
+      "case": 7,
+      "name": "독립 3D 스티커 모델",
+      "status": "PASS",
+      "detail": "seed=6, 1000 face turns exact"
+    },
+    {
+      "case": 8,
+      "name": "독립 3D 스티커 모델",
+      "status": "PASS",
+      "detail": "seed=7, 1000 face turns exact"
+    },
+    {
+      "case": 9,
+      "name": "독립 3D 스티커 모델",
+      "status": "PASS",
+      "detail": "seed=8, 1000 face turns exact"
+    },
+    {
+      "case": 10,
+      "name": "독립 3D 스티커 모델",
+      "status": "PASS",
+      "detail": "seed=9, 1000 face turns exact"
+    }
+  ],
+  "15_nqueen_speed": [
+    {
+      "case": 1,
+      "name": "대칭·스레드 1/2/4 일치",
+      "status": "PASS",
+      "detail": "N=5 solutions=10 baseline=54 symmetry=32 ratio=0.59259"
+    },
+    {
+      "case": 2,
+      "name": "대칭·스레드 1/2/4 일치",
+      "status": "PASS",
+      "detail": "N=6 solutions=4 baseline=153 symmetry=77 ratio=0.50327"
+    },
+    {
+      "case": 3,
+      "name": "대칭·스레드 1/2/4 일치",
+      "status": "PASS",
+      "detail": "N=7 solutions=40 baseline=552 symmetry=316 ratio=0.57246"
+    },
+    {
+      "case": 4,
+      "name": "대칭·스레드 1/2/4 일치",
+      "status": "PASS",
+      "detail": "N=8 solutions=92 baseline=2057 symmetry=1029 ratio=0.50024"
+    },
+    {
+      "case": 5,
+      "name": "대칭·스레드 1/2/4 일치",
+      "status": "PASS",
+      "detail": "N=9 solutions=352 baseline=8394 symmetry=4704 ratio=0.56040"
+    },
+    {
+      "case": 6,
+      "name": "대칭·스레드 1/2/4 일치",
+      "status": "PASS",
+      "detail": "N=10 solutions=724 baseline=35539 symmetry=17770 ratio=0.50001"
+    },
+    {
+      "case": 7,
+      "name": "대칭·스레드 1/2/4 일치",
+      "status": "PASS",
+      "detail": "N=11 solutions=2680 baseline=166926 symmetry=91393 ratio=0.54751"
+    },
+    {
+      "case": 8,
+      "name": "대칭·스레드 1/2/4 일치",
+      "status": "PASS",
+      "detail": "N=12 solutions=14200 baseline=856189 symmetry=428095 ratio=0.50000"
+    },
+    {
+      "case": 9,
+      "name": "대칭·스레드 1/2/4 일치",
+      "status": "PASS",
+      "detail": "N=13 solutions=73712 baseline=4674890 symmetry=2531729 ratio=0.54156"
+    },
+    {
+      "case": 10,
+      "name": "대칭·스레드 1/2/4 일치",
+      "status": "PASS",
+      "detail": "N=14 solutions=365596 baseline=27358553 symmetry=13679277 ratio=0.50000"
+    }
+  ],
+  "16_dijkstra_1m": [
+    {
+      "case": 1,
+      "name": "배열/힙/거리 레이블 증명",
+      "status": "PASS",
+      "detail": "grid=1x2 src=0 dst=0 distance=0 len=1 stale=0"
+    },
+    {
+      "case": 2,
+      "name": "배열/힙/거리 레이블 증명",
+      "status": "PASS",
+      "detail": "grid=2x3 src=1 dst=5 distance=69 len=3 stale=0"
+    },
+    {
+      "case": 3,
+      "name": "배열/힙/거리 레이블 증명",
+      "status": "PASS",
+      "detail": "grid=3x4 src=2 dst=11 distance=116 len=4 stale=0"
+    },
+    {
+      "case": 4,
+      "name": "배열/힙/거리 레이블 증명",
+      "status": "PASS",
+      "detail": "grid=4x5 src=3 dst=19 distance=106 len=5 stale=1"
+    },
+    {
+      "case": 5,
+      "name": "배열/힙/거리 레이블 증명",
+      "status": "PASS",
+      "detail": "grid=5x6 src=4 dst=29 distance=283 len=6 stale=6"
+    },
+    {
+      "case": 6,
+      "name": "배열/힙/거리 레이블 증명",
+      "status": "PASS",
+      "detail": "grid=6x7 src=5 dst=41 distance=180 len=9 stale=3"
+    },
+    {
+      "case": 7,
+      "name": "배열/힙/거리 레이블 증명",
+      "status": "PASS",
+      "detail": "grid=7x8 src=6 dst=55 distance=251 len=12 stale=12"
+    },
+    {
+      "case": 8,
+      "name": "배열/힙/거리 레이블 증명",
+      "status": "PASS",
+      "detail": "grid=8x9 src=7 dst=71 distance=236 len=9 stale=2"
+    },
+    {
+      "case": 9,
+      "name": "배열/힙/거리 레이블 증명",
+      "status": "PASS",
+      "detail": "grid=9x10 src=8 dst=89 distance=347 len=14 stale=18"
+    },
+    {
+      "case": 10,
+      "name": "배열/힙/거리 레이블 증명",
+      "status": "PASS",
+      "detail": "grid=10x11 src=9 dst=109 distance=382 len=11 stale=17"
+    }
+  ],
+  "17_text_diff": [
+    {
+      "case": 1,
+      "name": "양방향 복원·독립 LCS DP",
+      "status": "PASS",
+      "detail": "old=0, new=0, LCS=0 removed=0 added=0"
+    },
+    {
+      "case": 2,
+      "name": "양방향 복원·독립 LCS DP",
+      "status": "PASS",
+      "detail": "old=0, new=1, LCS=0 removed=0 added=1"
+    },
+    {
+      "case": 3,
+      "name": "양방향 복원·독립 LCS DP",
+      "status": "PASS",
+      "detail": "old=1, new=0, LCS=0 removed=1 added=0"
+    },
+    {
+      "case": 4,
+      "name": "양방향 복원·독립 LCS DP",
+      "status": "PASS",
+      "detail": "old=1, new=1, LCS=0 removed=1 added=1"
+    },
+    {
+      "case": 5,
+      "name": "양방향 복원·독립 LCS DP",
+      "status": "PASS",
+      "detail": "old=3, new=3, LCS=2 removed=1 added=1"
+    },
+    {
+      "case": 6,
+      "name": "양방향 복원·독립 LCS DP",
+      "status": "PASS",
+      "detail": "old=3, new=3, LCS=2 removed=1 added=1"
+    },
+    {
+      "case": 7,
+      "name": "양방향 복원·독립 LCS DP",
+      "status": "PASS",
+      "detail": "old=1, new=1, LCS=0 removed=1 added=1"
+    },
+    {
+      "case": 8,
+      "name": "양방향 복원·독립 LCS DP",
+      "status": "PASS",
+      "detail": "old=3, new=3, LCS=2 removed=1 added=1"
+    },
+    {
+      "case": 9,
+      "name": "양방향 복원·독립 LCS DP",
+      "status": "PASS",
+      "detail": "old=100, new=110, LCS=72 removed=28 added=38"
+    },
+    {
+      "case": 10,
+      "name": "양방향 복원·독립 LCS DP",
+      "status": "PASS",
+      "detail": "old=100, new=110, LCS=71 removed=29 added=39"
+    }
+  ]
+}

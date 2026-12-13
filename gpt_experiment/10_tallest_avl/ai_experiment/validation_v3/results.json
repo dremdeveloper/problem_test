@@ -1,0 +1,62 @@
+[
+  {
+    "case": 1,
+    "name": "최소 AVL·매 삽입 균형",
+    "status": "PASS",
+    "detail": "h=1, nodes=1, rotations=0"
+  },
+  {
+    "case": 2,
+    "name": "최소 AVL·매 삽입 균형",
+    "status": "PASS",
+    "detail": "h=2, nodes=2, rotations=0"
+  },
+  {
+    "case": 3,
+    "name": "최소 AVL·매 삽입 균형",
+    "status": "PASS",
+    "detail": "h=3, nodes=4, rotations=0"
+  },
+  {
+    "case": 4,
+    "name": "최소 AVL·매 삽입 균형",
+    "status": "PASS",
+    "detail": "h=4, nodes=7, rotations=0"
+  },
+  {
+    "case": 5,
+    "name": "최소 AVL·매 삽입 균형",
+    "status": "PASS",
+    "detail": "h=5, nodes=12, rotations=0"
+  },
+  {
+    "case": 6,
+    "name": "최소 AVL·매 삽입 균형",
+    "status": "PASS",
+    "detail": "h=6, nodes=20, rotations=0"
+  },
+  {
+    "case": 7,
+    "name": "최소 AVL·매 삽입 균형",
+    "status": "PASS",
+    "detail": "h=7, nodes=33, rotations=0"
+  },
+  {
+    "case": 8,
+    "name": "최소 AVL·매 삽입 균형",
+    "status": "PASS",
+    "detail": "h=8, nodes=54, rotations=0"
+  },
+  {
+    "case": 9,
+    "name": "최소 AVL·매 삽입 균형",
+    "status": "PASS",
+    "detail": "h=9, nodes=88, rotations=0"
+  },
+  {
+    "case": 10,
+    "name": "최소 AVL·매 삽입 균형",
+    "status": "PASS",
+    "detail": "h=10, nodes=143, rotations=0"
+  }
+]

@@ -1,5 +1,7 @@
 # 문제 06 스택으로 정렬할 수 있는 순열 (05장)
 
+**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](../gpt_experiment/06_stack_sortable/record.md) · [수정 기록](../gpt_experiment/06_stack_sortable/ai_experiment/summary_v2.md) · [검증 10개 그룹](../gpt_experiment/06_stack_sortable/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+
 AI 활용 방식: 검토형. 원고는 [appendix_final.md](../appendix_final.md)의 A.2 문제 06입니다.
 
 널리 알려진 문제라 AI에게 물으면 카탈란 수와 답 9,694,845, 증명 방향까지 바로 나옵니다(AI 실험 10번 모두). 칸 수를 제한한 변형도 10번 모두 맞혔습니다. 그래서 문제를 바꾸는 대신 순서를 바꿨습니다. 독자가 전수 조사로 수열을 얻고 증명을 먼저 쓴 다음, AI에게는 빈틈을 작은 반례로 보여 달라고 합니다. 이 문제의 결과물은 숫자가 아니라 독자의 증명과 검토 기록이므로 별도의 확인 도구는 두지 않았고, 숫자는 원고의 정답 확인과 아래 값으로 맞춰 봅니다.

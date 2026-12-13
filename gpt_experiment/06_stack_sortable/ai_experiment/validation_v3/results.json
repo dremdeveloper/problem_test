@@ -1,0 +1,62 @@
+[
+  {
+    "case": 1,
+    "name": "경로 DP·카탈란·순열 전수",
+    "status": "PASS",
+    "detail": "N=1, 1"
+  },
+  {
+    "case": 2,
+    "name": "경로 DP·카탈란·순열 전수",
+    "status": "PASS",
+    "detail": "N=2, 2"
+  },
+  {
+    "case": 3,
+    "name": "경로 DP·카탈란·순열 전수",
+    "status": "PASS",
+    "detail": "N=3, 5"
+  },
+  {
+    "case": 4,
+    "name": "경로 DP·카탈란·순열 전수",
+    "status": "PASS",
+    "detail": "N=4, 14"
+  },
+  {
+    "case": 5,
+    "name": "경로 DP·카탈란·순열 전수",
+    "status": "PASS",
+    "detail": "N=5, 42"
+  },
+  {
+    "case": 6,
+    "name": "경로 DP·카탈란·순열 전수",
+    "status": "PASS",
+    "detail": "N=6, 132"
+  },
+  {
+    "case": 7,
+    "name": "경로 DP·카탈란·순열 전수",
+    "status": "PASS",
+    "detail": "N=7, 429"
+  },
+  {
+    "case": 8,
+    "name": "경로 DP·카탈란·순열 전수",
+    "status": "PASS",
+    "detail": "N=8, 1430"
+  },
+  {
+    "case": 9,
+    "name": "경로 DP·카탈란",
+    "status": "PASS",
+    "detail": "N=9, 4862"
+  },
+  {
+    "case": 10,
+    "name": "경로 DP·카탈란",
+    "status": "PASS",
+    "detail": "N=10, 16796"
+  }
+]

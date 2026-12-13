@@ -1,0 +1,9 @@
+100000 random successful 5.4188 unsuccessful exact bucket mean 44.82617
+100000 consecutive successful 1.0 unsuccessful exact bucket mean 40501.45
+100000 multiple100 successful 45.5 unsuccessful exact bucket mean 41.95
+100003 random successful 5.458456478744917 unsuccessful exact bucket mean 47.08547743567693
+100003 consecutive successful 1.0 unsuccessful exact bucket mean 40502.03499895003
+100003 multiple100 successful 1.0 unsuccessful exact bucket mean 27.54923352299431
+wall=2.55 sec peak_RSS=113804 KiB
+
+PASS execution

@@ -1,0 +1,10 @@
+부분 통과 (호출수 검증, 원본 for-loop 시간 미실측)
+COMPILE: 0
+prediction calls 7836583921 time 387.27 sec (book-loop calibration only)
+14 calls 27358553 solutions 365596 bitmask cpu 0.154
+15 calls 171129072 solutions 2279184 bitmask cpu 0.954
+16 calls 1141190303 solutions 14772512 bitmask cpu 6.434
+17 calls 8017021932 solutions 95815104 bitmask cpu 43.333
+wall=53.04 sec peak_RSS=512 KiB
+
+PASS execution

@@ -1,0 +1,62 @@
+[
+  {
+    "case": 1,
+    "name": "군집 스캔/직접 탐사 대조",
+    "status": "PASS",
+    "detail": "m=11, hit=1.66666667, miss=5.09090909, uniform=5.09090909"
+  },
+  {
+    "case": 2,
+    "name": "군집 스캔/직접 탐사 대조",
+    "status": "PASS",
+    "detail": "m=12, hit=2.50000000, miss=5.58333333, uniform=5.58333333"
+  },
+  {
+    "case": 3,
+    "name": "군집 스캔/직접 탐사 대조",
+    "status": "PASS",
+    "detail": "m=13, hit=1.63636364, miss=5.30769231, uniform=5.30769231"
+  },
+  {
+    "case": 4,
+    "name": "군집 스캔/직접 탐사 대조",
+    "status": "PASS",
+    "detail": "m=14, hit=1.58333333, miss=5.14285714, uniform=5.14285714"
+  },
+  {
+    "case": 5,
+    "name": "군집 스캔/직접 탐사 대조",
+    "status": "PASS",
+    "detail": "m=15, hit=2.30769231, miss=7.06666666, uniform=7.06666667"
+  },
+  {
+    "case": 6,
+    "name": "군집 스캔/직접 탐사 대조",
+    "status": "PASS",
+    "detail": "m=16, hit=3.35714286, miss=6.74999999, uniform=6.75000000"
+  },
+  {
+    "case": 7,
+    "name": "군집 스캔/직접 탐사 대조",
+    "status": "PASS",
+    "detail": "m=17, hit=2.26666667, miss=6.52941176, uniform=6.52941176"
+  },
+  {
+    "case": 8,
+    "name": "군집 스캔/직접 탐사 대조",
+    "status": "PASS",
+    "detail": "m=18, hit=1.56250000, miss=8.55555555, uniform=8.55555556"
+  },
+  {
+    "case": 9,
+    "name": "군집 스캔/직접 탐사 대조",
+    "status": "PASS",
+    "detail": "m=19, hit=1.94117647, miss=5.89473684, uniform=5.89473684"
+  },
+  {
+    "case": 10,
+    "name": "군집 스캔/직접 탐사 대조",
+    "status": "PASS",
+    "detail": "m=20, hit=2.27777778, miss=9.54999999, uniform=9.55000000"
+  }
+]

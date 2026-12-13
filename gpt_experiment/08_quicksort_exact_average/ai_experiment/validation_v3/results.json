@@ -1,0 +1,62 @@
+[
+  {
+    "case": 1,
+    "name": "정확한 평균·점화식·전수",
+    "status": "PASS",
+    "detail": "N=1, mean=0"
+  },
+  {
+    "case": 2,
+    "name": "정확한 평균·점화식·전수",
+    "status": "PASS",
+    "detail": "N=2, mean=1"
+  },
+  {
+    "case": 3,
+    "name": "정확한 평균·점화식·전수",
+    "status": "PASS",
+    "detail": "N=3, mean=8/3"
+  },
+  {
+    "case": 4,
+    "name": "정확한 평균·점화식·전수",
+    "status": "PASS",
+    "detail": "N=4, mean=29/6"
+  },
+  {
+    "case": 5,
+    "name": "정확한 평균·점화식·전수",
+    "status": "PASS",
+    "detail": "N=5, mean=37/5"
+  },
+  {
+    "case": 6,
+    "name": "정확한 평균·점화식·전수",
+    "status": "PASS",
+    "detail": "N=6, mean=103/10"
+  },
+  {
+    "case": 7,
+    "name": "정확한 평균·점화식·전수",
+    "status": "PASS",
+    "detail": "N=7, mean=472/35"
+  },
+  {
+    "case": 8,
+    "name": "정확한 평균·점화식·전수",
+    "status": "PASS",
+    "detail": "N=8, mean=2369/140"
+  },
+  {
+    "case": 9,
+    "name": "정확한 평균·점화식",
+    "status": "PASS",
+    "detail": "N=9, mean=2593/126"
+  },
+  {
+    "case": 10,
+    "name": "정확한 평균·점화식",
+    "status": "PASS",
+    "detail": "N=10, mean=30791/1260"
+  }
+]

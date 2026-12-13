@@ -1,5 +1,7 @@
 # 문제 02 최악의 입력에도 무너지지 않는 퀵 정렬 (09장)
 
+**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](../gpt_experiment/02b_introsort_defense/record.md) · [수정 기록](../gpt_experiment/02b_introsort_defense/ai_experiment/summary_v2.md) · [검증 10개 그룹](../gpt_experiment/02b_introsort_defense/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+
 AI 활용 방식: 검증형. 원고는 [appendix_final.md](../appendix_final.md)의 A.1 문제 02입니다.
 
 원고 초안의 문제 02는 세 값의 중앙값 퀵 정렬을 무너뜨리는 킬러 입력을 AI와 함께 만드는 문제였습니다. 한 AI에게 10번 물었더니 10번 모두 안전 장치가 답을 막아, AI와 일하는 단계 자체가 진행되지 않았습니다. 그래서 같은 코드(A_1_3)를 인트로 정렬로 지키는 문제로 바꾸고, 적대적 입력은 확인 도구 안에 넣어 독자가 AI에게 받을 필요가 없게 했습니다.

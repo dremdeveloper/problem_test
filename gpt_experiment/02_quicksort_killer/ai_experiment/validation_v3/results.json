@@ -1,0 +1,62 @@
+[
+  {
+    "case": 1,
+    "name": "소형 정렬·중복 키 qsort 대조",
+    "status": "PASS",
+    "detail": "n=2 comparisons=4"
+  },
+  {
+    "case": 2,
+    "name": "소형 정렬·중복 키 qsort 대조",
+    "status": "PASS",
+    "detail": "n=9 comparisons=49"
+  },
+  {
+    "case": 3,
+    "name": "소형 정렬·중복 키 qsort 대조",
+    "status": "PASS",
+    "detail": "n=16 comparisons=77"
+  },
+  {
+    "case": 4,
+    "name": "소형 정렬·중복 키 qsort 대조",
+    "status": "PASS",
+    "detail": "n=23 comparisons=126"
+  },
+  {
+    "case": 5,
+    "name": "소형 정렬·중복 키 qsort 대조",
+    "status": "PASS",
+    "detail": "n=30 comparisons=184"
+  },
+  {
+    "case": 6,
+    "name": "소형 정렬·중복 키 qsort 대조",
+    "status": "PASS",
+    "detail": "n=37 comparisons=221"
+  },
+  {
+    "case": 7,
+    "name": "소형 정렬·중복 키 qsort 대조",
+    "status": "PASS",
+    "detail": "n=44 comparisons=285"
+  },
+  {
+    "case": 8,
+    "name": "소형 정렬·중복 키 qsort 대조",
+    "status": "PASS",
+    "detail": "n=51 comparisons=349"
+  },
+  {
+    "case": 9,
+    "name": "소형 정렬·중복 키 qsort 대조",
+    "status": "PASS",
+    "detail": "n=58 comparisons=421"
+  },
+  {
+    "case": 10,
+    "name": "소형 정렬·중복 키 qsort 대조",
+    "status": "PASS",
+    "detail": "n=65 comparisons=482"
+  }
+]

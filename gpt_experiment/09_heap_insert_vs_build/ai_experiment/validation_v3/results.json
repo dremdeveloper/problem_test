@@ -1,0 +1,62 @@
+[
+  {
+    "case": 1,
+    "name": "동일 입력·힙 성질·다중집합",
+    "status": "PASS",
+    "detail": "case=0 n=1000000 insert=17951445 build=1999974"
+  },
+  {
+    "case": 2,
+    "name": "동일 입력·힙 성질·다중집합",
+    "status": "PASS",
+    "detail": "case=1 n=1000000 insert=999999 build=999999"
+  },
+  {
+    "case": 3,
+    "name": "동일 입력·힙 성질·다중집합",
+    "status": "PASS",
+    "detail": "case=2 n=1000000 insert=2281717 build=1881848"
+  },
+  {
+    "case": 4,
+    "name": "동일 입력·힙 성질·다중집합",
+    "status": "PASS",
+    "detail": "case=3 n=100000 insert=227893 build=187955"
+  },
+  {
+    "case": 5,
+    "name": "동일 입력·힙 성질·다중집합",
+    "status": "PASS",
+    "detail": "case=4 n=100000 insert=227912 build=188163"
+  },
+  {
+    "case": 6,
+    "name": "동일 입력·힙 성질·다중집합",
+    "status": "PASS",
+    "detail": "case=5 n=100000 insert=228193 build=188080"
+  },
+  {
+    "case": 7,
+    "name": "동일 입력·힙 성질·다중집합",
+    "status": "PASS",
+    "detail": "case=6 n=100000 insert=227903 build=187981"
+  },
+  {
+    "case": 8,
+    "name": "동일 입력·힙 성질·다중집합",
+    "status": "PASS",
+    "detail": "case=7 n=100000 insert=228111 build=187966"
+  },
+  {
+    "case": 9,
+    "name": "동일 입력·힙 성질·다중집합",
+    "status": "PASS",
+    "detail": "case=8 n=100000 insert=228291 build=188155"
+  },
+  {
+    "case": 10,
+    "name": "동일 입력·힙 성질·다중집합",
+    "status": "PASS",
+    "detail": "case=9 n=100000 insert=227522 build=188117"
+  }
+]

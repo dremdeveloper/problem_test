@@ -1,0 +1,62 @@
+[
+  {
+    "case": 1,
+    "name": "비교자·다중집합·경계",
+    "status": "PASS",
+    "detail": "case=0 n=0 comparisons=0"
+  },
+  {
+    "case": 2,
+    "name": "비교자·다중집합·경계",
+    "status": "PASS",
+    "detail": "case=1 n=1 comparisons=0"
+  },
+  {
+    "case": 3,
+    "name": "비교자·다중집합·경계",
+    "status": "PASS",
+    "detail": "case=2 n=20000 comparisons=951162"
+  },
+  {
+    "case": 4,
+    "name": "비교자·다중집합·경계",
+    "status": "PASS",
+    "detail": "case=3 n=20000 comparisons=876610"
+  },
+  {
+    "case": 5,
+    "name": "비교자·다중집합·경계",
+    "status": "PASS",
+    "detail": "case=4 n=20000 comparisons=20003"
+  },
+  {
+    "case": 6,
+    "name": "비교자·다중집합·경계",
+    "status": "PASS",
+    "detail": "case=5 n=20000 comparisons=30006"
+  },
+  {
+    "case": 7,
+    "name": "비교자·다중집합·경계",
+    "status": "PASS",
+    "detail": "case=6 n=20000 comparisons=745052"
+  },
+  {
+    "case": 8,
+    "name": "비교자·다중집합·경계",
+    "status": "PASS",
+    "detail": "case=7 n=20000 comparisons=59965"
+  },
+  {
+    "case": 9,
+    "name": "비교자·다중집합·경계",
+    "status": "PASS",
+    "detail": "case=8 n=20000 comparisons=30006"
+  },
+  {
+    "case": 10,
+    "name": "비교자·다중집합·경계",
+    "status": "PASS",
+    "detail": "case=9 n=20000 comparisons=330846"
+  }
+]

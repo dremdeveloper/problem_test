@@ -1,0 +1,8 @@
+COMPILE: 0
+random insert 2281575 2.281575
+random build 1881314 1.881314
+ascending insert 17951445 17.951445
+ascending build 1999974 1.999974
+wall=0.17 sec peak_RSS=8320 KiB
+
+PASS execution

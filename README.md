@@ -1,5 +1,15 @@
 # 부록 「AI와 함께 한 걸음 더」 문제 검증 기록
 
+## Claude와 GPT 결과 비교
+
+[문제별 비교표](COMPARISON.md)에서 최종 17문제와 이전 안 4개의 실험 기록을 나란히 열 수 있습니다. 기존 문제 폴더에는 Claude 실험이, 같은 이름의 `gpt_experiment/` 하위 폴더에는 GPT 풀이와 검증 기록이 있습니다.
+
+GPT V3의 210개 검증 그룹은 한 세션에서 작성한 코드로 실행한 검사입니다. 독립 응답 210회가 아니므로 Claude 응답 성공률과 직접 비교할 수 없습니다. 그룹 통과 여부와 원문 전체 조건 충족 여부는 구분해서 읽어 주세요.
+
+[GPT 검증 범위와 한계](gpt_experiment/VALIDATION_REPORT_V3.md) · [17문제 편집 권고안](gpt_experiment/FINAL_PROBLEM_RECOMMENDATIONS.md) · [실행 로그](gpt_experiment/verification_v3.log)
+
+편집 권고안은 검토용입니다. 아래 최종 원고에는 아직 반영하지 않았습니다.
+
 『바로바로 자료구조 알고리즘 C언어 편』 부록에 실린 문제 17개를 직접 풀고, 문제가 의도한 대로 동작하는지 확인한 기록입니다.
 
 ## 최종본

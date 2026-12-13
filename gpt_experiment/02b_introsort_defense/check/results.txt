@@ -1,0 +1,11 @@
+COMPILE: 0
+case 1 calls 330254 sorted 1 limit 1
+case 2 calls 951162 sorted 1 limit 1
+case 3 calls 876610 sorted 1 limit 1
+case 4 calls 20003 sorted 1 limit 1
+case 5 calls 736367 sorted 1 limit 1
+case 6 calls 794176 sorted 1 limit 1
+case 7 calls 1051860 sorted 1 limit 1
+wall=0.03 sec peak_RSS=768 KiB
+
+PASS execution

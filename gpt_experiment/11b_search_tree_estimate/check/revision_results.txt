@@ -1,0 +1,31 @@
+exact 4 5 9 2
+exact 10 20 251 31
+exact 20 60 50643 3991
+exact 25 100 1578322 90888
+exact 30 150 47957871 2153421
+exact 30 200 244740290 7026242
+exact 36 250 6291760698 187385984
+exact 40 300 72738198430 2016576382
+exact 50 500 93425834483684 1821100819805
+exact 60 800 182108577393260065 2370644906490213
+seed 1 samples 100000 estimate 193629029 percent 3.078
+seed 1 samples 1000000 estimate 1045697249 percent 16.620
+seed 2 samples 100000 estimate 572028212 percent 9.092
+seed 2 samples 1000000 estimate 1411079148 percent 22.427
+seed 3 samples 100000 estimate 268803652 percent 4.272
+seed 3 samples 1000000 estimate 5469292195 percent 86.928
+seed 4 samples 100000 estimate 249941478 percent 3.973
+seed 4 samples 1000000 estimate 2825198929 percent 44.903
+seed 5 samples 100000 estimate 247159212 percent 3.928
+seed 5 samples 1000000 estimate 1625570862 percent 25.837
+seed 6 samples 100000 estimate 696352170 percent 11.068
+seed 6 samples 1000000 estimate 663273286 percent 10.542
+seed 7 samples 100000 estimate 712305754 percent 11.321
+seed 7 samples 1000000 estimate 3025329802 percent 48.084
+seed 8 samples 100000 estimate 616390668 percent 9.797
+seed 8 samples 1000000 estimate 1787158070 percent 28.405
+seed 9 samples 100000 estimate 351891248 percent 5.593
+seed 9 samples 1000000 estimate 683646596 percent 10.866
+seed 10 samples 100000 estimate 303509284 percent 4.824
+seed 10 samples 1000000 estimate 26551513461 percent 422.005
+wall=0.48 RSS_KiB=1152

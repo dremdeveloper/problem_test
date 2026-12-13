@@ -1,0 +1,7 @@
+실패 (속도 목표 미달)
+COMPILE: 0
+base 95815104 44.159441 sec
+parallel 95815104 7.610826 sec speedup 5.802 threads 4
+wall=51.83 sec peak_RSS=768 KiB
+
+PASS execution

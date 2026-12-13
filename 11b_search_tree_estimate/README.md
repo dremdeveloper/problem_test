@@ -1,5 +1,7 @@
 # 문제 11 끝까지 돌리기 전에 탐색 크기 재기 (12장, 14장)
 
+**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](../gpt_experiment/11b_search_tree_estimate/record.md) · [수정 기록](../gpt_experiment/11b_search_tree_estimate/ai_experiment/summary_v2.md) · [검증 10개 그룹](../gpt_experiment/11b_search_tree_estimate/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+
 AI 활용 방식: 예측형. 원고는 [appendix_final.md](../appendix_final.md)의 A.2 문제 11입니다.
 
 원고 초안의 문제 11(공식이 없는 수열)은 'AI가 N-Queen 해의 개수에 그럴듯한 공식을 지어낸다'는 전제 위에 있었지만, AI 실험 10번 모두 AI가 '알려진 공식이 없다'고 바르게 답해 문제가 성립하지 않았습니다. 대신 넣었던 안(N-Queen 호출 수 짐작)도 AI가 바로 맞히고 커누스의 추정법이 0.4% 안으로 맞아 독자가 확인할 거리가 거의 없었습니다. 그래서 12장 본문의 부분집합의 합 코드로 바꿨습니다. 이 트리에서는 커누스의 추정법이 기댓값은 정확한데도 대부분 실제보다 훨씬 작게 나오고, 14장 동적 계획법으로 정확한 값을 구할 수 있어 짐작, 측정, 설명 확인을 모두 정확한 기준과 대조할 수 있습니다.

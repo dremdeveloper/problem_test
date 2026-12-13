@@ -1,5 +1,7 @@
 # 문제 04 회의실 배정 기준의 반례 찾기 (15장)
 
+**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](../gpt_experiment/04_meeting_min_overlap/record.md) · [수정 기록](../gpt_experiment/04_meeting_min_overlap/ai_experiment/summary_v2.md) · [검증 10개 그룹](../gpt_experiment/04_meeting_min_overlap/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+
 AI 활용 방식: 검증형. 원고는 [appendix_final.md](../appendix_final.md)의 A.1 문제 04입니다.
 
 회의는 15장 실전 문제 01과 같이 반열린 구간 [시작, 끝)으로 봅니다. 끝나는 시각에 다른 회의가 시작해도 겹치지 않습니다. '겹치는 수가 가장 적은 회의부터' 기준은 두 가지로 읽을 수 있어서 둘 다 다룹니다.

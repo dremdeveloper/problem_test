@@ -1,0 +1,62 @@
+[
+  {
+    "case": 1,
+    "name": "대칭·스레드 1/2/4 일치",
+    "status": "PASS",
+    "detail": "N=5 solutions=10 baseline=54 symmetry=32 ratio=0.59259"
+  },
+  {
+    "case": 2,
+    "name": "대칭·스레드 1/2/4 일치",
+    "status": "PASS",
+    "detail": "N=6 solutions=4 baseline=153 symmetry=77 ratio=0.50327"
+  },
+  {
+    "case": 3,
+    "name": "대칭·스레드 1/2/4 일치",
+    "status": "PASS",
+    "detail": "N=7 solutions=40 baseline=552 symmetry=316 ratio=0.57246"
+  },
+  {
+    "case": 4,
+    "name": "대칭·스레드 1/2/4 일치",
+    "status": "PASS",
+    "detail": "N=8 solutions=92 baseline=2057 symmetry=1029 ratio=0.50024"
+  },
+  {
+    "case": 5,
+    "name": "대칭·스레드 1/2/4 일치",
+    "status": "PASS",
+    "detail": "N=9 solutions=352 baseline=8394 symmetry=4704 ratio=0.56040"
+  },
+  {
+    "case": 6,
+    "name": "대칭·스레드 1/2/4 일치",
+    "status": "PASS",
+    "detail": "N=10 solutions=724 baseline=35539 symmetry=17770 ratio=0.50001"
+  },
+  {
+    "case": 7,
+    "name": "대칭·스레드 1/2/4 일치",
+    "status": "PASS",
+    "detail": "N=11 solutions=2680 baseline=166926 symmetry=91393 ratio=0.54751"
+  },
+  {
+    "case": 8,
+    "name": "대칭·스레드 1/2/4 일치",
+    "status": "PASS",
+    "detail": "N=12 solutions=14200 baseline=856189 symmetry=428095 ratio=0.50000"
+  },
+  {
+    "case": 9,
+    "name": "대칭·스레드 1/2/4 일치",
+    "status": "PASS",
+    "detail": "N=13 solutions=73712 baseline=4674890 symmetry=2531729 ratio=0.54156"
+  },
+  {
+    "case": 10,
+    "name": "대칭·스레드 1/2/4 일치",
+    "status": "PASS",
+    "detail": "N=14 solutions=365596 baseline=27358553 symmetry=13679277 ratio=0.50000"
+  }
+]

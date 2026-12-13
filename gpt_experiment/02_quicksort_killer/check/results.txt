@@ -1,0 +1,7 @@
+COMPILE: 0
+adaptive comparisons 100030000
+fixed permutation comparisons 100030000, sorted OK
+library qsort adversarial comparisons 267233 (implementation-dependent)
+wall=0.69 sec peak_RSS=768 KiB
+
+PASS execution

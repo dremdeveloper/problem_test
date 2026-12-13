@@ -1,5 +1,7 @@
 # 프로젝트 14 2 × 2 큐브의 최장 거리 구하기 (10장, 13장)
 
+**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](../gpt_experiment/14_2x2_cube/record.md) · [수정 기록](../gpt_experiment/14_2x2_cube/ai_experiment/summary_v2.md) · [검증 10개 그룹](../gpt_experiment/14_2x2_cube/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+
 판단: 유지하되 돌연변이 시험을 넣었습니다. 메모리 조건에서 대기열을 뺀다고 적었습니다. 상태 수 3,674,160이 맞아도 회전 정의가 틀릴 수 있다는 사실을 실험으로 확인해, 거리별 상태 수를 정답과 끝까지 대조하도록 했습니다. AI 활용 방식은 검증형입니다.
 
 ## 폴더 내용

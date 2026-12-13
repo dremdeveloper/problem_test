@@ -1,0 +1,1 @@
+N=17 solutions=95815104 visits=4276033037 threads_requested=4 seconds=18.597508

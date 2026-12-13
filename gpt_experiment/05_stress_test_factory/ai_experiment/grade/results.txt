@@ -1,0 +1,12 @@
+통과 (C와 Python 분리)
+shapes 3: 10036 10049 10042 9835 10038
+shapes 4: 3432 3659 3596 3595 3671 3566 3568 3519 3517 3555 3630 3541 3589 3562
+tree minimized nodes 3
+array minimized [42]
+
+shape 3 5 [9946, 9952, 9995, 10052, 10055]
+shape 4 14 [3484, 3512, 3537, 3542, 3547, 3549, 3554, 3562, 3578, 3596, 3602, 3641, 3645, 3651]
+10000 cross-checks each OK
+shrunk counterexample [(4, 4)]
+tree shrunk (10, (5, None, (12, None, None)), None)
+PASS execution

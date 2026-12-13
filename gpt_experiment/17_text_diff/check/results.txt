@@ -1,0 +1,6 @@
+COMPILE: 0
+lines 100000,100000 LCS 98000 deleted 2000 added 2000 replay OK
+1000 small LCS cross-checks OK
+wall=0.05 sec peak_RSS=24500 KiB
+
+PASS execution

@@ -1,0 +1,7 @@
+통과
+COMPILE: 0
+hash31: 32768 distinct blocks, seeds 0 and 987654 verified
+FNV-1a: 32768 strings, length 90, attempts 997002, hash 1450718844, elapsed 0.042805 s
+wall=0.04 sec peak_RSS=12800 KiB
+
+PASS execution

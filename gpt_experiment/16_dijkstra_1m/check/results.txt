@@ -1,0 +1,7 @@
+COMPILE: 0
+10000 array 4667 0.111238 heap 4667 0.00171928 path 207
+100000 array timeout 2.00183 heap 15710 0.0251091 path 709
+1000000 array timeout 2.01179 heap 46679 0.264991 path 2085
+wall=4.65 sec peak_RSS=84848 KiB
+
+PASS execution

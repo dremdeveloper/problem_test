@@ -1,5 +1,7 @@
 # 문제 08 퀵 정렬 비교 횟수의 정확한 공식 (09장)
 
+**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](../gpt_experiment/08_quicksort_exact_average/record.md) · [수정 기록](../gpt_experiment/08_quicksort_exact_average/ai_experiment/summary_v2.md) · [검증 10개 그룹](../gpt_experiment/08_quicksort_exact_average/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+
 AI 활용 방식: 예측형. 원고는 [appendix_final.md](../appendix_final.md)의 A.2 문제 08입니다.
 
 정답이 분수 여덟 개와 식 하나라서 별도의 확인 도구 대신 아래 값과 원고의 정답 확인으로 맞춰 봅니다.

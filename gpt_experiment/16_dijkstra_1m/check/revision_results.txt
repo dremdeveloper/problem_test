@@ -1,0 +1,14 @@
+seed=1 n=504 distance=1031 stale=146 certificate=OK path=48
+seed=2 n=550 distance=1082 stale=151 certificate=OK path=44
+seed=3 n=598 distance=1254 stale=179 certificate=OK path=46
+seed=4 n=648 distance=1046 stale=185 certificate=OK path=44
+seed=5 n=700 distance=1110 stale=194 certificate=OK path=42
+seed=6 n=754 distance=1168 stale=192 certificate=OK path=48
+seed=7 n=810 distance=1119 stale=239 certificate=OK path=48
+seed=8 n=868 distance=1191 stale=242 certificate=OK path=44
+seed=9 n=928 distance=1289 stale=283 certificate=OK path=42
+seed=10 n=990 distance=1288 stale=291 certificate=OK path=48
+n=10000 array=complete 0.086066 heap=4833 0.002246 settled=10000 stale=3209 certificate=OK path=213
+n=100000 array=timeout 2.000002 heap=15806 0.019570 settled=99999 stale=31524 certificate=OK path=671
+n=1000000 array=timeout 2.002536 heap=47268 0.282280 settled=999994 stale=318618 certificate=OK path=2075
+wall=4.57 RSS_KiB=64000

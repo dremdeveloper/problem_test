@@ -1,0 +1,20 @@
+N=5 sol=10 baseline=54 symmetry=32 ratio=0.59259
+N=6 sol=4 baseline=153 symmetry=77 ratio=0.50327
+N=7 sol=40 baseline=552 symmetry=316 ratio=0.57246
+N=8 sol=92 baseline=2057 symmetry=1029 ratio=0.50024
+N=9 sol=352 baseline=8394 symmetry=4704 ratio=0.56040
+N=10 sol=724 baseline=35539 symmetry=17770 ratio=0.50001
+N=11 sol=2680 baseline=166926 symmetry=91393 ratio=0.54751
+N=12 sol=14200 baseline=856189 symmetry=428095 ratio=0.50000
+N=13 sol=73712 baseline=4674890 symmetry=2531729 ratio=0.54156
+N=14 sol=365596 baseline=27358553 symmetry=13679277 ratio=0.50000
+timing N=14 rep=1 base=0.208416 sym1=0.102838 sym2=0.066002
+timing N=14 rep=2 base=0.195601 sym1=0.117730 sym2=0.105724
+timing N=14 rep=3 base=0.226472 sym1=0.102351 sym2=0.112161
+timing N=14 rep=4 base=0.238010 sym1=0.104946 sym2=0.105426
+timing N=14 rep=5 base=0.237377 sym1=0.115349 sym2=0.106640
+timing N=14 rep=6 base=0.240565 sym1=0.118919 sym2=0.102283
+timing N=14 rep=7 base=0.251677 sym1=0.129617 sym2=0.129623
+timing N=14 rep=8 base=0.237975 sym1=0.116058 sym2=0.102689
+timing N=14 rep=9 base=0.246998 sym1=0.132953 sym2=0.136325
+timing N=14 rep=10 base=0.244508 sym1=0.177272 sym2=0.115724

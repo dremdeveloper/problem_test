@@ -1,0 +1,62 @@
+[
+  {
+    "case": 1,
+    "name": "배열/힙/거리 레이블 증명",
+    "status": "PASS",
+    "detail": "grid=1x2 src=0 dst=0 distance=0 len=1 stale=0"
+  },
+  {
+    "case": 2,
+    "name": "배열/힙/거리 레이블 증명",
+    "status": "PASS",
+    "detail": "grid=2x3 src=1 dst=5 distance=69 len=3 stale=0"
+  },
+  {
+    "case": 3,
+    "name": "배열/힙/거리 레이블 증명",
+    "status": "PASS",
+    "detail": "grid=3x4 src=2 dst=11 distance=116 len=4 stale=0"
+  },
+  {
+    "case": 4,
+    "name": "배열/힙/거리 레이블 증명",
+    "status": "PASS",
+    "detail": "grid=4x5 src=3 dst=19 distance=106 len=5 stale=1"
+  },
+  {
+    "case": 5,
+    "name": "배열/힙/거리 레이블 증명",
+    "status": "PASS",
+    "detail": "grid=5x6 src=4 dst=29 distance=283 len=6 stale=6"
+  },
+  {
+    "case": 6,
+    "name": "배열/힙/거리 레이블 증명",
+    "status": "PASS",
+    "detail": "grid=6x7 src=5 dst=41 distance=180 len=9 stale=3"
+  },
+  {
+    "case": 7,
+    "name": "배열/힙/거리 레이블 증명",
+    "status": "PASS",
+    "detail": "grid=7x8 src=6 dst=55 distance=251 len=12 stale=12"
+  },
+  {
+    "case": 8,
+    "name": "배열/힙/거리 레이블 증명",
+    "status": "PASS",
+    "detail": "grid=8x9 src=7 dst=71 distance=236 len=9 stale=2"
+  },
+  {
+    "case": 9,
+    "name": "배열/힙/거리 레이블 증명",
+    "status": "PASS",
+    "detail": "grid=9x10 src=8 dst=89 distance=347 len=14 stale=18"
+  },
+  {
+    "case": 10,
+    "name": "배열/힙/거리 레이블 증명",
+    "status": "PASS",
+    "detail": "grid=10x11 src=9 dst=109 distance=382 len=11 stale=17"
+  }
+]

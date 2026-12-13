@@ -1,0 +1,62 @@
+[
+  {
+    "case": 1,
+    "name": "축소식/O(N)/제거 시뮬레이션",
+    "status": "PASS",
+    "detail": "K=1, 1000 cases + 5 direct"
+  },
+  {
+    "case": 2,
+    "name": "축소식/O(N)/제거 시뮬레이션",
+    "status": "PASS",
+    "detail": "K=2, 1000 cases + 5 direct"
+  },
+  {
+    "case": 3,
+    "name": "축소식/O(N)/제거 시뮬레이션",
+    "status": "PASS",
+    "detail": "K=3, 1000 cases + 5 direct"
+  },
+  {
+    "case": 4,
+    "name": "축소식/O(N)/제거 시뮬레이션",
+    "status": "PASS",
+    "detail": "K=4, 1000 cases + 5 direct"
+  },
+  {
+    "case": 5,
+    "name": "축소식/O(N)/제거 시뮬레이션",
+    "status": "PASS",
+    "detail": "K=5, 1000 cases + 5 direct"
+  },
+  {
+    "case": 6,
+    "name": "축소식/O(N)/제거 시뮬레이션",
+    "status": "PASS",
+    "detail": "K=6, 1000 cases + 5 direct"
+  },
+  {
+    "case": 7,
+    "name": "축소식/O(N)/제거 시뮬레이션",
+    "status": "PASS",
+    "detail": "K=7, 1000 cases + 5 direct"
+  },
+  {
+    "case": 8,
+    "name": "축소식/O(N)/제거 시뮬레이션",
+    "status": "PASS",
+    "detail": "K=8, 1000 cases + 5 direct"
+  },
+  {
+    "case": 9,
+    "name": "축소식/O(N)/제거 시뮬레이션",
+    "status": "PASS",
+    "detail": "K=9, 1000 cases + 5 direct"
+  },
+  {
+    "case": 10,
+    "name": "축소식/O(N)/제거 시뮬레이션",
+    "status": "PASS",
+    "detail": "K=10, 1000 cases + 5 direct"
+  }
+]

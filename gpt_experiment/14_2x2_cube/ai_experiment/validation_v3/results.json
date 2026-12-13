@@ -1,0 +1,62 @@
+[
+  {
+    "case": 1,
+    "name": "독립 3D 스티커 모델",
+    "status": "PASS",
+    "detail": "seed=0, 1000 face turns exact"
+  },
+  {
+    "case": 2,
+    "name": "독립 3D 스티커 모델",
+    "status": "PASS",
+    "detail": "seed=1, 1000 face turns exact"
+  },
+  {
+    "case": 3,
+    "name": "독립 3D 스티커 모델",
+    "status": "PASS",
+    "detail": "seed=2, 1000 face turns exact"
+  },
+  {
+    "case": 4,
+    "name": "독립 3D 스티커 모델",
+    "status": "PASS",
+    "detail": "seed=3, 1000 face turns exact"
+  },
+  {
+    "case": 5,
+    "name": "독립 3D 스티커 모델",
+    "status": "PASS",
+    "detail": "seed=4, 1000 face turns exact"
+  },
+  {
+    "case": 6,
+    "name": "독립 3D 스티커 모델",
+    "status": "PASS",
+    "detail": "seed=5, 1000 face turns exact"
+  },
+  {
+    "case": 7,
+    "name": "독립 3D 스티커 모델",
+    "status": "PASS",
+    "detail": "seed=6, 1000 face turns exact"
+  },
+  {
+    "case": 8,
+    "name": "독립 3D 스티커 모델",
+    "status": "PASS",
+    "detail": "seed=7, 1000 face turns exact"
+  },
+  {
+    "case": 9,
+    "name": "독립 3D 스티커 모델",
+    "status": "PASS",
+    "detail": "seed=8, 1000 face turns exact"
+  },
+  {
+    "case": 10,
+    "name": "독립 3D 스티커 모델",
+    "status": "PASS",
+    "detail": "seed=9, 1000 face turns exact"
+  }
+]

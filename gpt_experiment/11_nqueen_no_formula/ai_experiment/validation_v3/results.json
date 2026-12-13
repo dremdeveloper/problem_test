@@ -1,0 +1,62 @@
+[
+  {
+    "case": 1,
+    "name": "비트마스크/집합 백트래킹",
+    "status": "PASS",
+    "detail": "N=1, solutions=1"
+  },
+  {
+    "case": 2,
+    "name": "비트마스크/집합 백트래킹",
+    "status": "PASS",
+    "detail": "N=2, solutions=0"
+  },
+  {
+    "case": 3,
+    "name": "비트마스크/집합 백트래킹",
+    "status": "PASS",
+    "detail": "N=3, solutions=0"
+  },
+  {
+    "case": 4,
+    "name": "비트마스크/집합 백트래킹",
+    "status": "PASS",
+    "detail": "N=4, solutions=2"
+  },
+  {
+    "case": 5,
+    "name": "비트마스크/집합 백트래킹",
+    "status": "PASS",
+    "detail": "N=5, solutions=10"
+  },
+  {
+    "case": 6,
+    "name": "비트마스크/집합 백트래킹",
+    "status": "PASS",
+    "detail": "N=6, solutions=4"
+  },
+  {
+    "case": 7,
+    "name": "비트마스크/집합 백트래킹",
+    "status": "PASS",
+    "detail": "N=7, solutions=40"
+  },
+  {
+    "case": 8,
+    "name": "비트마스크/집합 백트래킹",
+    "status": "PASS",
+    "detail": "N=8, solutions=92"
+  },
+  {
+    "case": 9,
+    "name": "비트마스크/집합 백트래킹",
+    "status": "PASS",
+    "detail": "N=9, solutions=352"
+  },
+  {
+    "case": 10,
+    "name": "비트마스크/집합 백트래킹",
+    "status": "PASS",
+    "detail": "N=10, solutions=724"
+  }
+]

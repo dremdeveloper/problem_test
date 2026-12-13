@@ -1,5 +1,7 @@
 # 문제 05 스트레스 테스트 공장 만들기 (07장, 09장, 14장)
 
+**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](../gpt_experiment/05_stress_test_factory/record.md) · [수정 기록](../gpt_experiment/05_stress_test_factory/ai_experiment/summary_v2.md) · [검증 10개 그룹](../gpt_experiment/05_stress_test_factory/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+
 AI 활용 방식: 검증형. 원고는 [appendix_final.md](../appendix_final.md)의 A.1 문제 05입니다.
 
 원고 초안은 '07장의 이진 탐색 트리 검사 함수, 09장의 이진 탐색, 14장의 0/1 배낭 문제'를 검증하라고 했지만 세 가지 모두 본문에 없습니다. 최종 원고는 본문에 실제로 있는 09장 실전 문제 01(회의 일정 겹침 확인)과 14장 실전 문제 01(동전 개수 최소화)을 쓰고, 이진 탐색 트리는 07장에서 배운 성질을 검사하는 함수를 독자가 직접 짜도록 했습니다.
