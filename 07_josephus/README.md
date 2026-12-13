@@ -1,6 +1,14 @@
 # 문제 07 요세푸스 문제의 생존자 (04장)
 
-**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](gpt_experiment/record.md) · [수정 기록](gpt_experiment/ai_experiment/summary_v2.md) · [검증 10개 그룹](gpt_experiment/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+**유지**　작은 원의 제거 순서와 64비트 대형 입력을 함께 확인합니다.
+
+[문제](problem.md) · [최종 판단과 근거](record.md) · [전체 판단표](../COMPARISON.md)
+
+| 실험 | 확인한 내용 |
+|---|---|
+| [기존 Claude](ai_experiment/summary.md) | Claude의 10개 풀이 모두 K=3에서 작은 입력 403개와 대형 정답을 맞혔습니다. 기존 채점 파일은 K가 달라지는 경우도 포함합니다. |
+| [GPT](gpt_experiment/) | GPT는 한 바퀴에 여러 사람을 제외하고 원래 번호로 복원했습니다. V3는 K=1~10에서 점화식과 직접 제거를 대조했습니다. |
+| [추가 대조](gpt_experiment/check/cross_check.log) | GPT 내부의 0부터 세는 답을 1부터 세는 번호로 바꿔 ans07.txt 605행과 맞췄습니다. N=10¹⁸, K=3은 774,011,304,974,515,843번입니다. |
 
 AI 활용 방식: 검증형. 원고는 [appendix_final.md](../appendix_final.md)의 A.2 문제 07입니다.
 

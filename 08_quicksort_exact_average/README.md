@@ -1,6 +1,14 @@
 # 문제 08 퀵 정렬 비교 횟수의 정확한 공식 (09장)
 
-**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](gpt_experiment/record.md) · [수정 기록](gpt_experiment/ai_experiment/summary_v2.md) · [검증 10개 그룹](gpt_experiment/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+**예측형 유지**　분할 코드에서 비교 횟수를 세고 정확한 식과 근사를 구분합니다.
+
+[문제](problem.md) · [최종 판단과 근거](record.md) · [전체 판단표](../COMPARISON.md)
+
+| 실험 | 확인한 내용 |
+|---|---|
+| [기존 Claude](ai_experiment/summary.md) | Claude 답 10개 모두 분할 한 번에 N−1회로 세고 정확한 식 2(N+1)Hₙ−4N을 얻었습니다. |
+| [GPT](gpt_experiment/) | GPT는 피벗 순위별 점화식과 유리수 전수를 대조했습니다. V3의 N=9, 10은 점화식과 닫힌식만 비교했습니다. |
+| [추가 대조](gpt_experiment/check/cross_check.log) | N=1~8 전수 평균이 여덟 분수와 일치했습니다. N=8의 값은 2369/140입니다. |
 
 AI 활용 방식: 예측형. 원고는 [appendix_final.md](../appendix_final.md)의 A.2 문제 08입니다.
 

@@ -1,6 +1,14 @@
 # 문제 04 회의실 배정 기준의 반례 찾기 (15장)
 
-**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](gpt_experiment/record.md) · [수정 기록](gpt_experiment/ai_experiment/summary_v2.md) · [검증 10개 그룹](gpt_experiment/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+**조건 보강**　반열린 구간과 모든 동률 선택을 기준으로 반례를 판정합니다.
+
+[문제](problem.md) · [최종 판단과 근거](record.md) · [전체 판단표](../COMPARISON.md)
+
+| 실험 | 확인한 내용 |
+|---|---|
+| [기존 Claude](ai_experiment/summary.md) | Claude 답 10개가 모두 반열린 구간에서는 반례였습니다. 닫힌 구간으로 바꾸면 그중 한 답이 반례가 되지 않았습니다. |
+| [GPT](gpt_experiment/) | GPT 최초 풀이는 정답에 있는 중복 회의를 재검산했습니다. 개정 실험은 같은 구조에서 11개 구간을 서로 다르게 만들었습니다. 새 반례를 독립적으로 발견한 실험은 아닙니다. |
+| [추가 대조](gpt_experiment/check/cross_check.log) | 개정 예시 10종을 원본 check04에 넣었습니다. 모두 최적해는 4개이고 동률을 어떻게 풀어도 그리디는 3개였습니다. |
 
 AI 활용 방식: 검증형. 원고는 [appendix_final.md](../appendix_final.md)의 A.1 문제 04입니다.
 

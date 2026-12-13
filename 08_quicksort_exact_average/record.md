@@ -1,5 +1,41 @@
 # 문제 08 풀이 기록
 
+## 최종 판단 · 예측형 유지
+
+**분할 코드에서 비교 횟수를 세고 정확한 식과 근사를 구분합니다.**
+
+같은 퀵 정렬도 분할 구현과 비교 대상을 바꾸면 식이 달라집니다. 작은 N에서 근사식과 벌어지는 차이를 설명하게 하는 기존 예측 활동을 유지합니다.
+
+### 기존 검토와 Claude 실험
+
+Claude 답 10개 모두 분할 한 번에 N−1회로 세고 정확한 식 2(N+1)Hₙ−4N을 얻었습니다.
+
+[당시 질문](ai_experiment/prompt.md) · [채점 결과](ai_experiment/summary.md) · [기존 풀이](solution/)
+
+### GPT 실험
+
+GPT는 피벗 순위별 점화식과 유리수 전수를 대조했습니다. V3의 N=9, 10은 점화식과 닫힌식만 비교했습니다.
+
+[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/ai_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/ai_experiment/validation_v3/summary.md)
+
+### 추가 대조 결과
+
+N=1~8 전수 평균이 여덟 분수와 일치했습니다. N=8의 값은 2369/140입니다.
+
+[재검사 출력](gpt_experiment/check/cross_check.log) · [검사 코드](../gpt_experiment/check_against_repo.py)
+
+### 독자에게 요구할 것
+
+로무토 분할에서 키끼리 비교하는 줄을 표시하세요. 분할 비용으로 점화식을 세우고 N=1~8의 모든 순열에 대해 분수로 검산하세요.
+
+[문제 본문](problem.md) · [폴더 안내](README.md) · [전체 판단표](../COMPARISON.md)
+
+---
+
+## 기존 풀이와 수정 이력
+
+아래는 당시 조건에 따른 기록입니다. 이전 판정과 현재 채택한 기준이 다르면 위의 최종 판단을 따릅니다.
+
 ## 풀이 요약
 
 - 09장 partition( )은 구간 길이가 n이면 비교를 정확히 n - 1번 합니다. 피벗이 k번째로 작은 값일 확률이 모두 1/n이므로 C(n) = (n - 1) + (2/n)(C(0) + ... + C(n-1))이고, 이를 풀면 C(n) = 2(n + 1)H(n) - 4n입니다.

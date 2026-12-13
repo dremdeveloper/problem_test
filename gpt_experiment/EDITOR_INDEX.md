@@ -1,5 +1,7 @@
 # 편집자용 Claude/GPT 비교 안내
 
+> GPT 실험 당시의 검토 자료입니다. 기존 의견과 대조해 채택한 내용은 [문제별 최종 판단](../COMPARISON.md), 실제 조건은 [통합 원고](../appendix_final.md)에 있습니다.
+
 기준 저장소: `dremdeveloper/problem_test`, 기준 커밋 `8beb9f6c412bf8d2aae726bf9674d6faf59c11fe`.
 
 기존 문제 폴더의 AI 실험 및 최종 원고는 그대로 유지하고 GPT 실험은 각 문제의 `gpt_experiment/`에 둔다. Claude의 독립 반복 실험과 GPT의 단일 세션 검증은 직접 성공률 비교를 하면 안 된다. GPT 결과는 21개 폴더 전체에 대해 풀이, 검증 기록, 수정 제안을 포함하지만 독립 모델 반복 호출은 아직 없다. 원문에 정답이 포함되어 있었으므로 블라인드 평가가 아니다. GPT의 실측과 Claude의 실측은 환경도 다를 수 있다.
@@ -27,4 +29,4 @@
 
 ## v3 추가 실험 (후속)
 
-[검증 보고서](VALIDATION_REPORT_V3.md)와 [최종 17문제 편집 권고](FINAL_PROBLEM_RECOMMENDATIONS.md)를 우선 참조한다. 21개 폴더 각각 10개 검증 그룹, 총 210/210 통과. 동일 세션 검증이지 독립 AI 답변 성공률은 아니다. `verify_v3.py`로 재현 가능하며 `verification_v3.log`는 실제 실행 기록이다. v1·v2의 실패와 수정 이력은 그대로 남겼다.
+이 단계의 자료는 [검증 보고서](VALIDATION_REPORT_V3.md)와 [GPT 편집 권고](FINAL_PROBLEM_RECOMMENDATIONS.md)에 있습니다. 21개 폴더 각각 10개 검증 그룹, 총 210/210 통과. 동일 세션 검증이지 독립 AI 답변 성공률은 아니다. `verify_v3.py`로 재현 가능하며 `verification_v3.log`는 실제 실행 기록이다. v1·v2의 실패와 수정 이력은 그대로 남겼다.

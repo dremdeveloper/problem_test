@@ -1,6 +1,24 @@
 # GPT-6.2 부록 AI 문제 검증
 
-[문제별 Claude 비교표](../COMPARISON.md) · [V2 수정 내역](REVISION_REPORT.md) · [V3 검증 보고서](VALIDATION_REPORT_V3.md) · [편집 권고안](FINAL_PROBLEM_RECOMMENDATIONS.md)
+**개별 자료는 각 문제 폴더의 `gpt_experiment/`에 있습니다.** 여기에는 공통 프로그램과 전체 실험 기록을 모았습니다. 아래 최초 판정에는 이후 개정에서 보완된 실패·부분 통과도 남아 있습니다. 현재의 채택 여부는 [문제별 최종 판단](../COMPARISON.md)에서 확인하세요.
+
+## 재현 방법
+
+저장소 루트에서 Python 3.10 이상과 GCC(OpenMP 포함)를 사용합니다. Linux에서 확인했습니다. 17번 비교기 최대 RSS는 Linux에서만 측정하며 실행마다 조금씩 다를 수 있습니다. 다음 명령은 API 키나 네트워크를 사용하지 않습니다.
+
+```sh
+python3 gpt_experiment/verify_v3.py
+python3 gpt_experiment/verify_v3.py 11b_search_tree_estimate
+python3 gpt_experiment/check_against_repo.py
+python3 gpt_experiment/check_against_repo.py --full
+```
+
+- **V3 재실행**은 지정한 폴더 또는 21개 폴더의 검사 결과를 표준 출력으로 보냅니다. 최초 [실행 로그](verification_v3.log)와 [JSON](validation_v3.json)은 덮어쓰지 않습니다. 각 문제의 case 파일에 적힌 짧은 명령은 이 공통 폴더에서 실행합니다.
+- **추가 대조**는 최종 17문제의 핵심 값과 원본 시험 자료를 확인합니다. 기본 실행은 15번의 N=17과 17번의 10만 줄 검사를 생략합니다. [전체 실행 로그](cross_check.log)는 `--full`로 얻었습니다. 프로그램은 임시 폴더에서 빌드합니다.
+- **변환 범위**는 03의 반례 없음(−1→0), 07의 번호(0부터 세기 → 1부터 세기), 05의 노드 표현, 16의 도시 생성과 좌표 출력 등입니다. 04와 10은 저장된 예시를 원래 검사기에 넣습니다. 17은 원본 생성기로 만든 두 입력 쌍을 검사하며 비교기 프로세스의 최대 상주 메모리를 KiB로 기록합니다. 01은 자체 검사, 12b는 100의 배수의 성공 탐색 평균만 확인했습니다. 대조 결과는 개별 풀이가 모든 원고 조건을 만족한다는 뜻이 아닙니다.
+- `run_experiments.py`는 별도의 응답 수집 도구입니다. 이번 대조에 사용한 두 검증 프로그램과 구별하세요. 유료 호출은 수행하지 않았습니다.
+
+[문제별 판단과 비교표](../COMPARISON.md) · [V2 수정 내역](REVISION_REPORT.md) · [V3 검증 보고서](VALIDATION_REPORT_V3.md) · [당시 GPT 권고안](FINAL_PROBLEM_RECOMMENDATIONS.md)
 
 GPT V3의 210개 검증 그룹은 한 세션에서 작성한 코드로 실행한 검사입니다. 독립 응답 210회가 아니므로 Claude 응답 성공률과 직접 비교할 수 없습니다. 그룹 통과 여부와 원문 전체 조건 충족 여부는 구분해서 읽어 주세요.
 
@@ -36,4 +54,4 @@ GPT V3의 210개 검증 그룹은 한 세션에서 작성한 코드로 실행한
 
 ## v3 후속 검증
 
-[편집자용 v3 보고서](VALIDATION_REPORT_V3.md) · [최종 17문제 조건 권고](FINAL_PROBLEM_RECOMMENDATIONS.md) · [실행 로그](verification_v3.log). 210개 검증 그룹을 실행했다. 독립 GPT 응답 210회가 아니다.
+[편집자용 v3 보고서](VALIDATION_REPORT_V3.md) · [당시 17문제 조건 권고](FINAL_PROBLEM_RECOMMENDATIONS.md) · [실행 로그](verification_v3.log). 210개 검증 그룹을 실행했다. 독립 GPT 응답 210회가 아니다.

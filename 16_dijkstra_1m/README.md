@@ -1,6 +1,14 @@
 # 프로젝트 16 100만 교차로 길찾기 엔진 (08장, 10장, 11장)
 
-**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](gpt_experiment/record.md) · [수정 기록](gpt_experiment/ai_experiment/summary_v2.md) · [검증 10개 그룹](gpt_experiment/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+**표준 입력 유지**　같은 도시의 최단 경로를 채점하고 배열 방식의 시간 초과는 따로 기록합니다.
+
+[문제](problem.md) · [최종 판단과 근거](record.md) · [전체 판단표](../COMPARISON.md)
+
+| 실험 | 확인한 내용 |
+|---|---|
+| [기존 Claude](ai_experiment/summary.md) | Claude 답 10개가 낡은 힙 항목을 건너뛰었습니다. 난수를 쓰는 순서에 따라 도시가 달라져 기존 저장소가 표준 도시를 도입했습니다. |
+| [GPT](gpt_experiment/) | GPT 최초 C++ 구현의 거리는 46,679였습니다. 개정 C 코드가 시드 2026으로 생성한 도시의 거리는 47,268이었고 100만 정점의 배열 탐색은 2초 제한에서 중단됐습니다. |
+| [추가 대조](gpt_experiment/check/cross_check.log) | GPT의 힙 풀이에 원본 city16.h의 도로를 공급하고 경로를 행·열로 변환했습니다. check16이 최단 시간 47,006, 교차로 2,095개를 확인했습니다. 배열의 대형 실행을 완료한 결과는 아닙니다. |
 
 판단: 유지하되 표준 도시를 넣었습니다. 독자마다 도시가 달라 결과를 비교할 수 없었으므로, 같은 난수로 같은 도시를 만드는 gen16과 경로를 판정하는 check16을 두었습니다. AI 활용 방식은 검증형입니다.
 
@@ -10,7 +18,7 @@
 | :-- | :-- |
 | check/city16.h | 표준 도시(씨앗 99, 도로 시간 1~100) |
 | check/gen16.c | 표준 도시를 파일로 씁니다. 다른 언어로 만들 때 씁니다. |
-| check/check16.c | 확인 도구. 경로 파일이 도로를 따라 이어지고 시간이 최단인지 판정합니다. |
+| check/check16.c | 확인 도구. 경로 파일(한 줄에 0부터 세는 행과 열 두 정수)이 도로를 따라 이어지고 시간이 최단인지 판정합니다. |
 | solution/path_answer.c | 답안 예. 힙 다익스트라로 경로를 찾아 check16 형식으로 출력합니다. |
 | solution/dijkstra_compare.c | 배열 방식과 힙 방식, 낡은 항목 건너뛰기, A*와 추정값 배수를 비교합니다. |
 

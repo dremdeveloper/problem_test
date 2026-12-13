@@ -1,6 +1,14 @@
 # 프로젝트 13 8-퍼즐의 모든 배치 탐색하기 (10장, 13장)
 
-**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](gpt_experiment/record.md) · [수정 기록](gpt_experiment/ai_experiment/summary_v2.md) · [검증 10개 그룹](gpt_experiment/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+**유지**　거리별 개수와 대기열을 포함한 메모리 사용량을 모두 확인합니다.
+
+[문제](problem.md) · [최종 판단과 근거](record.md) · [전체 판단표](../COMPARISON.md)
+
+| 실험 | 확인한 내용 |
+|---|---|
+| [기존 Claude](ai_experiment/summary.md) | Claude의 10개 풀이가 모두 181,440개 상태, 최대 거리 31, 최원거리 2개와 거리별 표를 맞혔습니다. 원형 대기열과 거리 배열 순회가 모두 가능했습니다. |
+| [GPT](gpt_experiment/) | GPT는 순열 번호를 쓰고 거리 배열 362,880바이트를 층마다 훑었습니다. V3에서는 별도 BFS와 목표 배치의 숫자를 바꾼 사례를 비교했습니다. |
+| [추가 대조](gpt_experiment/check/cross_check.log) | GPT의 C 코드를 다시 실행해 ans13.txt의 거리 0~31에 해당하는 32행과 모두 일치함을 확인했습니다. |
 
 판단: 유지하되 메모리 조건을 명확히 했습니다. 원래 조건은 대기열을 포함하는지 적혀 있지 않았는데, 대기열을 9!칸 int 배열로 잡으면 그것만 1.4MB라서 조건을 지키지 못합니다. 대기열을 포함한다고 적고 원형 대기열로 지키는 방법을 정답에 넣었습니다. AI 활용 방식은 검증형입니다.
 

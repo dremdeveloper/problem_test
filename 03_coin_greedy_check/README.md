@@ -1,6 +1,14 @@
 # 문제 03 그리디가 틀리는 동전 체계 판별하기 (15장)
 
-**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](gpt_experiment/record.md) · [수정 기록](gpt_experiment/ai_experiment/summary_v2.md) · [검증 10개 그룹](gpt_experiment/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+**유지**　최소 반례와 반례가 없는 경우를 모두 검증합니다.
+
+[문제](problem.md) · [최종 판단과 근거](record.md) · [전체 판단표](../COMPARISON.md)
+
+| 실험 | 확인한 내용 |
+|---|---|
+| [기존 Claude](ai_experiment/summary.md) | Claude 답 10개 모두 피어슨의 후보 생성법을 썼습니다. 기존 검토는 7·5·1원 체계에서 처음 틀리는 금액을 10원으로 바로잡았습니다. |
+| [GPT](gpt_experiment/) | GPT도 10원을 얻었고 작은 체계 9,401개를 동적 계획법과 비교했습니다. 큰 시험 체계에서 최소 반례는 1,000,000,006원이었습니다. |
+| [추가 대조](gpt_experiment/check/cross_check.log) | GPT의 smallest가 반례 없음에 쓰는 −1을 제출 규격 0으로 변환하자 ans03.txt의 1,008행과 모두 일치했습니다. |
 
 AI 활용 방식: 검증형. 원고는 [appendix_final.md](../appendix_final.md)의 A.1 문제 03입니다.
 

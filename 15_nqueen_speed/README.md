@@ -1,8 +1,18 @@
 # 프로젝트 15 N-Queen 속도 경쟁 (12장)
 
-**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](gpt_experiment/record.md) · [수정 기록](gpt_experiment/ai_experiment/summary_v2.md) · [검증 10개 그룹](gpt_experiment/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+**판정 변경**　해의 개수와 탐색량으로 정확성과 최적화를 평가하고 가속 배수는 측정값으로 남깁니다.
 
-판단: 유지하되 합격 기준을 바꿨습니다. 원래 기준(기준 코드보다 10배)은 컴퓨터마다 달라 흔들렸습니다. 대칭으로 1.6배 이상, 스레드 2개로 다시 1.6배 이상으로 바꿨습니다. AI 활용 방식은 검증형입니다.
+[문제](problem.md) · [최종 판단과 근거](record.md) · [전체 판단표](../COMPARISON.md)
+
+| 실험 | 확인한 내용 |
+|---|---|
+| [기존 Claude](ai_experiment/summary.md) | Claude가 제시한 실행 코드 15개는 모두 N=17의 해를 맞혔습니다. 초안의 10배 목표는 환경 의존성이 커서 중간 원고는 대칭으로 1.6배, 스레드 2개로 다시 1.6배를 요구했습니다. |
+| [GPT](gpt_experiment/) | GPT 최초 결과 5.802배는 초안의 10배에는 미달했습니다. V2의 N=14 반복에서는 스레드 2개가 오히려 느린 회차도 있었습니다. V3는 N=5~14에서 스레드 수를 바꿔 해와 대칭 탐색량을 대조했습니다. |
+| [추가 대조](gpt_experiment/check/cross_check.log) | N=1~14와 N=17의 해가 ans15.txt와 일치했습니다. N=17은 해 95,815,104개, 대칭 적용 후 방문 4,276,033,037회입니다. 과거의 두 단계 가속 기준을 재측정한 수치는 아닙니다. |
+
+## 현재 판정 기준
+
+N=8~14에서 루트와 끝 상태를 포함한 실제 방문 수를 비교합니다. 대칭을 적용한 코드가 같은 비트마스크 기준 코드의 65% 이내로 방문하고 해의 수가 일치해야 합니다. N=17에서 해의 수를 확인하고, N=14에서 각 설정의 실행 시간 10회 중앙값과 범위를 보고합니다. 아래의 기존 측정표는 참고 자료입니다.
 
 ## 폴더 내용
 
@@ -11,7 +21,17 @@
 | check/ans15.txt | N = 1~18 해의 개수 |
 | solution/queens_speed.c | 기준(비트마스크), 대칭, 대칭 + 스레드를 N = 1~12에서 대조하고 N = 14부터 시간을 잽니다. '가운데 열도 2배' 실수를 넣었을 때도 보여 줍니다. |
 
-## 실행
+[방문 수 측정 코드](gpt_experiment/solution/queens_work_count.c)는 첫 행에서 생략한 대칭 가지의 해만 두 배로 셉니다. 실제로 방문한 상태는 한 번씩 셉니다. 아래 명령은 저장소 루트에서 실행합니다.
+
+```sh
+mkdir -p bin
+gcc -std=c99 -O2 -fopenmp 15_nqueen_speed/gpt_experiment/solution/queens_work_count.c -o bin/queens_work_count
+bin/queens_work_count
+```
+
+N=5~14의 방문 수와 N=14의 시간 10회를 출력합니다. N=17은 [별도 프로그램](gpt_experiment/check/n17_v3.c) 또는 전체 재검사로 확인할 수 있습니다.
+
+## 기존 시간 측정 코드 실행
 
 ```sh
 make

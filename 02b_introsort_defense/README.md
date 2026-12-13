@@ -1,6 +1,14 @@
 # 문제 02 최악의 입력에도 무너지지 않는 퀵 정렬 (09장)
 
-**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](gpt_experiment/record.md) · [수정 기록](gpt_experiment/ai_experiment/summary_v2.md) · [검증 10개 그룹](gpt_experiment/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+**채택**　지정 입력의 비교 횟수와 일반적인 최악 시간 보장을 따로 평가합니다.
+
+[문제](problem.md) · [최종 판단과 근거](record.md) · [전체 판단표](../COMPARISON.md)
+
+| 실험 | 확인한 내용 |
+|---|---|
+| [기존 Claude](ai_experiment/summary.md) | Claude 답 10개는 N=20,000의 일곱 입력에서 정렬과 비교 횟수 기준을 모두 충족했습니다. 원안과 달리 10회 모두 답을 받았습니다. |
+| [GPT](gpt_experiment/) | GPT는 깊이 제한에 닿으면 힙 정렬로 전환했습니다. V3는 비교자 방향, 중복 키, 빈 배열을 포함한 경계 조건과 원소 보존을 점검했습니다. |
+| [추가 대조](gpt_experiment/check/cross_check.log) | GPT의 introSort를 원본 harness02에 연결했습니다. 일곱 입력을 통과했고 최대 1,051,860회로 한도 1,143,017회 안에 들었습니다. |
 
 AI 활용 방식: 검증형. 원고는 [appendix_final.md](../appendix_final.md)의 A.1 문제 02입니다.
 

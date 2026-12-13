@@ -1,5 +1,41 @@
 # 문제 10 풀이 기록
 
+## 최종 판단 · 유지
+
+**높이 정의를 고정하고 모든 삽입 단계에서 회전 여부를 확인합니다.**
+
+정답 순서가 하나로 고정되지는 않습니다. 높이 6에 20개가 필요한 이유와 실제 삽입 중 회전이 없다는 사실을 따로 평가합니다.
+
+### 기존 검토와 Claude 실험
+
+Claude 답 10개가 같은 순서를 제시했고 원본 AVL 코드에서 높이 6, 회전 0회를 얻었습니다. 한 답은 거울상 순서도 제시했습니다.
+
+[당시 질문](ai_experiment/prompt.md) · [채점 결과](ai_experiment/summary.md) · [기존 풀이](solution/)
+
+### GPT 실험
+
+GPT는 최소 노드 트리를 만든 뒤 중위 순서로 키를 붙이고 층별로 삽입했습니다. V3는 높이 1~10에서 매 삽입 후 키 순서와 균형을 확인했습니다.
+
+[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/ai_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/ai_experiment/validation_v3/summary.md)
+
+### 추가 대조 결과
+
+GPT의 20개 키를 원본 check10에 넣어 중복 0개, 회전 0회, 높이 6을 확인했습니다.
+
+[재검사 출력](gpt_experiment/check/cross_check.log) · [검사 코드](../gpt_experiment/check_against_repo.py)
+
+### 독자에게 요구할 것
+
+빈 트리를 0, 리프를 1로 세고 책의 높이에 1을 더해 비교하세요. 최소 노드 수 점화식과 check10 결과를 함께 제시하세요.
+
+[문제 본문](problem.md) · [폴더 안내](README.md) · [전체 판단표](../COMPARISON.md)
+
+---
+
+## 기존 풀이와 수정 이력
+
+아래는 당시 조건에 따른 기록입니다. 이전 판정과 현재 채택한 기준이 다르면 위의 최종 판단을 따릅니다.
+
 ## 풀이 요약
 
 - 높이 h인 AVL 트리의 최소 노드 수는 루트 하나에 높이 h-1과 h-2인 최소 트리를 붙인 것이므로 m(h) = m(h-1) + m(h-2) + 1입니다. 양쪽에 1을 더하면 m(h) + 1이 피보나치 점화식을 따르므로 m(h) = F(h+2) - 1입니다.

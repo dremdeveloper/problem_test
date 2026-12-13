@@ -1,6 +1,14 @@
 # 문제 10 가장 키가 큰 AVL 트리 (07장)
 
-**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](gpt_experiment/record.md) · [수정 기록](gpt_experiment/ai_experiment/summary_v2.md) · [검증 10개 그룹](gpt_experiment/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+**유지**　높이 정의를 고정하고 모든 삽입 단계에서 회전 여부를 확인합니다.
+
+[문제](problem.md) · [최종 판단과 근거](record.md) · [전체 판단표](../COMPARISON.md)
+
+| 실험 | 확인한 내용 |
+|---|---|
+| [기존 Claude](ai_experiment/summary.md) | Claude 답 10개가 같은 순서를 제시했고 원본 AVL 코드에서 높이 6, 회전 0회를 얻었습니다. 한 답은 거울상 순서도 제시했습니다. |
+| [GPT](gpt_experiment/) | GPT는 최소 노드 트리를 만든 뒤 중위 순서로 키를 붙이고 층별로 삽입했습니다. V3는 높이 1~10에서 매 삽입 후 키 순서와 균형을 확인했습니다. |
+| [추가 대조](gpt_experiment/check/cross_check.log) | GPT의 20개 키를 원본 check10에 넣어 중복 0개, 회전 0회, 높이 6을 확인했습니다. |
 
 AI 활용 방식: 검증형. 원고는 [appendix_final.md](../appendix_final.md)의 A.2 문제 10입니다.
 

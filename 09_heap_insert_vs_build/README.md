@@ -1,6 +1,14 @@
 # 문제 09 힙은 하나씩 넣어도 빠를까? (08장)
 
-**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](gpt_experiment/record.md) · [수정 기록](gpt_experiment/ai_experiment/summary_v2.md) · [검증 10개 그룹](gpt_experiment/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+**예측형 유지**　같은 배열로 두 방법을 재고 평균과 최악을 구분합니다.
+
+[문제](problem.md) · [최종 판단과 근거](record.md) · [전체 판단표](../COMPARISON.md)
+
+| 실험 | 확인한 내용 |
+|---|---|
+| [기존 Claude](ai_experiment/summary.md) | Claude 답 10개 모두 무작위 삽입과 최악 입력을 구분했습니다. 기존 실측에서 무작위 100만 개의 원소당 비교는 삽입 2.281회, 상향식 1.881회였습니다. |
+| [GPT](gpt_experiment/) | GPT 최초 실측은 각각 2.282회와 1.881회였습니다. V3는 힙 성질과 원소 보존을 함께 검사했습니다. |
+| [추가 대조](gpt_experiment/check/cross_check.log) | 오름차순 1만·10만·100만에서 삽입 비교 합과 상향식 비교 합을 재확인했습니다. 100만 개에서 각각 17,951,445회와 1,999,974회입니다. |
 
 AI 활용 방식: 예측형. 원고는 [appendix_final.md](../appendix_final.md)의 A.2 문제 09입니다.
 
