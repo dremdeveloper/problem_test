@@ -10,27 +10,27 @@ GPT V3의 210개 검증 그룹은 한 세션에서 작성한 코드로 실행한
 
 | 폴더 | 문제 | 판정 |
 |---|---|---|
-| 01_hash_flooding | 해시 충돌 | 통과 |
-| 02_quicksort_killer | 퀵 정렬 비교 횟수 | 통과 |
-| 02b_introsort_defense | 인트로 정렬 | 통과 |
-| 03_coin_greedy_check | 동전 그리디 | 통과 |
-| 04_meeting_min_overlap | 회의실 반례 | 검증 통과 / 신규 발견 아님 |
-| 05_stress_test_factory | 스트레스 테스트 공장 | 통과 (C와 Python 분리) |
-| 06_stack_sortable | 스택 정렬 가능 순열 | 통과 |
-| 06b_stack_capacity | 스택 용량 | 통과 |
-| 07_josephus | 요세푸스 | 통과 |
-| 08_quicksort_exact_average | 정확한 평균 비교 | 통과 |
-| 09_heap_insert_vs_build | 힙 비교 | 통과 |
-| 10_tallest_avl | 가장 높은 AVL | 통과 |
-| 11_nqueen_no_formula | N-Queen 일반항 | 통과 |
-| 11b_search_tree_estimate | 탐색 트리 호출수 예측 | 부분 통과 (호출수 검증, 원본 for-loop 시간 미실측) |
-| 12_linear_probing | 선형 탐사 평균 | 통과 (문서 조건) |
-| 12b_probing_key_patterns | 키 분포에 따른 선형 탐사 | 부분 통과 (사전 예측 일부, 실패탐사 균등 버킷 계산) |
-| 13_8puzzle_all_states | 8-퍼즐 전 상태 | 통과 |
-| 14_2x2_cube | 2×2 큐브 | 통과 |
-| 15_nqueen_speed | N-Queen 속도 경쟁 | 실패 (속도 목표 미달) |
-| 16_dijkstra_1m | 100만 교차로 | 부분 통과 (C++/표준 힙, 배열 timeout) |
-| 17_text_diff | 텍스트 diff | 부분 통과 (C++ 및 제한된 대형 입력) |
+| [01_hash_flooding](../01_hash_flooding/gpt_experiment/) | 해시 충돌 | 통과 |
+| [02_quicksort_killer](../02_quicksort_killer/gpt_experiment/) | 퀵 정렬 비교 횟수 | 통과 |
+| [02b_introsort_defense](../02b_introsort_defense/gpt_experiment/) | 인트로 정렬 | 통과 |
+| [03_coin_greedy_check](../03_coin_greedy_check/gpt_experiment/) | 동전 그리디 | 통과 |
+| [04_meeting_min_overlap](../04_meeting_min_overlap/gpt_experiment/) | 회의실 반례 | 검증 통과 / 신규 발견 아님 |
+| [05_stress_test_factory](../05_stress_test_factory/gpt_experiment/) | 스트레스 테스트 공장 | 통과 (C와 Python 분리) |
+| [06_stack_sortable](../06_stack_sortable/gpt_experiment/) | 스택 정렬 가능 순열 | 통과 |
+| [06b_stack_capacity](../06b_stack_capacity/gpt_experiment/) | 스택 용량 | 통과 |
+| [07_josephus](../07_josephus/gpt_experiment/) | 요세푸스 | 통과 |
+| [08_quicksort_exact_average](../08_quicksort_exact_average/gpt_experiment/) | 정확한 평균 비교 | 통과 |
+| [09_heap_insert_vs_build](../09_heap_insert_vs_build/gpt_experiment/) | 힙 비교 | 통과 |
+| [10_tallest_avl](../10_tallest_avl/gpt_experiment/) | 가장 높은 AVL | 통과 |
+| [11_nqueen_no_formula](../11_nqueen_no_formula/gpt_experiment/) | N-Queen 일반항 | 통과 |
+| [11b_search_tree_estimate](../11b_search_tree_estimate/gpt_experiment/) | 탐색 트리 호출수 예측 | 부분 통과 (호출수 검증, 원본 for-loop 시간 미실측) |
+| [12_linear_probing](../12_linear_probing/gpt_experiment/) | 선형 탐사 평균 | 통과 (문서 조건) |
+| [12b_probing_key_patterns](../12b_probing_key_patterns/gpt_experiment/) | 키 분포에 따른 선형 탐사 | 부분 통과 (사전 예측 일부, 실패탐사 균등 버킷 계산) |
+| [13_8puzzle_all_states](../13_8puzzle_all_states/gpt_experiment/) | 8-퍼즐 전 상태 | 통과 |
+| [14_2x2_cube](../14_2x2_cube/gpt_experiment/) | 2×2 큐브 | 통과 |
+| [15_nqueen_speed](../15_nqueen_speed/gpt_experiment/) | N-Queen 속도 경쟁 | 실패 (속도 목표 미달) |
+| [16_dijkstra_1m](../16_dijkstra_1m/gpt_experiment/) | 100만 교차로 | 부분 통과 (C++/표준 힙, 배열 timeout) |
+| [17_text_diff](../17_text_diff/gpt_experiment/) | 텍스트 diff | 부분 통과 (C++ 및 제한된 대형 입력) |
 
 환경: Linux, gcc/g++ -O3, C99/C++17, Python, OpenMP 4 threads. CPU quota 4. 실측은 해당 환경에 종속.
 

@@ -1,6 +1,6 @@
 # 프로젝트 16 100만 교차로 길찾기 엔진 (08장, 10장, 11장)
 
-**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](../gpt_experiment/16_dijkstra_1m/record.md) · [수정 기록](../gpt_experiment/16_dijkstra_1m/ai_experiment/summary_v2.md) · [검증 10개 그룹](../gpt_experiment/16_dijkstra_1m/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](gpt_experiment/record.md) · [수정 기록](gpt_experiment/ai_experiment/summary_v2.md) · [검증 10개 그룹](gpt_experiment/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
 
 판단: 유지하되 표준 도시를 넣었습니다. 독자마다 도시가 달라 결과를 비교할 수 없었으므로, 같은 난수로 같은 도시를 만드는 gen16과 경로를 판정하는 check16을 두었습니다. AI 활용 방식은 검증형입니다.
 

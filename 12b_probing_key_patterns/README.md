@@ -1,6 +1,6 @@
 # 문제 12 선형 탐사 식이 맞는 조건 (13장)
 
-**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](../gpt_experiment/12b_probing_key_patterns/record.md) · [수정 기록](../gpt_experiment/12b_probing_key_patterns/ai_experiment/summary_v2.md) · [검증 10개 그룹](../gpt_experiment/12b_probing_key_patterns/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](gpt_experiment/record.md) · [수정 기록](gpt_experiment/ai_experiment/summary_v2.md) · [검증 10개 그룹](gpt_experiment/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
 
 판단: 재구성했습니다. 원래 문제는 측정값에서 선형 탐사 평균 탐사 횟수 식을 찾는 것이었는데, AI가 표만 보고 식을 바로 맞혔습니다(12_linear_probing 폴더의 실험 10번 모두). 그래서 식을 몸풀기로 돌리고, 식이 맞지 않는 키 모양 12칸을 먼저 짐작하게 했습니다(이 폴더의 첫 안, AI가 몇 % 안으로 맞힘). AI의 짐작을 측정으로 확인하고, AI가 내놓는 "최대공약수" 설명을 다시 실험으로 확인하는 단계를 넣었습니다. AI 활용 방식은 예측형입니다. 정답이 측정값이라 별도 확인 도구는 두지 않았습니다.
 

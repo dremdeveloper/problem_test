@@ -1,6 +1,6 @@
 # 프로젝트 17 텍스트 비교기 (13장, 14장)
 
-**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](../gpt_experiment/17_text_diff/record.md) · [수정 기록](../gpt_experiment/17_text_diff/ai_experiment/summary_v2.md) · [검증 10개 그룹](../gpt_experiment/17_text_diff/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](gpt_experiment/record.md) · [수정 기록](gpt_experiment/ai_experiment/summary_v2.md) · [검증 10개 그룹](gpt_experiment/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
 
 판단: 유지하되 14장 연결 문장을 고쳤습니다. 14장의 최장 공통 부분 수열 코드는 길이만 구하므로 "14장처럼 거꾸로 따라가 변경 내역을 만든다"는 문장을 뺐습니다. 해시값이 같은 줄을 한 번 더 비교하라는 문장을 넣었습니다. AI 활용 방식은 검증형입니다.
 

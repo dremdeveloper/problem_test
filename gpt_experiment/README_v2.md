@@ -3,9 +3,9 @@
 기존 v1 전체와 v2 수정안, 새 검증 코드/로그를 담은 파일 묶음이다.
 
 - `REVISION_REPORT.md`: 21개 전수 검토, 최종 17개 채택 권고, 수정 사유
-- `*/problem_v2.md`: 문제별 개정 조건 및 근거
-- `*/ai_experiment/prompt_patch.md`: 기존 GitHub 프롬프트에 덧붙일 변경 조건
-- `*/ai_experiment/summary_v2.md`: 검증 상태, 독립 호출 미수행 표시
+- `../*/gpt_experiment/problem_v2.md`: 문제별 개정 조건 및 근거
+- `../*/gpt_experiment/ai_experiment/prompt_patch.md`: 기존 GitHub 프롬프트에 덧붙일 변경 조건
+- `../*/gpt_experiment/ai_experiment/summary_v2.md`: 검증 상태, 독립 호출 미수행 표시
 - 04, 11b, 12b, 15, 16, 17의 `check/revision_results.txt`: 새 실제 실행 로그
 - `run_experiments.py`: 독립 API 호출 재현용 (미실행)
 - 기존 `problem.md`, `record.md`, `solution/`, `ai_experiment/answers/run01.md` 등은 보존

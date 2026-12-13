@@ -1,6 +1,6 @@
 # 프로젝트 15 N-Queen 속도 경쟁 (12장)
 
-**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](../gpt_experiment/15_nqueen_speed/record.md) · [수정 기록](../gpt_experiment/15_nqueen_speed/ai_experiment/summary_v2.md) · [검증 10개 그룹](../gpt_experiment/15_nqueen_speed/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](gpt_experiment/record.md) · [수정 기록](gpt_experiment/ai_experiment/summary_v2.md) · [검증 10개 그룹](gpt_experiment/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
 
 판단: 유지하되 합격 기준을 바꿨습니다. 원래 기준(기준 코드보다 10배)은 컴퓨터마다 달라 흔들렸습니다. 대칭으로 1.6배 이상, 스레드 2개로 다시 1.6배 이상으로 바꿨습니다. AI 활용 방식은 검증형입니다.
 

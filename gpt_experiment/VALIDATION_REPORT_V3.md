@@ -7,34 +7,34 @@
 - 21개 폴더 × 10개 검증 그룹 = **210/210 통과**. 1개 그룹에 여러 입력/시드/전수 검사가 포함되는 경우가 있다.
 - 이는 동일 GPT 세션에서 작성한 검증 및 대안 풀이 코드의 실행 기록이다. 독립 GPT 모델 응답 210회 또는 독립 풀이 210개가 아니다. Claude의 모델 응답 성공률과 비교하지 않는다.
 - v1의 전체 규모 풀이와 v2의 수정 결과를 보존한다. v3에서는 일부 소형 입력, 수학적 동치, 구현 교차 비교를 추가했다. 210개 그룹 통과가 모든 원래 조건 통과를 뜻하지 않는다. 특히 01은 해시 함수 단위 검증, 02 원형은 소형 정렬 검증이며 전체 규모 결과는 v1 기록을 참조한다.
-- 실행 기록은 `verification_v3.log`, 기계 판독용 데이터는 `validation_v3.json`, 재현 코드는 `verify_v3.py`에 있다. 각 문제의 `ai_experiment/validation_v3/` 아래에 case01~case10과 요약을 기록했다.
-- 추가 검증: `15_nqueen_speed/check/n17_v3.c`를 gcc -std=c99 -O3 -fopenmp로 실행한 N=17 실측은 95,815,104개, 탐색 상태 4,276,033,037개, 스레드 요청 4개, 18.597508초. 실행 시간은 환경에 종속되므로 v1 시간과 직접 성능 비교하지 않는다.
+- 실행 기록은 `verification_v3.log`, 기계 판독용 데이터는 `validation_v3.json`, 재현 코드는 `verify_v3.py`에 있다. 각 문제의 `gpt_experiment/ai_experiment/validation_v3/` 아래에 case01~case10과 요약을 기록했다.
+- 추가 검증: [n17_v3.c](../15_nqueen_speed/gpt_experiment/check/n17_v3.c)를 gcc -std=c99 -O3 -fopenmp로 실행한 N=17 실측은 95,815,104개, 탐색 상태 4,276,033,037개, 스레드 요청 4개, 18.597508초. 실행 시간은 환경에 종속되므로 v1 시간과 직접 성능 비교하지 않는다.
 
 ## 문제별 실행 결과
 
 | 번호 | v3 검증 그룹 | 판정 | 근거 |
 |---|---|---:|---|
-| 01_hash_flooding | 해시 독립 계산·초깃값 검증 | 10/10 | [기록](01_hash_flooding/ai_experiment/validation_v3/summary.md) |
-| 02_quicksort_killer | 소형 정렬·중복 키 qsort 대조 | 10/10 | [기록](02_quicksort_killer/ai_experiment/validation_v3/summary.md) |
-| 02b_introsort_defense | 비교자·다중집합·경계 | 10/10 | [기록](02b_introsort_defense/ai_experiment/validation_v3/summary.md) |
-| 03_coin_greedy_check | C/Python Pearson/DP 대조 | 10/10 | [기록](03_coin_greedy_check/ai_experiment/validation_v3/summary.md) |
-| 04_meeting_min_overlap | 동률 전수·순서 및 시각 변환 | 10/10 | [기록](04_meeting_min_overlap/ai_experiment/validation_v3/summary.md) |
-| 05_stress_test_factory | 균등 표본·1-minimal 축소 | 10/10 | [기록](05_stress_test_factory/ai_experiment/validation_v3/summary.md) |
-| 06_stack_sortable | 경로 DP·카탈란·순열 전수 | 10/10 | [기록](06_stack_sortable/ai_experiment/validation_v3/summary.md) |
-| 06b_stack_capacity | 경로 DP·카탈란·순열 전수 | 10/10 | [기록](06b_stack_capacity/ai_experiment/validation_v3/summary.md) |
-| 07_josephus | 축소식/O(N)/제거 시뮬레이션 | 10/10 | [기록](07_josephus/ai_experiment/validation_v3/summary.md) |
-| 08_quicksort_exact_average | 정확한 평균·점화식·전수 | 10/10 | [기록](08_quicksort_exact_average/ai_experiment/validation_v3/summary.md) |
-| 09_heap_insert_vs_build | 동일 입력·힙 성질·다중집합 | 10/10 | [기록](09_heap_insert_vs_build/ai_experiment/validation_v3/summary.md) |
-| 10_tallest_avl | 최소 AVL·매 삽입 균형 | 10/10 | [기록](10_tallest_avl/ai_experiment/validation_v3/summary.md) |
-| 11_nqueen_no_formula | 비트마스크/집합 백트래킹 | 10/10 | [기록](11_nqueen_no_formula/ai_experiment/validation_v3/summary.md) |
-| 11b_search_tree_estimate | 전방 DP/메모이제이션 | 10/10 | [기록](11b_search_tree_estimate/ai_experiment/validation_v3/summary.md) |
-| 12_linear_probing | 적재율 4종·독립 시드 | 10/10 | [기록](12_linear_probing/ai_experiment/validation_v3/summary.md) |
-| 12b_probing_key_patterns | 군집 스캔/직접 탐사 대조 | 10/10 | [기록](12b_probing_key_patterns/ai_experiment/validation_v3/summary.md) |
-| 13_8puzzle_all_states | 독립 BFS 전체 히스토그램·목표 재라벨 | 10/10 | [기록](13_8puzzle_all_states/ai_experiment/validation_v3/summary.md) |
-| 14_2x2_cube | 독립 3D 스티커 모델 | 10/10 | [기록](14_2x2_cube/ai_experiment/validation_v3/summary.md) |
-| 15_nqueen_speed | 대칭·스레드 1/2/4 일치 | 10/10 | [기록](15_nqueen_speed/ai_experiment/validation_v3/summary.md) |
-| 16_dijkstra_1m | 배열/힙/거리 레이블 증명 | 10/10 | [기록](16_dijkstra_1m/ai_experiment/validation_v3/summary.md) |
-| 17_text_diff | 양방향 복원·독립 LCS DP | 10/10 | [기록](17_text_diff/ai_experiment/validation_v3/summary.md) |
+| 01_hash_flooding | 해시 독립 계산·초깃값 검증 | 10/10 | [기록](../01_hash_flooding/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 02_quicksort_killer | 소형 정렬·중복 키 qsort 대조 | 10/10 | [기록](../02_quicksort_killer/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 02b_introsort_defense | 비교자·다중집합·경계 | 10/10 | [기록](../02b_introsort_defense/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 03_coin_greedy_check | C/Python Pearson/DP 대조 | 10/10 | [기록](../03_coin_greedy_check/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 04_meeting_min_overlap | 동률 전수·순서 및 시각 변환 | 10/10 | [기록](../04_meeting_min_overlap/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 05_stress_test_factory | 균등 표본·1-minimal 축소 | 10/10 | [기록](../05_stress_test_factory/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 06_stack_sortable | 경로 DP·카탈란·순열 전수 | 10/10 | [기록](../06_stack_sortable/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 06b_stack_capacity | 경로 DP·카탈란·순열 전수 | 10/10 | [기록](../06b_stack_capacity/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 07_josephus | 축소식/O(N)/제거 시뮬레이션 | 10/10 | [기록](../07_josephus/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 08_quicksort_exact_average | 정확한 평균·점화식·전수 | 10/10 | [기록](../08_quicksort_exact_average/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 09_heap_insert_vs_build | 동일 입력·힙 성질·다중집합 | 10/10 | [기록](../09_heap_insert_vs_build/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 10_tallest_avl | 최소 AVL·매 삽입 균형 | 10/10 | [기록](../10_tallest_avl/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 11_nqueen_no_formula | 비트마스크/집합 백트래킹 | 10/10 | [기록](../11_nqueen_no_formula/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 11b_search_tree_estimate | 전방 DP/메모이제이션 | 10/10 | [기록](../11b_search_tree_estimate/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 12_linear_probing | 적재율 4종·독립 시드 | 10/10 | [기록](../12_linear_probing/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 12b_probing_key_patterns | 군집 스캔/직접 탐사 대조 | 10/10 | [기록](../12b_probing_key_patterns/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 13_8puzzle_all_states | 독립 BFS 전체 히스토그램·목표 재라벨 | 10/10 | [기록](../13_8puzzle_all_states/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 14_2x2_cube | 독립 3D 스티커 모델 | 10/10 | [기록](../14_2x2_cube/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 15_nqueen_speed | 대칭·스레드 1/2/4 일치 | 10/10 | [기록](../15_nqueen_speed/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 16_dijkstra_1m | 배열/힙/거리 레이블 증명 | 10/10 | [기록](../16_dijkstra_1m/gpt_experiment/ai_experiment/validation_v3/summary.md) |
+| 17_text_diff | 양방향 복원·독립 LCS DP | 10/10 | [기록](../17_text_diff/gpt_experiment/ai_experiment/validation_v3/summary.md) |
 
 ## 수정의 실측 근거
 
@@ -63,4 +63,4 @@ N=5~14에서 1/2/4 스레드 모두 해와 방문 수가 동일했다. N>=8에�
 - 원고 `appendix_final.md`를 통째로 다시 작성한 것이 아니다. 17개 채택 및 상세 개정 조건은 `REVISION_REPORT.md`, 문제별 `problem_v2.md`, `FINAL_PROBLEM_RECOMMENDATIONS.md` 참조.
 - C 이외의 언어로 검증 도구를 작성한 경우가 있고, 학생용 C 구현은 기존 코드 및 추가 자료를 참조한다. 모든 대안 풀이가 독립 C 솔루션인 것은 아니다.
 - 02 원형, 06b, 11 원형, 12 원형은 비교/확장용이다. 17개 채택 안은 02b, 11b, 12b를 활용한다.
-- 기존 Claude의 답안과 최종 원고는 보존한다. 공개 GitHub에 아직 push하지 않았다(연결 권한 pull=true, push=false).
+- 이 보고서는 GPT 실험 당시의 기록이다. 두 실험을 검토한 결론은 [문제별 종합 판단](../COMPARISON.md)에 있다.

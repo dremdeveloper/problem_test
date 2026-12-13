@@ -2,19 +2,19 @@
 """10 test groups per problem; not independent GPT responses."""
 import collections as C, functools as F, itertools as I, math, pathlib as P, random, re, subprocess as S, tempfile, json, traceback, statistics
 from fractions import Fraction
-ROOT=P.Path(__file__).resolve().parent
+ROOT=P.Path(__file__).resolve().parent.parent
 TMP=tempfile.TemporaryDirectory(); W=P.Path(TMP.name)
 results={}
 def note(name,detail):
     rows=results[p.name];rows.append({'case':len(rows)+1,'name':name,'status':'PASS','detail':str(detail)});print(p.name,len(rows),name,detail,flush=True)
 def build(name,code=None,flags=()):
-    src=p/'solution'/name;exe=W/(p.name+src.stem)
+    src=p/'gpt_experiment/solution'/name;exe=W/(p.name+src.stem)
     if code:
         w=W/(exe.name+'.c');w.write_text('#define main original_main\n#include '+json.dumps(str(src))+'\n#undef main\n'+code);src=w
     S.run(['gcc','-std=c99','-O2',str(src),'-o',str(exe),'-lm',*flags],check=True);return exe
 def run(exe,*args,inp=None):return S.check_output([str(exe),*map(str,args)],input=inp,text=True,cwd=W,stderr=S.STDOUT,timeout=120)
 def ns(name,marker):
-    d={};exec((p/'solution'/name).read_text().split(marker)[0],d);return d
+    d={};exec((p/'gpt_experiment/solution'/name).read_text().split(marker)[0],d);return d
 def cat(n):return math.comb(2*n,n)//(n+1)
 def stack(a):
     s=[];want=1;h=0
@@ -127,7 +127,7 @@ int main(void){int n;while(scanf("%d",&n)==1){int64_t c[50];for(int i=0;i<n;i++)
                     for j in range(last+1,min(k,t-x)+1):d[j][x+j]+=v
             assert(c,s)==tuple(map(int,l.split()));note('전방 DP/메모이제이션',f'N={k}, target={t}, calls={c}, solutions={s}')
     elif n=='12':
-        src=W/'probe_seed.c';src.write_text((p/'solution/probe_count.c').read_text().replace('int main(void){','int main(int argc,char**argv){seed=argc>1?strtoul(argv[1],0,10):42;').replace('if(k<2)assert(fabs((double)s/n-f)<.05);',''));e=W/'probe_seed';S.run(['gcc','-O2',src,'-o',e,'-lm'],check=True);v=[]
+        src=W/'probe_seed.c';src.write_text((p/'gpt_experiment/solution/probe_count.c').read_text().replace('int main(void){','int main(int argc,char**argv){seed=argc>1?strtoul(argv[1],0,10):42;').replace('if(k<2)assert(fabs((double)s/n-f)<.05);',''));e=W/'probe_seed';S.run(['gcc','-O2',src,'-o',e,'-lm'],check=True);v=[]
         for seed in range(1,11):
             lines=run(e,seed).splitlines();a=[float(l.split()[2]) for l in lines];v.append(a);assert len(a)==4 and all(x>=1 for x in a);note('적재율 4종·독립 시드',f'seed={seed}: '+' | '.join(lines))
         avg=list(map(statistics.mean,zip(*v)));assert abs(avg[0]-1.5)<.05 and abs(avg[1]-(1+1/.3)/2)<.05
@@ -152,7 +152,7 @@ int main(void){int n;while(scanf("%d",&n)==1){int64_t c[50];for(int i=0;i<n;i++)
                 b=list(a);b[z],b[j]=b[j],b[z];b=tuple(b)
                 if b not in d:d[b]=d[a]+1;q.append(b)
         expected=C.Counter(d.values());assert len(d)==181440 and max(expected)==31
-        src=W/'puzzle.c';src.write_text('#include <stdlib.h>\n'+(p/'solution/rank_bfs.c').read_text().replace('int main(void){','int main(int argc,char**argv){').replace('st=rank(goal),t=1','st=0,t=1').replace('for(int i=0;i<S;i++){unrank(i,a);','if(argc==10)for(int i=0;i<9;i++)goal[i]=atoi(argv[i+1]);st=rank(goal);for(int i=0;i<S;i++){unrank(i,a);'));e=W/'puzzle';S.run(['gcc','-O2',src,'-o',e],check=True)
+        src=W/'puzzle.c';src.write_text('#include <stdlib.h>\n'+(p/'gpt_experiment/solution/rank_bfs.c').read_text().replace('int main(void){','int main(int argc,char**argv){').replace('st=rank(goal),t=1','st=0,t=1').replace('for(int i=0;i<S;i++){unrank(i,a);','if(argc==10)for(int i=0;i<9;i++)goal[i]=atoi(argv[i+1]);st=rank(goal);for(int i=0;i<S;i++){unrank(i,a);'));e=W/'puzzle';S.run(['gcc','-O2',src,'-o',e],check=True)
         for seed in range(10):
             a=list(range(1,9));random.Random(seed).shuffle(a);a.append(0);out=run(e,*a);hist={int(l.split()[0]):int(l.split()[1]) for l in out.splitlines()[1:33]};assert hist==expected;note('독립 BFS 전체 히스토그램·목표 재라벨',f'goal={a}, states={sum(hist.values())}, max={max(hist)}, bytes=362880')
     elif n=='14':
@@ -165,7 +165,7 @@ int main(void){int n;while(scanf("%d",&n)==1){int64_t c[50];for(int i=0;i<n;i++)
             for j,f in enumerate(faces):
                 move=pos[j][axes[k]]==1;i=pos.index(rot(pos[j],k)) if move else j;pm[i]=j;v=rot(vec[f[0]],k) if move else vec[f[0]];om[i]=[vec[x] for x in faces[i]].index(v)
             cp.append(pm);co.append(om)
-        src=(p/'solution/cube_bfs.c').read_text();m=re.search(r'cp\[3\]\[8\]=\{(.*?)\},co\[3\]\[8\]=\{(.*?)\};',src);assert sum(cp,[])==list(map(int,re.findall(r'\d+',m[1]))),(cp,m[1]);assert sum(co,[])==list(map(int,re.findall(r'\d+',m[2]))),(co,m[2])
+        src=(p/'gpt_experiment/solution/cube_bfs.c').read_text();m=re.search(r'cp\[3\]\[8\]=\{(.*?)\},co\[3\]\[8\]=\{(.*?)\};',src);assert sum(cp,[])==list(map(int,re.findall(r'\d+',m[1]))),(cp,m[1]);assert sum(co,[])==list(map(int,re.findall(r'\d+',m[2]))),(co,m[2])
         for seed in range(10):
             rng=random.Random(seed);perm=list(range(8));ori=[0]*8;stickers={(pos[j],vec[x]):x for j,f in enumerate(faces) for x in f}
             for k in [rng.randrange(3) for _ in range(1000)]:
@@ -173,7 +173,7 @@ int main(void){int n;while(scanf("%d",&n)==1){int64_t c[50];for(int i=0;i<n;i++)
                 for j,f in enumerate(faces):
                     colors=[stickers[(pos[j],vec[x])] for x in f];assert set(colors)==set(faces[perm[j]]) and colors[ori[j]]==faces[perm[j]][0]
             note('독립 3D 스티커 모델',f'seed={seed}, 1000 face turns exact')
-        out=run(build('cube_bfs.c'));(p/'check/v3_histogram.txt').write_text(out)
+        out=run(build('cube_bfs.c'));(W/'v3_histogram.txt').write_text(out)
     elif n=='15':
         e=build('queens_work_count.c',r'''int main(void){for(int n=5;n<=14;n++){Count a=visit((1u<<n)-1,0,0,0),b=symmetry(n,1),c=symmetry(n,2),d=symmetry(n,4);assert(a.sol==b.sol&&b.sol==c.sol&&c.sol==d.sol&&b.visits==c.visits&&c.visits==d.visits);if(n>=8)assert(b.visits*100<=a.visits*65);printf("N=%d solutions=%"PRIu64" baseline=%"PRIu64" symmetry=%"PRIu64" ratio=%.5f\n",n,a.sol,a.visits,b.visits,(double)b.visits/a.visits);}}''',('-fopenmp',))
         for l in run(e).splitlines():note('대칭·스레드 1/2/4 일치',l)
@@ -186,16 +186,25 @@ int main(void){int n;while(scanf("%d",&n)==1){int64_t c[50];for(int i=0;i<n;i++)
             r=random.Random(seed);cases.append(([r.choice('abc') for _ in range(100)],[r.choice('abc') for _ in range(110)]))
         for a,b in cases:
             x=W/'old.txt';y=W/'new.txt';x.write_text(''.join(l+'\n' for l in a));y.write_text(''.join(l+'\n' for l in b));z=S.run([e,x,y],check=True,capture_output=True,text=True);rows=z.stdout.splitlines();assert [l[1:] for l in rows if l[0] in ' -']==a and [l[1:] for l in rows if l[0] in ' +']==b and sum(l[0]==' ' for l in rows)==lcs(a,b);note('양방향 복원·독립 LCS DP',f'old={len(a)}, new={len(b)}, {z.stderr.strip()}')
-if __name__=='__main__':
+if __name__ == '__main__':
     import sys
-    for p in sorted(ROOT.iterdir()):
-        if not p.is_dir() or not re.match(r'^\d\d',p.name) or (len(sys.argv)>1 and p.name not in sys.argv[1:]):continue
-        results[p.name]=[]
-        try:test();assert len(results[p.name])==10
+    if not __debug__:
+        sys.exit("Assertions required. Run without -O.")
+    folders = {p.name: p for p in ROOT.glob('[0-9][0-9]*/') if (p/'gpt_experiment/solution').is_dir()}
+    names = set(sys.argv[1:]) or set(folders)
+    if not names or names - folders.keys():
+        sys.exit(f"Check folder names: {sorted(names - folders.keys())}")
+    # Replays go to stdout. Never replace the archived run.
+    for name in sorted(names):
+        p = folders[name]
+        results[name] = []
+        try:
+            test()
+            assert len(results[name]) == 10
         except Exception as e:
-            traceback.print_exc();results[p.name].append(dict(case=len(results[p.name])+1,name='verification interrupted',status='FAIL',detail=repr(e)))
-        folder=p/'ai_experiment/validation_v3';folder.mkdir(exist_ok=True)
-        (folder/'results.json').write_text(json.dumps(results[p.name],ensure_ascii=False,indent=2)+'\n')
-        for x in results[p.name]:
-            (folder/f'case{x["case"]:02}.md').write_text(f'# 검증 {x["case"]:02}: {x["name"]}\n\n- 판정: {x["status"]}\n- 실제 실행 기록: {x["detail"]}\n\n같은 GPT 세션에서 작성한 검증 코드의 실행 결과입니다. 독립 모델 응답이 아닙니다. 재현: `python3 verify_v3.py`.\n')
-    print('TOTAL',sum(len(v) for v in results.values()),'PASS',sum(x['status']=='PASS' for v in results.values() for x in v),flush=True)
+            traceback.print_exc()
+            results[name].append(dict(case=len(results[name])+1, name='verification interrupted', status='FAIL', detail=repr(e)))
+    total = sum(len(v) for v in results.values())
+    passed = sum(x['status']=='PASS' for v in results.values() for x in v)
+    print('TOTAL', total, 'PASS', passed, flush=True)
+    sys.exit(int(total != passed))

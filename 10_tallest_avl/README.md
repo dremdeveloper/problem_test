@@ -1,6 +1,6 @@
 # 문제 10 가장 키가 큰 AVL 트리 (07장)
 
-**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](../gpt_experiment/10_tallest_avl/record.md) · [수정 기록](../gpt_experiment/10_tallest_avl/ai_experiment/summary_v2.md) · [검증 10개 그룹](../gpt_experiment/10_tallest_avl/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](gpt_experiment/record.md) · [수정 기록](gpt_experiment/ai_experiment/summary_v2.md) · [검증 10개 그룹](gpt_experiment/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
 
 AI 활용 방식: 검증형. 원고는 [appendix_final.md](../appendix_final.md)의 A.2 문제 10입니다.
 

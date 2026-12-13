@@ -1,6 +1,6 @@
 # 문제 09 힙은 하나씩 넣어도 빠를까? (08장)
 
-**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](../gpt_experiment/09_heap_insert_vs_build/record.md) · [수정 기록](../gpt_experiment/09_heap_insert_vs_build/ai_experiment/summary_v2.md) · [검증 10개 그룹](../gpt_experiment/09_heap_insert_vs_build/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
+**실험 비교**　[Claude 응답 분석](ai_experiment/summary.md) · [GPT 풀이](gpt_experiment/record.md) · [수정 기록](gpt_experiment/ai_experiment/summary_v2.md) · [검증 10개 그룹](gpt_experiment/ai_experiment/validation_v3/summary.md) · [전체 비교표](../COMPARISON.md)
 
 AI 활용 방식: 예측형. 원고는 [appendix_final.md](../appendix_final.md)의 A.2 문제 09입니다.
 

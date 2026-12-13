@@ -2,14 +2,14 @@
 
 기준 저장소: `dremdeveloper/problem_test`, 기준 커밋 `8beb9f6c412bf8d2aae726bf9674d6faf59c11fe`.
 
-기존 문제 폴더의 AI 실험 및 최종 원고는 그대로 유지하고 GPT 실험은 별도 `gpt_experiment/`에 둔다. Claude의 독립 반복 실험과 GPT의 단일 세션 검증은 직접 성공률 비교를 하면 안 된다. GPT 결과는 21개 폴더 전체에 대해 풀이, 검증 기록, 수정 제안을 포함하지만 독립 모델 반복 호출은 아직 없다. 원문에 정답이 포함되어 있었으므로 블라인드 평가가 아니다. GPT의 실측과 Claude의 실측은 환경도 다를 수 있다.
+기존 문제 폴더의 AI 실험 및 최종 원고는 그대로 유지하고 GPT 실험은 각 문제의 `gpt_experiment/`에 둔다. Claude의 독립 반복 실험과 GPT의 단일 세션 검증은 직접 성공률 비교를 하면 안 된다. GPT 결과는 21개 폴더 전체에 대해 풀이, 검증 기록, 수정 제안을 포함하지만 독립 모델 반복 호출은 아직 없다. 원문에 정답이 포함되어 있었으므로 블라인드 평가가 아니다. GPT의 실측과 Claude의 실측은 환경도 다를 수 있다.
 
 | 확인할 내용 | 기존 저장소 | GPT 추가 디렉터리 |
 |---|---|---|
 | 전체 문제 판정 | `criteria_and_verdicts.md` | `gpt_experiment/criteria_and_verdicts.md` (v1), `gpt_experiment/REVISION_REPORT.md` (v2) |
-| 문제별 원문 | `<문제>/problem.md` | `gpt_experiment/<문제>/problem.md`, `problem_v2.md` |
-| 응답 | `<문제>/ai_experiment/answers/` | `gpt_experiment/<문제>/ai_experiment/answers/run01.md` |
-| 검증 코드 | `<문제>/check/`, `solution/` | `gpt_experiment/<문제>/check/`, `solution/` |
+| 문제별 원문 | `<문제>/problem.md` | `<문제>/gpt_experiment/problem.md`, `problem_v2.md` |
+| 응답 | `<문제>/ai_experiment/answers/` | `<문제>/gpt_experiment/ai_experiment/answers/run01.md` |
+| 검증 코드 | `<문제>/check/`, `solution/` | `<문제>/gpt_experiment/check/`, `solution/` |
 | 수정 근거 | `changes_for_editor.md` | `gpt_experiment/REVISION_REPORT.md` |
 | 독립 반복 실험 | 기존 저장된 응답 | `gpt_experiment/run_experiments.py` (미실행; 수집 전용, 별도 채점 필요) |
 
