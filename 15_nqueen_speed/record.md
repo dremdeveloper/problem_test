@@ -16,7 +16,7 @@ Claude가 제시한 실행 코드 15개는 모두 N=17의 해를 맞혔습니다
 
 GPT 최초 결과 5.802배는 초안의 10배에는 미달했습니다. V2의 N=14 반복에서는 스레드 2개가 오히려 느린 회차도 있었습니다. V3는 N=5~14에서 스레드 수를 바꿔 해와 대칭 탐색량을 대조했습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [개정 실행 로그](gpt_experiment/check/revision_results.txt) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [개정 실행 로그](gpt_experiment/check/revision_results.txt) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 추가 대조 결과
 

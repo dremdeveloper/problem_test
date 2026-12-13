@@ -2,12 +2,12 @@
 
 **유지**　최소 반례와 반례가 없는 경우를 모두 검증합니다.
 
-[문제](problem.md) · [최종 판단과 근거](record.md) · [전체 판단표](../COMPARISON.md)
+[최종 문제와 정답](problem.md) · [최종 판단과 근거](record.md) · [전체 판단표](../COMPARISON.md)
 
 | 실험 | 확인한 내용 |
 |---|---|
 | [기존 Claude](claude_experiment/summary.md) | Claude 답 10개 모두 피어슨의 후보 생성법을 썼습니다. 기존 검토는 7·5·1원 체계에서 처음 틀리는 금액을 10원으로 바로잡았습니다. |
-| [GPT](gpt_experiment/) | GPT도 10원을 얻었고 작은 체계 9,401개를 동적 계획법과 비교했습니다. 큰 시험 체계에서 최소 반례는 1,000,000,006원이었습니다. |
+| [GPT 통합 결과](gpt_experiment/summary.md) | GPT도 10원을 얻었고 작은 체계 9,401개를 동적 계획법과 비교했습니다. 큰 시험 체계에서 최소 반례는 1,000,000,006원이었습니다. |
 | [추가 대조](gpt_experiment/check/cross_check.log) | GPT의 smallest가 반례 없음에 쓰는 −1을 제출 규격 0으로 변환하자 ans03.txt의 1,008행과 모두 일치했습니다. |
 
 AI 활용 방식: 검증형. 원고는 [appendix_final.md](../appendix_final.md)의 A.1 문제 03입니다.

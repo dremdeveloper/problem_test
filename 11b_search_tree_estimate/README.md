@@ -2,14 +2,14 @@
 
 **교체 확정**　부분집합 합을 채택하고 정확한 호출 수와 무작위 추정 오차를 따로 평가합니다.
 
-[문제](problem.md) · [최종 판단과 근거](record.md) · [전체 판단표](../COMPARISON.md)
+[최종 문제와 정답](problem.md) · [최종 판단과 근거](record.md) · [전체 판단표](../COMPARISON.md)
 
 > 기존 Claude 실험과 GPT 최초 풀이는 N-Queen을 다룹니다. 최종 문제인 부분집합 합은 아래 GPT 개정 기록과 재검사를 보세요.
 
 | 실험 | 확인한 내용 |
 |---|---|
 | [기존 Claude](claude_experiment/summary.md) | Claude가 10번 짐작한 대상은 이전 안인 N-Queen입니다. 이후 원고에서는 문제를 부분집합 합으로 교체했습니다. 새 문제에 대한 Claude 10회 응답은 없습니다. |
-| [GPT](gpt_experiment/) | GPT 최초 기록도 N-Queen입니다. 부분집합 합은 V2부터 다룹니다. N=36, 목표 250의 경로 100만 개 추정은 시드 10개에 따라 실제 값의 10.542%에서 422.005%까지 달랐습니다. |
+| [GPT 통합 결과](gpt_experiment/summary.md) | GPT 최초 기록도 N-Queen입니다. 부분집합 합은 V2부터 다룹니다. N=36, 목표 250의 경로 100만 개 추정은 시드 10개에 따라 실제 값의 10.542%에서 422.005%까지 달랐습니다. |
 | [추가 대조](gpt_experiment/check/cross_check.log) | GPT 개정 코드의 호출 수와 해의 수가 ans11.txt 10행과 모두 일치했습니다. N=50, 목표 500은 호출 93,425,834,483,684회, 해 1,821,100,819,805개입니다. |
 
 AI 활용 방식: 예측형. 원고는 [appendix_final.md](../appendix_final.md)의 A.2 문제 11입니다.

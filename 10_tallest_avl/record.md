@@ -16,7 +16,7 @@ Claude 답 10개가 같은 순서를 제시했고 원본 AVL 코드에서 높이
 
 GPT는 최소 노드 트리를 만든 뒤 중위 순서로 키를 붙이고 층별로 삽입했습니다. V3는 높이 1~10에서 매 삽입 후 키 순서와 균형을 확인했습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 추가 대조 결과
 

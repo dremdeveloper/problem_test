@@ -16,7 +16,7 @@ Claude는 10회 중 2회 거절했고, 받은 코드 8개는 그대로 실행했
 
 GPT 최초 풀이는 길이 90인 32,768개의 해시 일치를 내부에서 확인했습니다. V3는 짧은 문자열에서 해시 계산과 초기값만 점검했습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 추가 대조 결과
 
@@ -25,6 +25,8 @@ GPT 최초 풀이는 길이 90인 32,768개의 해시 일치를 내부에서 확
 [재검사 출력](gpt_experiment/check/cross_check.log) · [검사 코드](../gpt_experiment/check_against_repo.py)
 
 ### 독자에게 요구할 것
+
+두 함수의 입력 조건을 나누고, 32비트 계산과 독립 검사 결과로 채점합니다. 1초는 생성 시간을 비교하는 참고값입니다.
 
 로컬 예제에서 만든 파일을 check01로 검사하세요. 생성과 파일 쓰기 시간을 나눠 적고, 31 해시의 초기값을 바꿀 때 길이가 같은 쌍과 다른 쌍을 비교하세요.
 

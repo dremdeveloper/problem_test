@@ -16,7 +16,7 @@ Claude 답 10개 모두 한 조각을 고정하고 위치와 방향을 부호화
 
 GPT 풀이도 3,674,160개 상태를 얻었습니다. V3는 별도 3차원 스티커 모델로 10개 시드에서 각각 1,000번 회전해 조각의 위치와 방향을 대조했습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 추가 대조 결과
 

@@ -16,7 +16,7 @@ Claude의 10개 풀이 모두 K=3에서 작은 입력 403개와 대형 정답을
 
 GPT는 한 바퀴에 여러 사람을 제외하고 원래 번호로 복원했습니다. V3는 K=1~10에서 점화식과 직접 제거를 대조했습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 추가 대조 결과
 
@@ -25,6 +25,8 @@ GPT 내부의 0부터 세는 답을 1부터 세는 번호로 바꿔 ans07.txt 60
 [재검사 출력](gpt_experiment/check/cross_check.log) · [검사 코드](../gpt_experiment/check_against_repo.py)
 
 ### 독자에게 요구할 것
+
+1번부터 세는 규칙을 고정하고 작은 원의 직접 계산과 605개 정답을 대조합니다. 큰 입력은 한 바퀴씩 묶어 처리합니다.
 
 한 바퀴를 돈 뒤 다음 시작점을 그림으로 표시하고, 내부 번호를 최종 출력에서 한 번만 바꾸세요. 작은 원의 직접 제거 결과와 대조하세요.
 

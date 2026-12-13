@@ -16,7 +16,7 @@ Claude 답 10개가 12칸을 대체로 가깝게 예측했습니다. 기존 측�
 
 GPT 최초 풀이는 모든 시작 칸에 같은 확률을 줬습니다. V2는 삽입된 키를 제외한 32비트 키 수로 가중했습니다. 연속 키와 m=100,000에서 두 값은 40,501.45와 약 40,501.60입니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [개정 실행 로그](gpt_experiment/check/revision_results.txt) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [개정 실행 로그](gpt_experiment/check/revision_results.txt) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 추가 대조 결과
 
@@ -25,6 +25,8 @@ GPT 최초 풀이는 모든 시작 칸에 같은 확률을 줬습니다. V2는 �
 [재검사 출력](gpt_experiment/check/cross_check.log) · [검사 코드](../gpt_experiment/check_against_repo.py)
 
 ### 독자에게 요구할 것
+
+기존의 실패 탐색 100만 건 표본을 유지하고 같은 테이블의 미삽입 키 가중 평균과 대조합니다. 무작위 키는 중복을 빼고 열 시드의 산포를 냅니다.
 
 12칸을 먼저 예측하고 실패 탐색은 없는 32비트 키를 뽑아 마지막 빈 칸까지 세세요. 100의 배수에서는 최대공약수를, 이어진 정수에서는 점유 구간 길이를 근거로 쓰세요.
 

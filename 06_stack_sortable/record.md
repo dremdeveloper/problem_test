@@ -16,7 +16,7 @@ Claude 답 10개 모두 카탈란 수와 N=15의 답을 냈습니다. 기존 검
 
 GPT는 최댓값 앞뒤를 나누어 점화식을 세웠습니다. V3는 N=7까지 패턴 판정과 스택 실행을, N=8까지 순열 전수와 경로 계산을 대조했습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 추가 대조 결과
 

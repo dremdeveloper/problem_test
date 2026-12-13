@@ -18,7 +18,7 @@ Claude 실험은 같은 요청 10회에서 답을 받지 못했습니다. 저장
 
 GPT 최초 풀이는 지정 구현의 고정 순열에서 비교 100,030,000회를 기록했습니다. V3의 작은 배열 검사는 정렬 결과를 확인했습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 검증 범위
 

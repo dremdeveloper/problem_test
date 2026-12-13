@@ -16,7 +16,7 @@ Claude 답 10개가 모두 반열린 구간에서는 반례였습니다. 닫힌 
 
 GPT 최초 풀이는 정답에 있는 중복 회의를 재검산했습니다. 개정 실험은 같은 구조에서 11개 구간을 서로 다르게 만들었습니다. 새 반례를 독립적으로 발견한 실험은 아닙니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [개정 실행 로그](gpt_experiment/check/revision_results.txt) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [개정 실행 로그](gpt_experiment/check/revision_results.txt) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 추가 대조 결과
 

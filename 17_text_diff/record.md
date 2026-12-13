@@ -16,7 +16,7 @@ Claude 답 10개는 원본 10만 줄 시험에서 삭제 676줄과 추가 661줄
 
 GPT 최초 C++ 실험은 가운데 2,000줄을 교체한 다른 자료였습니다. 개정 C 코드는 줄당 최대 255바이트로 제한하고 충돌·빈 파일·중복 줄 등을 검사했습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [개정 실행 로그](gpt_experiment/check/revision_results.txt) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [개정 실행 로그](gpt_experiment/check/revision_results.txt) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 추가 대조 결과
 
@@ -25,6 +25,8 @@ GPT 개정 C 코드에 원본 생성기의 1만 줄과 10만 줄 시험을 적�
 [재검사 출력](gpt_experiment/check/cross_check.log) · [검사 코드](../gpt_experiment/check_against_repo.py)
 
 ### 독자에게 요구할 것
+
+줄 끝과 메모리 범위를 명시하고 양쪽 파일 복원과 LCS 길이를 별도로 판정합니다. 큰 입력의 수치는 표준 생성 조건과 함께 제시합니다.
 
 공백·삭제·추가 표시로 두 파일을 복원하고 공통 줄 수를 독립 정답과 비교하세요. 줄 길이는 LF를 제외한 바이트로 세고 비교기 단독의 최대 상주 메모리를 기록하세요.
 

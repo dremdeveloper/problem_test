@@ -18,7 +18,7 @@ Claude가 10번 짐작한 대상은 이전 안인 N-Queen입니다. 이후 원�
 
 GPT 최초 기록도 N-Queen입니다. 부분집합 합은 V2부터 다룹니다. N=36, 목표 250의 경로 100만 개 추정은 시드 10개에 따라 실제 값의 10.542%에서 422.005%까지 달랐습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [개정 실행 로그](gpt_experiment/check/revision_results.txt) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [개정 실행 로그](gpt_experiment/check/revision_results.txt) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 추가 대조 결과
 
@@ -27,6 +27,8 @@ GPT 개정 코드의 호출 수와 해의 수가 ans11.txt 10행과 모두 일�
 [재검사 출력](gpt_experiment/check/cross_check.log) · [검사 코드](../gpt_experiment/check_against_repo.py)
 
 ### 독자에게 요구할 것
+
+1~N 부분집합 합을 채택합니다. 정확한 호출 수와 해의 수는 고정한 재귀로, 추정은 두 표본 크기의 시드별 분포로 평가합니다.
 
 첫 호출과 즉시 끝나는 호출도 한 번씩 세세요. 남은 수를 모두 더해도 목표에 못 미치면 멈추고, 다음 수를 더해 목표를 넘기기 전까지만 재귀 호출하세요. 정확한 값과 시드별 추정을 나란히 적으세요.
 

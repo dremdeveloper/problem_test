@@ -16,7 +16,7 @@ Claude 답 10개 모두 무작위 삽입과 최악 입력을 구분했습니다.
 
 GPT 최초 실측은 각각 2.282회와 1.881회였습니다. V3는 힙 성질과 원소 보존을 함께 검사했습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 추가 대조 결과
 
@@ -25,6 +25,8 @@ GPT 최초 실측은 각각 2.282회와 1.881회였습니다. V3는 힙 성질�
 [재검사 출력](gpt_experiment/check/cross_check.log) · [검사 코드](../gpt_experiment/check_against_repo.py)
 
 ### 독자에게 요구할 것
+
+같은 배열의 복사본으로 두 최대 힙을 만들고 정확성부터 검사합니다. 다섯 시드의 무작위 결과와 양방향 정렬 입력을 비교합니다.
 
 실행 전에 원소당 비교 횟수를 짐작하고, 실제로 올라간 단계 수도 세세요. 상향식 비교가 2N을 넘지 않는 근거를 노드 높이의 합으로 설명하세요.
 

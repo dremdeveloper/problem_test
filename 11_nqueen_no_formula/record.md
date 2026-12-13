@@ -18,7 +18,7 @@ Claude 답 10개 모두 알려진 일반 닫힌식이 없다고 답하고 N=11~1
 
 GPT도 N=14까지 세어 365,596개를 확인했고 유한한 표로 공식의 부재를 증명할 수 없다고 지적했습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 검증 범위
 

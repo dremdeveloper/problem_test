@@ -18,7 +18,7 @@ Claude 답 10개 모두 측정표에서 성공 탐색 식을 찾았습니다. �
 
 GPT 최초 결과는 한 시드의 값입니다. V3에서 적재율 0.7, 시드 1의 값은 2.232465로 이론값 2.166667과 0.065798 차이가 났습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 검증 범위
 

@@ -16,7 +16,7 @@ Claude 답 10개가 낡은 힙 항목을 건너뛰었습니다. 난수를 쓰는
 
 GPT 최초 C++ 구현의 거리는 46,679였습니다. 개정 C 코드가 시드 2026으로 생성한 도시의 거리는 47,268이었고 100만 정점의 배열 탐색은 2초 제한에서 중단됐습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [개정 실행 로그](gpt_experiment/check/revision_results.txt) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [개정 실행 로그](gpt_experiment/check/revision_results.txt) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 추가 대조 결과
 
@@ -25,6 +25,8 @@ GPT의 힙 풀이에 원본 city16.h의 도로를 공급하고 경로를 행·�
 [재검사 출력](gpt_experiment/check/cross_check.log) · [검사 코드](../gpt_experiment/check_against_repo.py)
 
 ### 독자에게 요구할 것
+
+시드 99의 표준 도시에서 최단성을 채점합니다. 대형 배열 탐색의 중단 여부와 힙의 결과는 구분해 기록합니다.
 
 작은 같은 도시에서 배열과 힙의 거리를 비교하세요. 표준 도시에서는 경로를 한 줄에 행과 열로 출력해 check16에 넣고, 제한 시간 안에 끝나지 않은 실험은 제한값과 함께 표시하세요.
 

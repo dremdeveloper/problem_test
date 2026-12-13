@@ -18,7 +18,7 @@ Claude 답 10개 모두 N=15에서 용량별 15개 값을 맞혔습니다. 단�
 
 GPT는 경로의 최대 높이를 K로 제한했습니다. K=1은 1개, K=2는 16,384개, K=15는 9,694,845개였습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 검증 범위
 

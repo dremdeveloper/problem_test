@@ -16,7 +16,7 @@
 
 GPT 최초 실험은 초안의 이진 탐색과 0/1 배낭을 포함했습니다. V3는 트리 표본과 배열·트리의 단일 축소 가능성을 확인했습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 추가 대조 결과
 

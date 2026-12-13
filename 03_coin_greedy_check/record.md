@@ -16,7 +16,7 @@ Claude 답 10개 모두 피어슨의 후보 생성법을 썼습니다. 기존 �
 
 GPT도 10원을 얻었고 작은 체계 9,401개를 동적 계획법과 비교했습니다. 큰 시험 체계에서 최소 반례는 1,000,000,006원이었습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 추가 대조 결과
 
@@ -25,6 +25,8 @@ GPT의 smallest가 반례 없음에 쓰는 −1을 제출 규격 0으로 변환�
 [재검사 출력](gpt_experiment/check/cross_check.log) · [검사 코드](../gpt_experiment/check_against_repo.py)
 
 ### 독자에게 요구할 것
+
+동전 1종부터 50종까지 최소 반례 또는 0을 출력합니다. 작은 체계는 DP와 대조하고 큰 체계는 후보의 완전성을 설명합니다.
 
 7·5·1원에서 왜 10원이 첫 반례인지 보이고, 1원만 있는 경우도 시험하세요. 반례가 없으면 0을 출력하고 후보 밖에서 더 작은 반례가 나오지 않는 이유를 설명하세요.
 

@@ -16,7 +16,7 @@ Claude 답 10개 모두 분할 한 번에 N−1회로 세고 정확한 식 2(N+1
 
 GPT는 피벗 순위별 점화식과 유리수 전수를 대조했습니다. V3의 N=9, 10은 점화식과 닫힌식만 비교했습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 추가 대조 결과
 

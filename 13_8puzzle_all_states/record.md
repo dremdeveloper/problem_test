@@ -16,7 +16,7 @@ Claude의 10개 풀이가 모두 181,440개 상태, 최대 거리 31, 최원거�
 
 GPT는 순열 번호를 쓰고 거리 배열 362,880바이트를 층마다 훑었습니다. V3에서는 별도 BFS와 목표 배치의 숫자를 바꾼 사례를 비교했습니다.
 
-[최초 풀이와 판정](gpt_experiment/record.md) · [개정 검토](gpt_experiment/summary_v2.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/summary.md)
+[최초 풀이와 판정](gpt_experiment/record.md) · [GPT 통합 결과](gpt_experiment/summary.md) · [V3 프로그램 검사](gpt_experiment/validation_v3/index.md)
 
 ### 추가 대조 결과
 
