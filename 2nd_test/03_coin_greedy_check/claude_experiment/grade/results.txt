@@ -1,0 +1,25 @@
+# 03_coin_greedy_check 실행 로그
+# 환경: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, Intel(R) Xeon(R) Processor @ 2.10GHz, 2코어
+
+$ bin/03_coin < 03_coin_greedy_check/check/in03.txt | diff -q - 03_coin_greedy_check/check/ans03.txt && echo 1012줄 일치
+1012줄 일치
+(종료 코드 0)
+
+$ bin/03_coin --stress 30000
+무작위 체계 30000개(반례 있음 20183개), 불일치 0개
+(종료 코드 0)
+
+$ printf '1 1\n3 7 5 1\n5 999999997 999999937 500000003 7 1\n3 1000000000 999999999 1\n' | bin/03_coin
+0
+10
+1000000006
+1999999998
+(종료 코드 0)
+
+$ bin/03_first < 03_coin_greedy_check/check/in03.txt | paste -d'|' - 03_coin_greedy_check/check/ans03.txt | awk -F'|' '$1!=$2' | wc -l
+712
+(종료 코드 0)
+
+$ bin/03_int32 < 03_coin_greedy_check/check/in03.txt | diff -q - 03_coin_greedy_check/check/ans03.txt && echo 32비트로도 일치
+32비트로도 일치
+(종료 코드 0)

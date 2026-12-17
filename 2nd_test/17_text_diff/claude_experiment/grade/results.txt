@@ -1,0 +1,55 @@
+# 17_text_diff 실행 로그
+# 환경: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, Intel(R) Xeon(R) Processor @ 2.10GHz, 2코어
+
+$ python3 17_text_diff/solution/stress.py bin/17_diff bin/17_check17
+무작위 1000쌍: 실패 0 , 독립 검사와 check17 판정이 다른 쌍 0
+둘 다 빈 파일 (True, True)
+한쪽만 빈 파일 (True, True)
+빈 줄만 (True, True)
+표식으로 시작하는 줄 (True, True)
+255바이트 줄 (True, True)
+해시만 같은 줄 (True, True)
+마지막 LF만 다름 (True, True)
+(종료 코드 0)
+
+$ python3 17_text_diff/solution/trace6.py
+원래 ['a', 'b', 'c', 'd', 'e', 'f'] 새 ['a', 'c', 'd', 'x', 'f', 'g']
+앞 [0, 1, 2, 2, 2, 2, 2]
+뒤 [2, 2, 2, 1, 1, 0, 0]
+합 [2, 3, 4, 3, 3, 2, 2]
+(종료 코드 0)
+
+$ bin/17_make_test_files 100000 1000
+사용법: bin/17_make_test_files 줄수 고칠횟수 옛파일 새파일
+(종료 코드 1)
+
+$ bin/17_make_test_files 10000 100 work/o work/n; python3 -c "import resource,subprocess,time;t=time.time();subprocess.run(['bin/17_diff','work/o','work/n'],stdout=open('work/d','wb'));print('%.2f초, 최대 상주 메모리 %d바이트'%(time.time()-t,resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss*1024))"; bin/17_check17 work/o work/n work/d
+계산한 칸 191042299
+0.18초, 최대 상주 메모리 14094336바이트
+옛 파일 10000줄, 새 파일 9996줄, 변경 내역: 같음 9932, 지움 68, 추가 64
+가장 적은 변경 수 132, 이 변경 내역의 변경 수 132
+결과: 통과
+(종료 코드 0)
+
+$ bin/17_make_test_files 100000 1000 work/o work/n; python3 -c "import resource,subprocess,time;t=time.time();subprocess.run(['bin/17_diff','work/o','work/n'],stdout=open('work/d','wb'));print('%.2f초, 최대 상주 메모리 %d바이트'%(time.time()-t,resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss*1024))"; bin/17_check17 work/o work/n work/d
+계산한 칸 19850790944
+18.71초, 최대 상주 메모리 16461824바이트
+옛 파일 100000줄, 새 파일 99985줄, 변경 내역: 같음 99324, 지움 676, 추가 661
+가장 적은 변경 수 1337, 이 변경 내역의 변경 수 1337
+결과: 통과
+(종료 코드 0)
+
+$ bin/17_make_test_files 10000 100 work/o work/n; bin/17_hashonly work/o work/n > work/d; bin/17_check17 work/o work/n work/d
+계산한 칸 190135456
+변경 내역 5035번째 줄: 같은 줄이라고 했지만 옛 파일 5001번째 줄, 새 파일 4999번째 줄과 맞지 않습니다
+옛 파일 10000줄, 새 파일 9996줄, 변경 내역: 같음 4965, 지움 36, 추가 34
+결과: 실패
+(종료 코드 1)
+
+$ bin/17_greedy work/o work/n > work/d; bin/17_check17 work/o work/n work/d
+계산한 칸 0
+옛 파일 10000줄, 새 파일 9996줄, 변경 내역: 같음 263, 지움 9737, 추가 9733
+가장 적은 변경 수 132, 이 변경 내역의 변경 수 19470
+더 적은 변경으로 바꿀 수 있습니다
+결과: 실패
+(종료 코드 1)

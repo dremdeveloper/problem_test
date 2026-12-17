@@ -1,0 +1,17 @@
+# 07_josephus 실행 로그
+# 환경: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, Intel(R) Xeon(R) Processor @ 2.10GHz, 2코어
+
+$ bin/07_josephus < 07_josephus/check/in07.txt | diff -q - 07_josephus/check/ans07.txt && echo 611줄 일치
+611줄 일치
+(종료 코드 0)
+
+$ bin/07_josephus --stress
+N 1~150, K 1~200 30000쌍: 원형 리스트·O(N) 점화식과 불일치 0
+N=10^18 K=3 -> 774011304974515843, 반복 103번
+N=10^18 K=1000 -> 618618709399940089, 반복 36097번
+N=10 K=3 -> 4, K=1 -> 10
+K=2, N=1~32: 1 1 3 1 3 5 7 1 3 5 7 9 11 13 15 1 3 5 7 9 11 13 15 17 19 21 23 25 27 29 31 1
+(종료 코드 0)
+
+$ bin/07_nok1 < 07_josephus/check/in07.txt > /dev/null
+(종료 코드 136)
