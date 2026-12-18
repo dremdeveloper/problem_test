@@ -25,7 +25,7 @@ $ bin/17_make_test_files 100000 1000
 
 $ bin/17_make_test_files 10000 100 work/o work/n; python3 -c "import resource,subprocess,time;t=time.time();subprocess.run(['bin/17_diff','work/o','work/n'],stdout=open('work/d','wb'));print('%.2f초, 최대 상주 메모리 %d바이트'%(time.time()-t,resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss*1024))"; bin/17_check17 work/o work/n work/d
 계산한 칸 191042299
-0.18초, 최대 상주 메모리 14094336바이트
+0.17초, 최대 상주 메모리 13963264바이트
 옛 파일 10000줄, 새 파일 9996줄, 변경 내역: 같음 9932, 지움 68, 추가 64
 가장 적은 변경 수 132, 이 변경 내역의 변경 수 132
 결과: 통과
@@ -33,7 +33,7 @@ $ bin/17_make_test_files 10000 100 work/o work/n; python3 -c "import resource,su
 
 $ bin/17_make_test_files 100000 1000 work/o work/n; python3 -c "import resource,subprocess,time;t=time.time();subprocess.run(['bin/17_diff','work/o','work/n'],stdout=open('work/d','wb'));print('%.2f초, 최대 상주 메모리 %d바이트'%(time.time()-t,resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss*1024))"; bin/17_check17 work/o work/n work/d
 계산한 칸 19850790944
-18.71초, 최대 상주 메모리 16461824바이트
+15.14초, 최대 상주 메모리 16465920바이트
 옛 파일 100000줄, 새 파일 99985줄, 변경 내역: 같음 99324, 지움 676, 추가 661
 가장 적은 변경 수 1337, 이 변경 내역의 변경 수 1337
 결과: 통과

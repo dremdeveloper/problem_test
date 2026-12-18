@@ -31,7 +31,7 @@ int main(int argc, char **argv)
 {
     if (argc < 5) { fprintf(stderr, "사용법: %s 줄수 고칠횟수 옛파일 새파일\n", argv[0]); return 1; }
     int n = atoi(argv[1]), edits = atoi(argv[2]);
-    FILE *fa = fopen(argv[3], "w"), *fb = fopen(argv[4], "w");
+    FILE *fa = fopen(argv[3], "wb"), *fb = fopen(argv[4], "wb");
     int gap = n / (edits + 1);
     char line[128];
     int collision_at = n / 2;

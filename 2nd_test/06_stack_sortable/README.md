@@ -6,6 +6,8 @@
 
 AI 활용 방식: 검토형. 원고는 [appendix_final.md](../appendix_final.md)에 있습니다.
 
+**AI 독립 실험(10번)**　첫 제출 통과 10/10, 예측 10번 모두 맞음. 자세한 내용은 [claude_experiment/summary.md](claude_experiment/summary.md)에 있습니다.
+
 ## 확인 도구(check/)
 
 | 파일 | 내용 |
@@ -29,4 +31,4 @@ diff my06_k.txt check/ans06_k.txt && echo 통과  # N K별 개수
 
 ## 남은 한계
 
-틀린 주장을 여러 AI에게 실제로 물어보는 실험은 하지 않았습니다. AI가 반례를 바로 찾더라도 활동은 성립합니다.
+틀린 주장을 Claude에게 숨기고 열 번 물었더니 열 번 모두 반례 2, 4, 3, 1이나 3, 1, 4, 2를 찾았습니다. 다른 AI 서비스로는 묻지 않았습니다. AI가 반례를 바로 찾더라도 독자가 스택에 직접 넣어 확인하는 활동은 그대로 성립합니다.

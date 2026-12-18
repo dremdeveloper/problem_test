@@ -29,7 +29,7 @@ static char *read_file(const char *path, long *size)
     return buf;
 }
 
-static void split_lines(char *buf, long size, Lines *L)
+static void split_lines(char *buf, long size, Lines *L, int strip_cr)
 {
     int cap = 1024;
     L->text = malloc(sizeof(char *) * cap); L->count = 0;
@@ -38,6 +38,8 @@ static void split_lines(char *buf, long size, Lines *L)
         char *nl = memchr(p, '\n', end - p);
         if (!nl) nl = end;
         *nl = '\0';
+        /* 윈도우에서 텍스트 모드로 쓴 변경 내역은 줄 끝에 CR이 붙으므로 떼어 냅니다. */
+        if (strip_cr && nl > p && nl[-1] == '\r') nl[-1] = '\0';
         if (L->count == cap) { cap *= 2; L->text = realloc(L->text, sizeof(char *) * cap); }
         L->text[L->count++] = p;
         p = nl + 1;
@@ -84,7 +86,7 @@ int main(int argc, char **argv)
     long sa, sb, sd;
     char *ba = read_file(argv[1], &sa), *bb = read_file(argv[2], &sb), *bd = read_file(argv[3], &sd);
     Lines La, Lb, Ld;
-    split_lines(ba, sa, &La); split_lines(bb, sb, &Lb); split_lines(bd, sd, &Ld);
+    split_lines(ba, sa, &La, 0); split_lines(bb, sb, &Lb, 0); split_lines(bd, sd, &Ld, 1);
 
     int ia = 0, ib = 0, ok = 1;
     long kept = 0, del = 0, add = 0;

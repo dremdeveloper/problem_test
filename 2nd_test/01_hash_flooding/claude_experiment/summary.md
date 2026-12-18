@@ -1,6 +1,12 @@
-# 문제 01 해시값이 모두 같은 문자열 만들기 (13장) 2차 풀이 채점
+# 문제 01 해시값이 모두 같은 문자열 만들기 (13장) AI 독립 실험
 
-질문은 [prompt.md](prompt.md), 풀이는 [answers/run01.md](answers/run01.md), 실행 출력은 [grade/results.txt](grade/results.txt)입니다.
+**실험하지 않았습니다.** 이 문제를 넣어 보낸 첫 세션이 자동 안전 검사로 중단되어 실험에서 뺐습니다. 질문을 바꿔 검사를 피하는 일은 하지 않았습니다. 1차 실험에서도 10번 중 2번이 이 문제에 답하지 않았습니다([1차 기록](../../../1st_test/01_hash_flooding/claude_experiment/summary.md)).
+
+독자도 AI 서비스에 따라 이 문제의 답을 받지 못할 수 있습니다. 이 점은 [교수자용 안내](../../instructor_guide.md)와 [편집자용 수정 내역](../../changes_for_editor.md)의 '편집 단계에서 정해 주실 것'에 적었습니다.
+
+## 기준 풀이(검수자가 직접 푼 것)
+
+질문은 [reference_prompt.md](reference_prompt.md), 풀이는 [answers/reference.md](answers/reference.md), 실행 출력은 [grade/results.txt](grade/results.txt)입니다.
 
 | 확인한 것 | 원고의 값 | 2차에서 얻은 값 | 판정 |
 | :---- | :---- | :---- | :---- |
@@ -19,4 +25,4 @@
 
 **결론**　답에 예상값과 실측값이 없던 활동을 숫자로 채우고, 막는 방법까지 다루게 했습니다.
 
-AI에게 같은 질문을 열 번 하는 실험은 2차에서 하지 않았습니다. AI의 반응에 대한 판단은 [1차 Claude 실험](../../../1st_test/01_hash_flooding/claude_experiment/summary.md)을 근거로 했습니다.
+1차 Claude 실험은 [1st_test](../../../1st_test/01_hash_flooding/claude_experiment/summary.md)에 있습니다.

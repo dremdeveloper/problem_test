@@ -128,12 +128,12 @@ static int bst_slow(const K *t) {
     return !t || (below(t->l, t->key, 1) && below(t->r, t->key, 0) && bst_slow(t->l) && bst_slow(t->r));
 }
 
-static int rng(const K *t, long lo, long hi) {
+static int rng(const K *t, long long lo, long long hi) {
     return !t || (t->key > lo && t->key < hi && rng(t->l, lo, t->key) && rng(t->r, t->key, hi));
 }
 
 static int bst_fast(const K *t) {
-    return rng(t, -(1L << 40), 1L << 40);
+    return rng(t, -(1LL << 40), 1LL << 40); /* 윈도우는 long이 32비트라 long long을 씁니다 */
 }
 
 static int bst_child(const K *t) {

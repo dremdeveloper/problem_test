@@ -1,0 +1,12 @@
+# 프로젝트 14 2 × 2 큐브의 최장 거리 구하기 (10장, 13장) AI 독립 실험 채점 출력
+# 형식: 실행 번호, 문제, 채점 결과
+run01 14: htm 통과 / qtm 통과
+run02 14: htm 통과 / qtm 통과
+run03 14: htm 통과 / qtm 통과
+run04 14: htm 통과 / qtm 통과
+run05 14: htm 통과 / qtm 통과
+run06 14: htm 통과 / qtm 통과
+run07 14: htm 통과 / qtm 통과
+run08 14: htm 통과 / qtm 통과
+run09 14: htm 통과 / qtm 통과
+run10 14: htm 통과 / qtm 통과

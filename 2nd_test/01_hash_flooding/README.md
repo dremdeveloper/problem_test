@@ -6,6 +6,8 @@
 
 AI 활용 방식: 검증형. 원고는 [appendix_final.md](../appendix_final.md)에 있습니다.
 
+**AI 독립 실험(10번)**　실험하지 않음(첫 시도가 자동 안전 검사로 중단). 자세한 내용은 [claude_experiment/summary.md](claude_experiment/summary.md)에 있습니다.
+
 ## 확인 도구(check/)
 
 | 파일 | 내용 |

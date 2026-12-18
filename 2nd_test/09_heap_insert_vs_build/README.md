@@ -6,6 +6,8 @@
 
 AI 활용 방식: 예측형. 원고는 [appendix_final.md](../appendix_final.md)에 있습니다.
 
+**AI 독립 실험(10번)**　예측 10번 모두 1%포인트 안에서 맞음. 자세한 내용은 [claude_experiment/summary.md](claude_experiment/summary.md)에 있습니다.
+
 ## 확인 도구(check/)
 
 이 문제는 정답 파일을 따로 두지 않습니다. 측정값이 난수에 따라 달라지므로 정답 확인의 표와 비교합니다.
